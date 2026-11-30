@@ -2,23 +2,23 @@
   "meta": {
     "dataset": {
       "name": "MPID Radar",
-      "version": "2026-11-28",
-      "published_at": "2026-11-28T08:57:17+00:00",
-      "content_hash": "9c05b49fe0d9860ad5e378525ab682ad57c091eaad8c77e32a7a95a31ffa3c80"
+      "version": "2026-11-30",
+      "published_at": "2026-11-30T09:52:46+00:00",
+      "content_hash": "65b5669ca679220e2f13d5ea0df1a3434d052d3ef279e0192e5eb1707f6d0d93"
     },
     "source": {
       "name": "BDEW code directory",
       "url": "https://bdew-codes.de/Codenumbers/BDEWCodes/CodeOverview",
-      "observed_at": "2026-11-28T08:53:10.632880+00:00",
+      "observed_at": "2026-11-30T09:48:59.702997+00:00",
       "filter": ""
     },
     "records": {
-      "companies": 4372,
-      "market_partners": 9125,
+      "companies": 4374,
+      "market_partners": 9127,
       "errors": 0
     },
     "processing": {
-      "cleaned_at": "2026-11-28T08:53:10.632880+00:00",
+      "cleaned_at": "2026-11-30T09:48:59.702997+00:00",
       "dropped_fields": [
         "contact_name"
       ],
@@ -6050,6 +6050,11 @@
       "company_id": 57379,
       "company_uid": 665607,
       "company_name": "Fiege Logistik Stiftung & Co. KG"
+    },
+    {
+      "company_id": 64364,
+      "company_uid": 670570,
+      "company_name": "Field Gaia Ltd"
     },
     {
       "company_id": 59139,
@@ -13990,6 +13995,11 @@
       "company_id": 62795,
       "company_uid": 669998,
       "company_name": "SMP23 GmbH"
+    },
+    {
+      "company_id": 64360,
+      "company_uid": 670566,
+      "company_name": "SMS - GmbH & Co. KG"
     },
     {
       "company_id": 57393,
@@ -103988,6 +103998,15 @@
       "company_name": "Rasche & Weßler GmbH"
     },
     {
+      "bdew_code": "9985914000000",
+      "market_function": "Energieserviceanbieter des Anschlussnutzers",
+      "role_code": "ESA",
+      "code_row_id": 68553,
+      "company_id": 64360,
+      "company_uid": 670566,
+      "company_name": "SMS - GmbH & Co. KG"
+    },
+    {
       "bdew_code": "9985915000009",
       "market_function": "Bilanzkreisverantwortlicher",
       "role_code": "BKV",
@@ -104004,6 +104023,15 @@
       "company_id": 64362,
       "company_uid": 670568,
       "company_name": "EETC ApS"
+    },
+    {
+      "bdew_code": "9985917000007",
+      "market_function": "Einsatzverantwortlicher",
+      "role_code": "EIV",
+      "code_row_id": 68556,
+      "company_id": 64364,
+      "company_uid": 670570,
+      "company_name": "Field Gaia Ltd"
     },
     {
       "bdew_code": "9987098000005",
