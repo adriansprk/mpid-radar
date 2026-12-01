@@ -198,7 +198,7 @@ bdew_code,market_function,role_code,company_uid,company_name,company_id,code_row
 7609999457104,Bilanzkreisverantwortlicher,BKV,669808,BTG Pactual Commodities (CH) SA,61606,67049
 7609999522109,Bilanzkreisverantwortlicher,BKV,669171,Trafigura Trading (Europe) Sàrl,60952,66538
 7609999589607,Bilanzkreisverantwortlicher,BKV,669864,Polyxena Energy AG,61662,67093
-7609999611803,Bilanzkreisverantwortlicher,BKV,670041,TSOHAR ENERGY SERVICES AG,62838,68230
+7609999611803,Bilanzkreisverantwortlicher,BKV,670578,Tilion Energy AG,64373,68230
 7609999651304,Bilanzkreisverantwortlicher,BKV,664892,THN Capital AG,54678,58657
 7609999716201,Bilanzkreisverantwortlicher,BKV,668917,STG Switzerland GmbH,60698,66298
 7609999789502,Lieferant,LF,669771,SH Power,61569,67018
@@ -6041,10 +6041,8 @@ bdew_code,market_function,role_code,company_uid,company_name,company_id,code_row
 9981044000001,Data Provider,DP,666143,DHM Gendarmenmarkt Betriebs GmbH,57915,62475
 9981046000009,Einsatzverantwortlicher,EIV,666145,H. & F. Frischgemüse GmbH,57917,62477
 9981050000003,Einsatzverantwortlicher,EIV,666148,Wasserkraftwerk Großweil GmbH,57920,62481
-9981051000002,Betreiber einer technischen Ressource,BTR,666150,Alma PV 01 Energiegesellschaft mbH,57922,62482
 9981052000001,Einsatzverantwortlicher,EIV,666144,Geo Solar GbR _ Karlheinz Nüßlein und Katharina Krebs,57916,62483
 9981053000000,Einsatzverantwortlicher,EIV,666152,Slawinski & Co. Gesellschaft mit beschränkter Haftung,57924,62484
-9981054000009,Einsatzverantwortlicher,EIV,666150,Alma PV 01 Energiegesellschaft mbH,57922,62485
 9981055000008,Betreiber einer technischen Ressource,BTR,666153,ml&s Vermögensverwaltungsgesellschaft mbH & Co. KG,57925,62486
 9981056000007,Betreiber einer technischen Ressource,BTR,666154,Gemeinde Oberding,57926,62487
 9981057000006,Einsatzverantwortlicher,EIV,661914,Stadtwerke Bad Hersfeld GmbH,2024,62488
@@ -8215,7 +8213,7 @@ bdew_code,market_function,role_code,company_uid,company_name,company_id,code_row
 9984823000002,Bilanzkreisverantwortlicher,BKV,662104,Stadtwerke Husum GmbH,2216,66353
 9984824000001,Energieserviceanbieter des Anschlussnutzers,ESA,661143,"GGEW, Gruppen-Gas- und Elektrizitätswerk Bergstraße Aktiengesellschaft",1246,66354
 9984825000000,Einsatzverantwortlicher,EIV,664296,Palm Power GmbH & Co. KG,23326,66355
-9984826000009,Bilanzkreisverantwortlicher,BKV,668968,Zweckverband zur Gasversorgung des Brenztals,60749,66356
+9984826000009,Bilanzkreisverantwortlicher,BKV,668968,Zweckverband zur Energieversorgung des Brenztals,60749,66356
 9984830000003,Data Provider,DP,661496,Mitteldeutsche Netzgesellschaft Strom mbH,1602,66360
 9984831000002,Bilanzkreisverantwortlicher,BKV,661283,Innostrom GmbH,1387,66361
 9984832000001,Bilanzkreisverantwortlicher,BKV,667457,Heartbeat AI GmbH,59229,66362
@@ -9120,9 +9118,12 @@ bdew_code,market_function,role_code,company_uid,company_name,company_id,code_row
 9985906000000,Energieserviceanbieter des Anschlussnutzers,ESA,670533,iqbi B.V.,64327,68543
 9985907000009,Bilanzkreisverantwortlicher,BKV,670538,Flame Power & Gas SA,64332,68545
 9985911000003,Betreiber einer technischen Ressource,BTR,668772,Rasche & Weßler GmbH,60553,68549
+9985913000001,Energieserviceanbieter des Anschlussnutzers,ESA,670564,SOLVUR,64358,68552
 9985914000000,Energieserviceanbieter des Anschlussnutzers,ESA,670566,SMS - GmbH & Co. KG,64360,68553
 9985915000009,Bilanzkreisverantwortlicher,BKV,670282,Union GmbH,64075,68554
 9985916000008,Bilanzkreisverantwortlicher,BKV,670568,EETC ApS,64362,68555
 9985917000007,Einsatzverantwortlicher,EIV,670570,Field Gaia Ltd,64364,68556
+9985918000006,Energieserviceanbieter des Anschlussnutzers,ESA,670575,Martin Kostorz,64370,68557
+9985919000005,Betreiber einer technischen Ressource,BTR,670577,Kraftfahrzeuginstandsetzungsbetriebe Berlin GmbH K.I.B.,64372,68558
 9987098000005,Lieferant,LF,663221,Knauber Erdgas GmbH,3354,7408
 9987099000004,Lieferant,LF,663222,Stadtwerke Rodgau Energie GmbH,3355,7409
