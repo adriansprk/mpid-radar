@@ -2,44 +2,8 @@
   "old_meta": {
     "dataset": {
       "name": "MPID Radar",
-      "version": "2026-11-30",
-      "published_at": "2026-11-30T09:52:46+00:00",
-      "content_hash": "65b5669ca679220e2f13d5ea0df1a3434d052d3ef279e0192e5eb1707f6d0d93"
-    },
-    "source": {
-      "name": "BDEW code directory",
-      "url": "https://bdew-codes.de/Codenumbers/BDEWCodes/CodeOverview",
-      "observed_at": "2026-11-30T09:48:59.702997+00:00",
-      "filter": ""
-    },
-    "records": {
-      "companies": 4374,
-      "market_partners": 9127,
-      "errors": 0
-    },
-    "processing": {
-      "cleaned_at": "2026-11-30T09:48:59.702997+00:00",
-      "dropped_fields": [
-        "contact_name"
-      ],
-      "normalization": {
-        "companies_normalized": 77,
-        "codes_normalized": 119
-      },
-      "unknown_roles": [],
-      "duplicate_company_names": {
-        "SWE Netz GmbH": [
-          2570,
-          2571
-        ]
-      }
-    }
-  },
-  "new_meta": {
-    "dataset": {
-      "name": "MPID Radar",
       "version": "2026-12-01",
-      "published_at": "2026-12-01T17:20:26.184337+00:00",
+      "published_at": "2026-12-01T17:25:05+00:00",
       "content_hash": "aa6b456507f4bd2bb5bc50cd9c8f96e3e014ae635b75a7fc51abca44cff93d4d"
     },
     "source": {
@@ -71,110 +35,97 @@
       }
     }
   },
+  "new_meta": {
+    "dataset": {
+      "name": "MPID Radar",
+      "version": "2026-12-02",
+      "published_at": "2026-12-02T22:40:58.705096+00:00",
+      "content_hash": "04e2ea71873b1761470d8e5890d65fbea9c11a35a7f0e87ecbf92cbd0ffed93d"
+    },
+    "source": {
+      "name": "BDEW code directory",
+      "url": "https://bdew-codes.de/Codenumbers/BDEWCodes/CodeOverview",
+      "observed_at": "2026-12-02T22:40:58.705096+00:00",
+      "filter": ""
+    },
+    "records": {
+      "companies": 4379,
+      "market_partners": 9132,
+      "errors": 0
+    },
+    "processing": {
+      "cleaned_at": "2026-12-02T22:40:58.705096+00:00",
+      "dropped_fields": [
+        "contact_name"
+      ],
+      "normalization": {
+        "companies_normalized": 78,
+        "codes_normalized": 120
+      },
+      "unknown_roles": [],
+      "duplicate_company_names": {
+        "SWE Netz GmbH": [
+          2570,
+          2571
+        ]
+      }
+    }
+  },
   "codes_added": [
     {
-      "bdew_code": "9985913000001",
-      "market_function": "Energieserviceanbieter des Anschlussnutzers",
-      "role_code": "ESA",
-      "code_row_id": 68552,
-      "company_id": 64358,
-      "company_uid": 670564,
-      "company_name": "SOLVUR"
+      "bdew_code": "9985793000007",
+      "market_function": "Einsatzverantwortlicher",
+      "role_code": "EIV",
+      "code_row_id": 68414,
+      "company_id": 63997,
+      "company_uid": 670204,
+      "company_name": "Windanker GmbH"
     },
     {
-      "bdew_code": "9985918000006",
-      "market_function": "Energieserviceanbieter des Anschlussnutzers",
-      "role_code": "ESA",
-      "code_row_id": 68557,
-      "company_id": 64370,
-      "company_uid": 670575,
-      "company_name": "Martin Kostorz"
+      "bdew_code": "4270005301709",
+      "market_function": "Lieferant",
+      "role_code": "LF",
+      "code_row_id": 68433,
+      "company_id": 64091,
+      "company_uid": 670298,
+      "company_name": "Eddy Grid Germany GmbH"
     },
     {
-      "bdew_code": "9985919000005",
-      "market_function": "Betreiber einer technischen Ressource",
-      "role_code": "BTR",
-      "code_row_id": 68558,
+      "bdew_code": "9985920000002",
+      "market_function": "Einsatzverantwortlicher",
+      "role_code": "EIV",
+      "code_row_id": 68559,
       "company_id": 64372,
       "company_uid": 670577,
       "company_name": "Kraftfahrzeuginstandsetzungsbetriebe Berlin GmbH K.I.B."
-    }
-  ],
-  "codes_removed": [
+    },
     {
-      "bdew_code": "9981051000002",
+      "bdew_code": "9985921000001",
       "market_function": "Betreiber einer technischen Ressource",
       "role_code": "BTR",
-      "code_row_id": 62482,
-      "company_id": 57922,
-      "company_uid": 666150,
-      "company_name": "Alma PV 01 Energiegesellschaft mbH"
-    },
-    {
-      "bdew_code": "9981054000009",
-      "market_function": "Einsatzverantwortlicher",
-      "role_code": "EIV",
-      "code_row_id": 62485,
-      "company_id": 57922,
-      "company_uid": 666150,
-      "company_name": "Alma PV 01 Energiegesellschaft mbH"
+      "code_row_id": 68560,
+      "company_id": 64385,
+      "company_uid": 670590,
+      "company_name": "Sophian-Kolb Photovoltaik GbR"
     }
   ],
-  "codes_changed": [
-    {
-      "code_row_id": 66356,
-      "bdew_code": "9984826000009",
-      "changes": {
-        "company_name": {
-          "old": "Zweckverband zur Gasversorgung des Brenztals",
-          "new": "Zweckverband zur Energieversorgung des Brenztals"
-        }
-      }
-    },
-    {
-      "code_row_id": 68230,
-      "bdew_code": "7609999611803",
-      "changes": {
-        "company_uid": {
-          "old": 670041,
-          "new": 670578
-        },
-        "company_name": {
-          "old": "TSOHAR ENERGY SERVICES AG",
-          "new": "Tilion Energy AG"
-        }
-      }
-    }
-  ],
+  "codes_removed": [],
+  "codes_changed": [],
   "companies_added_ids": [
-    64358,
-    64370,
-    64372,
-    64373
+    63997,
+    64091,
+    64385
   ],
-  "companies_removed_ids": [
-    57922,
-    62838
-  ],
-  "companies_changed": [
-    {
-      "company_id": 60749,
-      "changes": {
-        "company_name": {
-          "old": "Zweckverband zur Gasversorgung des Brenztals",
-          "new": "Zweckverband zur Energieversorgung des Brenztals"
-        }
-      }
-    }
-  ],
+  "companies_removed_ids": [],
+  "companies_changed": [],
   "summary": {
-    "codes_added": 3,
-    "codes_removed": 2,
-    "codes_changed": 2,
+    "codes_added": 4,
+    "codes_removed": 0,
+    "codes_changed": 0,
     "codes_recoded": 0,
-    "companies_added": 4,
-    "companies_removed": 2,
-    "companies_changed": 1
+    "companies_added": 3,
+    "companies_removed": 0,
+    "companies_changed": 0
   },
   "old": "../public/data/latest.json",
   "new": "../data-new/latest.json"

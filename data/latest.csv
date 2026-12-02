@@ -99,6 +99,7 @@ bdew_code,market_function,role_code,company_uid,company_name,company_id,code_row
 4260627560004,Einsatzverantwortlicher,EIV,666489,Solupharm Pharmazeutische Erzeugnisse GmbH,58261,63100
 4262555090004,Bilanzkreisverantwortlicher,BKV,669885,The Mobility House Energy GmbH,61683,65337
 4270000696107,Bilanzkreisverantwortlicher,BKV,664655,Engelhart CTP Renewables GmbH,41532,45520
+4270005301709,Lieferant,LF,670298,Eddy Grid Germany GmbH,64091,68433
 4333272000000,Einsatzverantwortlicher,EIV,667397,Viktor Nußbaumer Bestes für Küche und Gastlichkeit GmbH & Co. KG,59169,64613
 4388040000003,Messstellenbetreiber,MSB,669337,Transgourmet Deutschland GmbH & Co. OHG,61118,66673
 4399901729759,Netzbetreiber,NB,660641,Energie- und Wasserversorgung Bruchsal GmbH,742,1066
@@ -9027,6 +9028,7 @@ bdew_code,market_function,role_code,company_uid,company_name,company_id,code_row
 9985789000003,Lieferant,LF,666030,Glencore Energy UK Ltd,57802,68410
 9985790000000,Lieferant,LF,670276,Cloover Energy GmbH,64069,68411
 9985791000009,Messstellenbetreiber,MSB,670278,Altenberger Elektroservice GmbH,64071,68412
+9985793000007,Einsatzverantwortlicher,EIV,670204,Windanker GmbH,63997,68414
 9985794000006,Data Provider,DP,670279,EnergieDock GmbH,64072,68415
 9985795000005,Einsatzverantwortlicher,EIV,666030,Glencore Energy UK Ltd,57802,68416
 9985796000004,Betreiber einer technischen Ressource,BTR,666030,Glencore Energy UK Ltd,57802,68417
@@ -9125,5 +9127,7 @@ bdew_code,market_function,role_code,company_uid,company_name,company_id,code_row
 9985917000007,Einsatzverantwortlicher,EIV,670570,Field Gaia Ltd,64364,68556
 9985918000006,Energieserviceanbieter des Anschlussnutzers,ESA,670575,Martin Kostorz,64370,68557
 9985919000005,Betreiber einer technischen Ressource,BTR,670577,Kraftfahrzeuginstandsetzungsbetriebe Berlin GmbH K.I.B.,64372,68558
+9985920000002,Einsatzverantwortlicher,EIV,670577,Kraftfahrzeuginstandsetzungsbetriebe Berlin GmbH K.I.B.,64372,68559
+9985921000001,Betreiber einer technischen Ressource,BTR,670590,Sophian-Kolb Photovoltaik GbR,64385,68560
 9987098000005,Lieferant,LF,663221,Knauber Erdgas GmbH,3354,7408
 9987099000004,Lieferant,LF,663222,Stadtwerke Rodgau Energie GmbH,3355,7409
