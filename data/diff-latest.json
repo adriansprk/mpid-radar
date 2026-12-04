@@ -2,44 +2,8 @@
   "old_meta": {
     "dataset": {
       "name": "MPID Radar",
-      "version": "2026-12-01",
-      "published_at": "2026-12-01T17:25:05+00:00",
-      "content_hash": "aa6b456507f4bd2bb5bc50cd9c8f96e3e014ae635b75a7fc51abca44cff93d4d"
-    },
-    "source": {
-      "name": "BDEW code directory",
-      "url": "https://bdew-codes.de/Codenumbers/BDEWCodes/CodeOverview",
-      "observed_at": "2026-12-01T17:20:26.184337+00:00",
-      "filter": ""
-    },
-    "records": {
-      "companies": 4376,
-      "market_partners": 9128,
-      "errors": 0
-    },
-    "processing": {
-      "cleaned_at": "2026-12-01T17:20:26.184337+00:00",
-      "dropped_fields": [
-        "contact_name"
-      ],
-      "normalization": {
-        "companies_normalized": 77,
-        "codes_normalized": 119
-      },
-      "unknown_roles": [],
-      "duplicate_company_names": {
-        "SWE Netz GmbH": [
-          2570,
-          2571
-        ]
-      }
-    }
-  },
-  "new_meta": {
-    "dataset": {
-      "name": "MPID Radar",
       "version": "2026-12-02",
-      "published_at": "2026-12-02T22:40:58.705096+00:00",
+      "published_at": "2026-12-02T22:44:36+00:00",
       "content_hash": "04e2ea71873b1761470d8e5890d65fbea9c11a35a7f0e87ecbf92cbd0ffed93d"
     },
     "source": {
@@ -71,59 +35,66 @@
       }
     }
   },
+  "new_meta": {
+    "dataset": {
+      "name": "MPID Radar",
+      "version": "2026-12-04",
+      "published_at": "2026-12-04T01:58:01.646511+00:00",
+      "content_hash": "a7fa104af774fd4be58f4af42ce0102ad589d4968123858cf0b63ba4a7cd22dd"
+    },
+    "source": {
+      "name": "BDEW code directory",
+      "url": "https://bdew-codes.de/Codenumbers/BDEWCodes/CodeOverview",
+      "observed_at": "2026-12-04T01:58:01.646511+00:00",
+      "filter": ""
+    },
+    "records": {
+      "companies": 4380,
+      "market_partners": 9133,
+      "errors": 0
+    },
+    "processing": {
+      "cleaned_at": "2026-12-04T01:58:01.646511+00:00",
+      "dropped_fields": [
+        "contact_name"
+      ],
+      "normalization": {
+        "companies_normalized": 78,
+        "codes_normalized": 120
+      },
+      "unknown_roles": [],
+      "duplicate_company_names": {
+        "SWE Netz GmbH": [
+          2570,
+          2571
+        ]
+      }
+    }
+  },
   "codes_added": [
     {
-      "bdew_code": "9985793000007",
+      "bdew_code": "9983295000004",
       "market_function": "Einsatzverantwortlicher",
       "role_code": "EIV",
-      "code_row_id": 68414,
-      "company_id": 63997,
-      "company_uid": 670204,
-      "company_name": "Windanker GmbH"
-    },
-    {
-      "bdew_code": "4270005301709",
-      "market_function": "Lieferant",
-      "role_code": "LF",
-      "code_row_id": 68433,
-      "company_id": 64091,
-      "company_uid": 670298,
-      "company_name": "Eddy Grid Germany GmbH"
-    },
-    {
-      "bdew_code": "9985920000002",
-      "market_function": "Einsatzverantwortlicher",
-      "role_code": "EIV",
-      "code_row_id": 68559,
-      "company_id": 64372,
-      "company_uid": 670577,
-      "company_name": "Kraftfahrzeuginstandsetzungsbetriebe Berlin GmbH K.I.B."
-    },
-    {
-      "bdew_code": "9985921000001",
-      "market_function": "Betreiber einer technischen Ressource",
-      "role_code": "BTR",
-      "code_row_id": 68560,
-      "company_id": 64385,
-      "company_uid": 670590,
-      "company_name": "Sophian-Kolb Photovoltaik GbR"
+      "code_row_id": 64756,
+      "company_id": 59290,
+      "company_uid": 667518,
+      "company_name": "Gemeinde Wittibreut"
     }
   ],
   "codes_removed": [],
   "codes_changed": [],
   "companies_added_ids": [
-    63997,
-    64091,
-    64385
+    59290
   ],
   "companies_removed_ids": [],
   "companies_changed": [],
   "summary": {
-    "codes_added": 4,
+    "codes_added": 1,
     "codes_removed": 0,
     "codes_changed": 0,
     "codes_recoded": 0,
-    "companies_added": 3,
+    "companies_added": 1,
     "companies_removed": 0,
     "companies_changed": 0
   },
