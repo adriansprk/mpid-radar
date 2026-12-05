@@ -2,23 +2,23 @@
   "meta": {
     "dataset": {
       "name": "MPID Radar",
-      "version": "2026-12-04",
-      "published_at": "2026-12-04T02:02:40+00:00",
-      "content_hash": "a7fa104af774fd4be58f4af42ce0102ad589d4968123858cf0b63ba4a7cd22dd"
+      "version": "2026-12-05",
+      "published_at": "2026-12-05T09:03:04+00:00",
+      "content_hash": "d485e69d9bcefd71f4d6be09194d08099ae107f9d0adfd627c2d5b34898649d6"
     },
     "source": {
       "name": "BDEW code directory",
       "url": "https://bdew-codes.de/Codenumbers/BDEWCodes/CodeOverview",
-      "observed_at": "2026-12-04T01:58:01.646511+00:00",
+      "observed_at": "2026-12-05T08:59:23.530787+00:00",
       "filter": ""
     },
     "records": {
       "companies": 4380,
-      "market_partners": 9133,
+      "market_partners": 9135,
       "errors": 0
     },
     "processing": {
-      "cleaned_at": "2026-12-04T01:58:01.646511+00:00",
+      "cleaned_at": "2026-12-05T08:59:23.530787+00:00",
       "dropped_fields": [
         "contact_name"
       ],
@@ -104116,6 +104116,24 @@
       "company_id": 64385,
       "company_uid": 670590,
       "company_name": "Sophian-Kolb Photovoltaik GbR"
+    },
+    {
+      "bdew_code": "9985922000000",
+      "market_function": "Betreiber einer technischen Ressource",
+      "role_code": "BTR",
+      "code_row_id": 68561,
+      "company_id": 64085,
+      "company_uid": 670292,
+      "company_name": "Flexbid GmbH"
+    },
+    {
+      "bdew_code": "9985923000009",
+      "market_function": "Einsatzverantwortlicher",
+      "role_code": "EIV",
+      "code_row_id": 68562,
+      "company_id": 64085,
+      "company_uid": 670292,
+      "company_name": "Flexbid GmbH"
     },
     {
       "bdew_code": "9987098000005",
