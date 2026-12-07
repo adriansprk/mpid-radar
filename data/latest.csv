@@ -9081,6 +9081,7 @@ bdew_code,market_function,role_code,company_uid,company_name,company_id,code_row
 9985853000004,Energieserviceanbieter des Anschlussnutzers,ESA,661618,Centrica Energy Trading A/S,1725,68483
 9985854000003,Lieferant,LF,670387,Energie Neuhausen GmbH & Co. KG,64180,68484
 9985855000002,Einsatzverantwortlicher,EIV,670388,Neue Materialien Bayreuth GmbH,64181,68486
+9985856000001,Lieferant,LF,670394,EW Energieservice GmbH,64187,68487
 9985857000000,Einsatzverantwortlicher,EIV,670140,Encavis Energy Solutions GmbH,63933,68488
 9985858000009,Bilanzkreisverantwortlicher,BKV,670394,EW Energieservice GmbH,64187,68489
 9985859000008,Lieferant,LF,670381,EnValue Energie Trading GmbH & Co. KG,64174,68490

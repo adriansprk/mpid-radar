@@ -2,23 +2,23 @@
   "meta": {
     "dataset": {
       "name": "MPID Radar",
-      "version": "2026-12-06",
-      "published_at": "2026-12-06T08:54:07+00:00",
-      "content_hash": "2e59d563911843b00ef52d4a9b043f0a71fb1194f83e76227fb347bde415f6a4"
+      "version": "2026-12-07",
+      "published_at": "2026-12-07T09:51:05+00:00",
+      "content_hash": "41597d7034a13e22bf3f749b1049daf16f4ab801fe4453858a1aaa88ba517774"
     },
     "source": {
       "name": "BDEW code directory",
       "url": "https://bdew-codes.de/Codenumbers/BDEWCodes/CodeOverview",
-      "observed_at": "2026-12-06T08:49:49.056173+00:00",
+      "observed_at": "2026-12-07T09:46:18.705783+00:00",
       "filter": ""
     },
     "records": {
       "companies": 4380,
-      "market_partners": 9137,
+      "market_partners": 9138,
       "errors": 0
     },
     "processing": {
-      "cleaned_at": "2026-12-06T08:49:49.056173+00:00",
+      "cleaned_at": "2026-12-07T09:46:18.705783+00:00",
       "dropped_fields": [
         "contact_name"
       ],
@@ -103675,6 +103675,15 @@
       "company_id": 64181,
       "company_uid": 670388,
       "company_name": "Neue Materialien Bayreuth GmbH"
+    },
+    {
+      "bdew_code": "9985856000001",
+      "market_function": "Lieferant",
+      "role_code": "LF",
+      "code_row_id": 68487,
+      "company_id": 64187,
+      "company_uid": 670394,
+      "company_name": "EW Energieservice GmbH"
     },
     {
       "bdew_code": "9985857000000",
