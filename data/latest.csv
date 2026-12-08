@@ -4655,7 +4655,7 @@ bdew_code,market_function,role_code,company_uid,company_name,company_id,code_row
 9978882000004,Netznutzer ohne All-Inklusiv-Vertrag,NN,668223,juwi GmbH,60004,45509
 9978886000000,Lieferant,LF,664648,LB Heizstrom Nord GmbH,41525,45513
 9978887000009,Lieferant,LF,664649,LB Heizstrom Süd GmbH,41526,45514
-9978888000008,Bilanzkreisverantwortlicher,BKV,664651,EDF Trading Europe Limited,41528,45515
+9978888000008,Bilanzkreisverantwortlicher,BKV,670599,EDF Trading Europe SAS,64394,45515
 9978889000007,Lieferant,LF,664654,Raffinerie Heide GmbH,41531,45517
 9978890000004,Übertragungsnetzbetreiber,ÜNB,662031,Stadtwerke Flensburg GmbH,2143,45519
 9978891000003,Bilanzkreisverantwortlicher,BKV,664656,2KTRADE SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ,41533,45521
@@ -9097,6 +9097,7 @@ bdew_code,market_function,role_code,company_uid,company_name,company_id,code_row
 9985871000002,Lieferant,LF,670432,Heizkraftwerk Altenstadt GmbH & Co. KG,64225,68504
 9985872000001,Betreiber einer technischen Ressource,BTR,670433,Salux GmbH,64226,68505
 9985873000000,Einsatzverantwortlicher,EIV,670443,Wärmetechnik Leickel GmbH,64236,68507
+9985874000009,Lieferant,LF,670448,nobile energy DE GmbH,64241,68508
 9985875000008,Betreiber einer technischen Ressource,BTR,670450,Torsten Kistowski,64243,68509
 9985876000007,Betreiber einer technischen Ressource,BTR,670451,Ronny Ristow,64244,68510
 9985877000006,Betreiber einer technischen Ressource,BTR,670140,Encavis Energy Solutions GmbH,63933,68512

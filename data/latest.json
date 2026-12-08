@@ -2,23 +2,23 @@
   "meta": {
     "dataset": {
       "name": "MPID Radar",
-      "version": "2026-12-07",
-      "published_at": "2026-12-07T09:51:05+00:00",
-      "content_hash": "41597d7034a13e22bf3f749b1049daf16f4ab801fe4453858a1aaa88ba517774"
+      "version": "2026-12-08",
+      "published_at": "2026-12-08T11:54:15+00:00",
+      "content_hash": "4b99479407254deb615a16d56424778d8f222ac5845db11a10911a7384da5ebe"
     },
     "source": {
       "name": "BDEW code directory",
       "url": "https://bdew-codes.de/Codenumbers/BDEWCodes/CodeOverview",
-      "observed_at": "2026-12-07T09:46:18.705783+00:00",
+      "observed_at": "2026-12-08T11:50:25.699483+00:00",
       "filter": ""
     },
     "records": {
-      "companies": 4380,
-      "market_partners": 9138,
+      "companies": 4381,
+      "market_partners": 9139,
       "errors": 0
     },
     "processing": {
-      "cleaned_at": "2026-12-07T09:46:18.705783+00:00",
+      "cleaned_at": "2026-12-08T11:50:25.699483+00:00",
       "dropped_fields": [
         "contact_name"
       ],
@@ -3502,9 +3502,9 @@
       "company_name": "EDF TRADING LTD"
     },
     {
-      "company_id": 41528,
-      "company_uid": 664651,
-      "company_name": "EDF Trading Europe Limited"
+      "company_id": 64394,
+      "company_uid": 670599,
+      "company_name": "EDF Trading Europe SAS"
     },
     {
       "company_id": 59148,
@@ -21545,6 +21545,11 @@
       "company_id": 60852,
       "company_uid": 669071,
       "company_name": "neugemacht GmbH"
+    },
+    {
+      "company_id": 64241,
+      "company_uid": 670448,
+      "company_name": "nobile energy DE GmbH"
     },
     {
       "company_id": 16047,
@@ -63847,9 +63852,9 @@
       "market_function": "Bilanzkreisverantwortlicher",
       "role_code": "BKV",
       "code_row_id": 45515,
-      "company_id": 41528,
-      "company_uid": 664651,
-      "company_name": "EDF Trading Europe Limited"
+      "company_id": 64394,
+      "company_uid": 670599,
+      "company_name": "EDF Trading Europe SAS"
     },
     {
       "bdew_code": "9978889000007",
@@ -103819,6 +103824,15 @@
       "company_id": 64236,
       "company_uid": 670443,
       "company_name": "Wärmetechnik Leickel GmbH"
+    },
+    {
+      "bdew_code": "9985874000009",
+      "market_function": "Lieferant",
+      "role_code": "LF",
+      "code_row_id": 68508,
+      "company_id": 64241,
+      "company_uid": 670448,
+      "company_name": "nobile energy DE GmbH"
     },
     {
       "bdew_code": "9985875000008",
