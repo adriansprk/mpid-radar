@@ -2,44 +2,8 @@
   "old_meta": {
     "dataset": {
       "name": "MPID Radar",
-      "version": "2026-12-07",
-      "published_at": "2026-12-07T09:51:05+00:00",
-      "content_hash": "41597d7034a13e22bf3f749b1049daf16f4ab801fe4453858a1aaa88ba517774"
-    },
-    "source": {
-      "name": "BDEW code directory",
-      "url": "https://bdew-codes.de/Codenumbers/BDEWCodes/CodeOverview",
-      "observed_at": "2026-12-07T09:46:18.705783+00:00",
-      "filter": ""
-    },
-    "records": {
-      "companies": 4380,
-      "market_partners": 9138,
-      "errors": 0
-    },
-    "processing": {
-      "cleaned_at": "2026-12-07T09:46:18.705783+00:00",
-      "dropped_fields": [
-        "contact_name"
-      ],
-      "normalization": {
-        "companies_normalized": 78,
-        "codes_normalized": 120
-      },
-      "unknown_roles": [],
-      "duplicate_company_names": {
-        "SWE Netz GmbH": [
-          2570,
-          2571
-        ]
-      }
-    }
-  },
-  "new_meta": {
-    "dataset": {
-      "name": "MPID Radar",
       "version": "2026-12-08",
-      "published_at": "2026-12-08T11:50:25.699483+00:00",
+      "published_at": "2026-12-08T11:54:15+00:00",
       "content_hash": "4b99479407254deb615a16d56424778d8f222ac5845db11a10911a7384da5ebe"
     },
     "source": {
@@ -71,49 +35,65 @@
       }
     }
   },
+  "new_meta": {
+    "dataset": {
+      "name": "MPID Radar",
+      "version": "2026-12-09",
+      "published_at": "2026-12-09T12:42:39.319833+00:00",
+      "content_hash": "b40481799fc84080971ba76ed65e6bf9f00d169c6777a6377de081584b93e2b7"
+    },
+    "source": {
+      "name": "BDEW code directory",
+      "url": "https://bdew-codes.de/Codenumbers/BDEWCodes/CodeOverview",
+      "observed_at": "2026-12-09T12:42:39.319833+00:00",
+      "filter": ""
+    },
+    "records": {
+      "companies": 4381,
+      "market_partners": 9140,
+      "errors": 0
+    },
+    "processing": {
+      "cleaned_at": "2026-12-09T12:42:39.319833+00:00",
+      "dropped_fields": [
+        "contact_name"
+      ],
+      "normalization": {
+        "companies_normalized": 78,
+        "codes_normalized": 120
+      },
+      "unknown_roles": [],
+      "duplicate_company_names": {
+        "SWE Netz GmbH": [
+          2570,
+          2571
+        ]
+      }
+    }
+  },
   "codes_added": [
     {
-      "bdew_code": "9985874000009",
-      "market_function": "Lieferant",
-      "role_code": "LF",
-      "code_row_id": 68508,
-      "company_id": 64241,
-      "company_uid": 670448,
-      "company_name": "nobile energy DE GmbH"
+      "bdew_code": "9985928000004",
+      "market_function": "Netznutzer ohne All-Inklusiv-Vertrag",
+      "role_code": "NN",
+      "code_row_id": 68568,
+      "company_id": 3329,
+      "company_uid": 663206,
+      "company_name": "Aktien-Gesellschaft der Dillinger Hüttenwerke (Société Anonyme des Forges et Aciéres de Dilling)"
     }
   ],
   "codes_removed": [],
-  "codes_changed": [
-    {
-      "code_row_id": 45515,
-      "bdew_code": "9978888000008",
-      "changes": {
-        "company_uid": {
-          "old": 664651,
-          "new": 670599
-        },
-        "company_name": {
-          "old": "EDF Trading Europe Limited",
-          "new": "EDF Trading Europe SAS"
-        }
-      }
-    }
-  ],
-  "companies_added_ids": [
-    64241,
-    64394
-  ],
-  "companies_removed_ids": [
-    41528
-  ],
+  "codes_changed": [],
+  "companies_added_ids": [],
+  "companies_removed_ids": [],
   "companies_changed": [],
   "summary": {
     "codes_added": 1,
     "codes_removed": 0,
-    "codes_changed": 1,
+    "codes_changed": 0,
     "codes_recoded": 0,
-    "companies_added": 2,
-    "companies_removed": 1,
+    "companies_added": 0,
+    "companies_removed": 0,
     "companies_changed": 0
   },
   "old": "../public/data/latest.json",

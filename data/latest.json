@@ -2,23 +2,23 @@
   "meta": {
     "dataset": {
       "name": "MPID Radar",
-      "version": "2026-12-08",
-      "published_at": "2026-12-08T11:54:15+00:00",
-      "content_hash": "4b99479407254deb615a16d56424778d8f222ac5845db11a10911a7384da5ebe"
+      "version": "2026-12-09",
+      "published_at": "2026-12-09T12:45:45+00:00",
+      "content_hash": "b40481799fc84080971ba76ed65e6bf9f00d169c6777a6377de081584b93e2b7"
     },
     "source": {
       "name": "BDEW code directory",
       "url": "https://bdew-codes.de/Codenumbers/BDEWCodes/CodeOverview",
-      "observed_at": "2026-12-08T11:50:25.699483+00:00",
+      "observed_at": "2026-12-09T12:42:39.319833+00:00",
       "filter": ""
     },
     "records": {
       "companies": 4381,
-      "market_partners": 9139,
+      "market_partners": 9140,
       "errors": 0
     },
     "processing": {
-      "cleaned_at": "2026-12-08T11:50:25.699483+00:00",
+      "cleaned_at": "2026-12-09T12:42:39.319833+00:00",
       "dropped_fields": [
         "contact_name"
       ],
@@ -104175,6 +104175,15 @@
       "company_id": 62818,
       "company_uid": 670021,
       "company_name": "innolab.energy GmbH"
+    },
+    {
+      "bdew_code": "9985928000004",
+      "market_function": "Netznutzer ohne All-Inklusiv-Vertrag",
+      "role_code": "NN",
+      "code_row_id": 68568,
+      "company_id": 3329,
+      "company_uid": 663206,
+      "company_name": "Aktien-Gesellschaft der Dillinger Hüttenwerke (Société Anonyme des Forges et Aciéres de Dilling)"
     },
     {
       "bdew_code": "9987098000005",
