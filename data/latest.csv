@@ -9136,6 +9136,11 @@ bdew_code,market_function,role_code,company_uid,company_name,company_id,code_row
 9985923000009,Einsatzverantwortlicher,EIV,670292,Flexbid GmbH,64085,68562
 9985924000008,Messstellenbetreiber,MSB,670021,innolab.energy GmbH,62818,68563
 9985925000007,Energieserviceanbieter des Anschlussnutzers,ESA,670021,innolab.energy GmbH,62818,68564
+9985926000006,Energieserviceanbieter des Anschlussnutzers,ESA,670619,Leitnetz UG (haftungsbeschränkt),64414,68566
+9985927000005,Bilanzkreisverantwortlicher,BKV,670620,BEO Supply & Trading GmbH,64415,68567
 9985928000004,Netznutzer ohne All-Inklusiv-Vertrag,NN,663206,Aktien-Gesellschaft der Dillinger Hüttenwerke (Société Anonyme des Forges et Aciéres de Dilling),3329,68568
+9985929000003,Bilanzkreisverantwortlicher,BKV,670624,Sonnenwind Energie GmbH,64419,68569
+9985932000008,Einsatzverantwortlicher,EIV,662482,SWR Energie GmbH & Co. KG,2594,68572
+9985933000007,Betreiber einer technischen Ressource,BTR,662482,SWR Energie GmbH & Co. KG,2594,68573
 9987098000005,Lieferant,LF,663221,Knauber Erdgas GmbH,3354,7408
 9987099000004,Lieferant,LF,663222,Stadtwerke Rodgau Energie GmbH,3355,7409
