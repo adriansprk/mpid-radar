@@ -2,23 +2,23 @@
   "meta": {
     "dataset": {
       "name": "MPID Radar",
-      "version": "2026-12-10",
-      "published_at": "2026-12-10T15:23:08+00:00",
-      "content_hash": "769b14eb07709e5f45a8d35af6d22e1fd47f6f0b36a1cd39003ea0027bcac541"
+      "version": "2026-12-11",
+      "published_at": "2026-12-11T16:24:43+00:00",
+      "content_hash": "bb3d29e179bc34e507fffac06243b423d14cf5b23536c2f66eda427557dd3efe"
     },
     "source": {
       "name": "BDEW code directory",
       "url": "https://bdew-codes.de/Codenumbers/BDEWCodes/CodeOverview",
-      "observed_at": "2026-12-10T15:20:13.547716+00:00",
+      "observed_at": "2026-12-11T16:20:20.523838+00:00",
       "filter": ""
     },
     "records": {
-      "companies": 4384,
-      "market_partners": 9145,
+      "companies": 4385,
+      "market_partners": 9146,
       "errors": 0
     },
     "processing": {
-      "cleaned_at": "2026-12-10T15:20:13.547716+00:00",
+      "cleaned_at": "2026-12-11T16:20:20.523838+00:00",
       "dropped_fields": [
         "contact_name"
       ],
@@ -11775,6 +11775,11 @@
       "company_id": 1716,
       "company_uid": 661610,
       "company_name": "Noble Clean Fuels Limited"
+    },
+    {
+      "company_id": 64420,
+      "company_uid": 670625,
+      "company_name": "Nofar Energy Markets SP z. o.o."
     },
     {
       "company_id": 61034,
@@ -104226,6 +104231,15 @@
       "company_id": 64419,
       "company_uid": 670624,
       "company_name": "Sonnenwind Energie GmbH"
+    },
+    {
+      "bdew_code": "9985931000009",
+      "market_function": "Bilanzkreisverantwortlicher",
+      "role_code": "BKV",
+      "code_row_id": 68571,
+      "company_id": 64420,
+      "company_uid": 670625,
+      "company_name": "Nofar Energy Markets SP z. o.o."
     },
     {
       "bdew_code": "9985932000008",

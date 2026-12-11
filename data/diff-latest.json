@@ -2,44 +2,8 @@
   "old_meta": {
     "dataset": {
       "name": "MPID Radar",
-      "version": "2026-12-09",
-      "published_at": "2026-12-09T12:45:45+00:00",
-      "content_hash": "b40481799fc84080971ba76ed65e6bf9f00d169c6777a6377de081584b93e2b7"
-    },
-    "source": {
-      "name": "BDEW code directory",
-      "url": "https://bdew-codes.de/Codenumbers/BDEWCodes/CodeOverview",
-      "observed_at": "2026-12-09T12:42:39.319833+00:00",
-      "filter": ""
-    },
-    "records": {
-      "companies": 4381,
-      "market_partners": 9140,
-      "errors": 0
-    },
-    "processing": {
-      "cleaned_at": "2026-12-09T12:42:39.319833+00:00",
-      "dropped_fields": [
-        "contact_name"
-      ],
-      "normalization": {
-        "companies_normalized": 78,
-        "codes_normalized": 120
-      },
-      "unknown_roles": [],
-      "duplicate_company_names": {
-        "SWE Netz GmbH": [
-          2570,
-          2571
-        ]
-      }
-    }
-  },
-  "new_meta": {
-    "dataset": {
-      "name": "MPID Radar",
       "version": "2026-12-10",
-      "published_at": "2026-12-10T15:20:13.547716+00:00",
+      "published_at": "2026-12-10T15:23:08+00:00",
       "content_hash": "769b14eb07709e5f45a8d35af6d22e1fd47f6f0b36a1cd39003ea0027bcac541"
     },
     "source": {
@@ -71,68 +35,66 @@
       }
     }
   },
+  "new_meta": {
+    "dataset": {
+      "name": "MPID Radar",
+      "version": "2026-12-11",
+      "published_at": "2026-12-11T16:20:20.523838+00:00",
+      "content_hash": "bb3d29e179bc34e507fffac06243b423d14cf5b23536c2f66eda427557dd3efe"
+    },
+    "source": {
+      "name": "BDEW code directory",
+      "url": "https://bdew-codes.de/Codenumbers/BDEWCodes/CodeOverview",
+      "observed_at": "2026-12-11T16:20:20.523838+00:00",
+      "filter": ""
+    },
+    "records": {
+      "companies": 4385,
+      "market_partners": 9146,
+      "errors": 0
+    },
+    "processing": {
+      "cleaned_at": "2026-12-11T16:20:20.523838+00:00",
+      "dropped_fields": [
+        "contact_name"
+      ],
+      "normalization": {
+        "companies_normalized": 78,
+        "codes_normalized": 120
+      },
+      "unknown_roles": [],
+      "duplicate_company_names": {
+        "SWE Netz GmbH": [
+          2570,
+          2571
+        ]
+      }
+    }
+  },
   "codes_added": [
     {
-      "bdew_code": "9985926000006",
-      "market_function": "Energieserviceanbieter des Anschlussnutzers",
-      "role_code": "ESA",
-      "code_row_id": 68566,
-      "company_id": 64414,
-      "company_uid": 670619,
-      "company_name": "Leitnetz UG (haftungsbeschränkt)"
-    },
-    {
-      "bdew_code": "9985927000005",
+      "bdew_code": "9985931000009",
       "market_function": "Bilanzkreisverantwortlicher",
       "role_code": "BKV",
-      "code_row_id": 68567,
-      "company_id": 64415,
-      "company_uid": 670620,
-      "company_name": "BEO Supply & Trading GmbH"
-    },
-    {
-      "bdew_code": "9985929000003",
-      "market_function": "Bilanzkreisverantwortlicher",
-      "role_code": "BKV",
-      "code_row_id": 68569,
-      "company_id": 64419,
-      "company_uid": 670624,
-      "company_name": "Sonnenwind Energie GmbH"
-    },
-    {
-      "bdew_code": "9985932000008",
-      "market_function": "Einsatzverantwortlicher",
-      "role_code": "EIV",
-      "code_row_id": 68572,
-      "company_id": 2594,
-      "company_uid": 662482,
-      "company_name": "SWR Energie GmbH & Co. KG"
-    },
-    {
-      "bdew_code": "9985933000007",
-      "market_function": "Betreiber einer technischen Ressource",
-      "role_code": "BTR",
-      "code_row_id": 68573,
-      "company_id": 2594,
-      "company_uid": 662482,
-      "company_name": "SWR Energie GmbH & Co. KG"
+      "code_row_id": 68571,
+      "company_id": 64420,
+      "company_uid": 670625,
+      "company_name": "Nofar Energy Markets SP z. o.o."
     }
   ],
   "codes_removed": [],
   "codes_changed": [],
   "companies_added_ids": [
-    64414,
-    64415,
-    64419
+    64420
   ],
   "companies_removed_ids": [],
   "companies_changed": [],
   "summary": {
-    "codes_added": 5,
+    "codes_added": 1,
     "codes_removed": 0,
     "codes_changed": 0,
     "codes_recoded": 0,
-    "companies_added": 3,
+    "companies_added": 1,
     "companies_removed": 0,
     "companies_changed": 0
   },
