@@ -8260,6 +8260,7 @@ bdew_code,market_function,role_code,company_uid,company_name,company_id,code_row
 9984877000008,Lieferant,LF,669024,Johannesstift Diakonie Services GmbH,60805,66409
 9984878000007,Lieferant,LF,669026,MÖHRLE energy GmbH,60807,66410
 9984879000006,Betreiber einer technischen Ressource,BTR,669030,Stark Energy GmbH,60811,66411
+9984882000001,Lieferant,LF,669033,ENERGO Zone GmbH,60814,66414
 9984883000000,Lieferant,LF,668697,maincubes Holding & Service GmbH,60478,66415
 9984884000009,Betreiber einer technischen Ressource,BTR,668321,Impuls Energy Trading GmbH,60102,66416
 9984885000008,Energieserviceanbieter des Anschlussnutzers,ESA,662397,Statkraft Markets GmbH,2509,66417
@@ -8378,19 +8379,20 @@ bdew_code,market_function,role_code,company_uid,company_name,company_id,code_row
 9985029000002,Bilanzkreisverantwortlicher,BKV,669230,Voltex Dynamics GmbH,61011,66583
 9985030000009,Energieserviceanbieter des Anschlussnutzers,ESA,663987,WestWind Service GmbH & Co. KG,15049,66584
 9985031000008,Betreiber einer technischen Ressource,BTR,669233,Carl Zeiss GOM Metrology GmbH,61014,66585
+9985032000007,Energieserviceanbieter des Anschlussnutzers,ESA,669234,QuartierKraft GmbH,61015,66586
 9985034000005,Einsatzverantwortlicher,EIV,669233,Carl Zeiss GOM Metrology GmbH,61014,66588
 9985035000004,Energieserviceanbieter des Anschlussnutzers,ESA,663527,SCHOTT AG,6620,66589
 9985036000003,Bilanzkreisverantwortlicher,BKV,669239,Atlas Energy Designated Activity Company,61020,66591
 9985037000002,Energieserviceanbieter des Anschlussnutzers,ESA,665038,Bayerische Landeskraftwerke GmbH,56810,66592
 9985039000000,Bilanzkreisverantwortlicher,BKV,669243,Eclipse,61024,66595
 9985040000007,Energieserviceanbieter des Anschlussnutzers,ESA,669244,Apleona Real Estate GmbH,61025,66596
-9985041000006,Bilanzkreisverantwortlicher,BKV,669245,Münch Energie GmbH & Co. KG,61026,66597
+9985041000006,Bilanzkreisverantwortlicher,BKV,669245,grüüün GmbH & Co. KG,61026,66597
 9985043000004,Betreiber einer technischen Ressource,BTR,669252,GreenTEC Solutions GmbH,61033,66600
 9985044000003,Energieserviceanbieter des Anschlussnutzers,ESA,662699,WestfalenWIND Strom GmbH,2814,66601
 9985045000002,Energieserviceanbieter des Anschlussnutzers,ESA,668781,empact GmbH,60562,66602
 9985046000001,Lieferant,LF,669253,Nomos GmbH,61034,66603
 9985047000000,Bilanzkreisverantwortlicher,BKV,669253,Nomos GmbH,61034,66604
-9985048000009,Lieferant,LF,669245,Münch Energie GmbH & Co. KG,61026,66605
+9985048000009,Lieferant,LF,669245,grüüün GmbH & Co. KG,61026,66605
 9985049000008,Bilanzkreisverantwortlicher,BKV,669254,Exxonmobil Gas Marketing Europe LTD,61035,66606
 9985051000004,Einsatzverantwortlicher,EIV,667644,decarbon1ze GmbH,59416,66609
 9985053000002,Energieserviceanbieter des Anschlussnutzers,ESA,664028,Möhring EnergieService GmbH,17081,66611

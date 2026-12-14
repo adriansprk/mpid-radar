@@ -2,23 +2,23 @@
   "meta": {
     "dataset": {
       "name": "MPID Radar",
-      "version": "2026-12-11",
-      "published_at": "2026-12-11T16:24:43+00:00",
-      "content_hash": "bb3d29e179bc34e507fffac06243b423d14cf5b23536c2f66eda427557dd3efe"
+      "version": "2026-12-14",
+      "published_at": "2026-12-14T15:38:02+00:00",
+      "content_hash": "767feba25a4ca5994b13e143767b9eca572df83eb0ada6205d803508eeefc361"
     },
     "source": {
       "name": "BDEW code directory",
       "url": "https://bdew-codes.de/Codenumbers/BDEWCodes/CodeOverview",
-      "observed_at": "2026-12-11T16:20:20.523838+00:00",
+      "observed_at": "2026-12-14T15:35:05.101403+00:00",
       "filter": ""
     },
     "records": {
-      "companies": 4385,
-      "market_partners": 9146,
+      "companies": 4387,
+      "market_partners": 9148,
       "errors": 0
     },
     "processing": {
-      "cleaned_at": "2026-12-11T16:20:20.523838+00:00",
+      "cleaned_at": "2026-12-14T15:35:05.101403+00:00",
       "dropped_fields": [
         "contact_name"
       ],
@@ -3750,6 +3750,11 @@
       "company_id": 814,
       "company_uid": 660713,
       "company_name": "ENERGIEUNION GmbH"
+    },
+    {
+      "company_id": 60814,
+      "company_uid": 669033,
+      "company_name": "ENERGO Zone GmbH"
     },
     {
       "company_id": 61286,
@@ -11272,11 +11277,6 @@
       "company_name": "Müllner Photovoltaikanlagen GmbH & Co. KG"
     },
     {
-      "company_id": 61026,
-      "company_uid": 669245,
-      "company_name": "Münch Energie GmbH & Co. KG"
-    },
-    {
       "company_id": 61659,
       "company_uid": 669861,
       "company_name": "Münch GridSystems GmbH"
@@ -12940,6 +12940,11 @@
       "company_id": 60022,
       "company_uid": 668241,
       "company_name": "Quark Energy Trading Limited"
+    },
+    {
+      "company_id": 61015,
+      "company_uid": 669234,
+      "company_name": "QuartierKraft GmbH"
     },
     {
       "company_id": 59223,
@@ -21315,6 +21320,11 @@
       "company_id": 1273,
       "company_uid": 661170,
       "company_name": "grünES GmbH"
+    },
+    {
+      "company_id": 61026,
+      "company_uid": 669245,
+      "company_name": "grüüün GmbH & Co. KG"
     },
     {
       "company_id": 57539,
@@ -96313,6 +96323,15 @@
       "company_name": "Stark Energy GmbH"
     },
     {
+      "bdew_code": "9984882000001",
+      "market_function": "Lieferant",
+      "role_code": "LF",
+      "code_row_id": 66414,
+      "company_id": 60814,
+      "company_uid": 669033,
+      "company_name": "ENERGO Zone GmbH"
+    },
+    {
       "bdew_code": "9984883000000",
       "market_function": "Lieferant",
       "role_code": "LF",
@@ -97375,6 +97394,15 @@
       "company_name": "Carl Zeiss GOM Metrology GmbH"
     },
     {
+      "bdew_code": "9985032000007",
+      "market_function": "Energieserviceanbieter des Anschlussnutzers",
+      "role_code": "ESA",
+      "code_row_id": 66586,
+      "company_id": 61015,
+      "company_uid": 669234,
+      "company_name": "QuartierKraft GmbH"
+    },
+    {
       "bdew_code": "9985034000005",
       "market_function": "Einsatzverantwortlicher",
       "role_code": "EIV",
@@ -97435,7 +97463,7 @@
       "code_row_id": 66597,
       "company_id": 61026,
       "company_uid": 669245,
-      "company_name": "Münch Energie GmbH & Co. KG"
+      "company_name": "grüüün GmbH & Co. KG"
     },
     {
       "bdew_code": "9985043000004",
@@ -97489,7 +97517,7 @@
       "code_row_id": 66605,
       "company_id": 61026,
       "company_uid": 669245,
-      "company_name": "Münch Energie GmbH & Co. KG"
+      "company_name": "grüüün GmbH & Co. KG"
     },
     {
       "bdew_code": "9985049000008",
