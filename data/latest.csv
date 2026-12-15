@@ -417,7 +417,7 @@ bdew_code,market_function,role_code,company_uid,company_name,company_id,code_row
 9900293000000,Netzbetreiber,NB,661218,Hertener Stadtwerke GmbH,1321,2476
 9900295000008,Netzbetreiber,NB,661219,Herzo Werke GmbH,1322,2481
 9900298000005,Netzbetreiber,NB,662096,Stadtwerke Hilden GmbH,2208,4524
-9900299000004,Netzbetreiber,NB,660872,EVI Energieversorgung Hildesheim GmbH & Co. KG,974,1591
+9900299000004,Netzbetreiber,NB,660872,EVI Energieversorgung Hildesheim AG & Co. KG,974,1591
 9900300000000,Netzbetreiber,NB,660540,Elektrizitätswerk Hindelang eG,640,852
 9900302000008,Netzbetreiber,NB,662098,Stadtwerke Hockenheim,2210,4529
 9900304000006,Netzbetreiber,NB,661222,Stadtwerke Hof Energie+Wasser GmbH,1326,2489
@@ -1344,7 +1344,7 @@ bdew_code,market_function,role_code,company_uid,company_name,company_id,code_row
 9903821000004,Lieferant,LF,661049,Gemeindewerke Holzkirchen GmbH,1152,2046
 9903822000003,Lieferant,LF,662356,Stadtwerke Wertheim GmbH,2468,5527
 9903823000002,Lieferant,LF,661219,Herzo Werke GmbH,1322,2484
-9903824000001,Lieferant,LF,660872,EVI Energieversorgung Hildesheim GmbH & Co. KG,974,1592
+9903824000001,Lieferant,LF,660872,EVI Energieversorgung Hildesheim AG & Co. KG,974,1592
 9903825000000,Lieferant,LF,661666,PASM Power and Air Condition Solution Management GmbH,1774,3336
 9903826000009,Lieferant,LF,662478,SWN Stadtwerke Neustadt GmbH,2590,4889
 9903827000008,Lieferant,LF,660883,EVU Späth e.K.,986,897
@@ -2156,7 +2156,7 @@ bdew_code,market_function,role_code,company_uid,company_name,company_id,code_row
 9905547000003,Bilanzkreisverantwortlicher,BKV,661196,Harz Energie Netz GmbH,1299,2428
 9905549000001,Bilanzkreisverantwortlicher,BKV,660791,EnergyLink Direkt GmbH & Co. KG,893,1423
 9905550000008,Bilanzkreisverantwortlicher,BKV,661263,IndependentPower GmbH & Co. KG,1367,2547
-9905552000006,Messstellenbetreiber,MSB,660872,EVI Energieversorgung Hildesheim GmbH & Co. KG,974,1590
+9905552000006,Messstellenbetreiber,MSB,660872,EVI Energieversorgung Hildesheim AG & Co. KG,974,1590
 9905554000004,Bilanzkreisverantwortlicher,BKV,660004,Stadtwerke Duisburg AG,58,4163
 9905556000002,Bilanzkreisverantwortlicher,BKV,660422,e-netz Südhessen AG,521,539
 9905557000001,Bilanzkreisverantwortlicher,BKV,661962,StWB Stadtwerke Brandenburg an der Havel GmbH & Co. KG,2072,4028
@@ -2215,7 +2215,7 @@ bdew_code,market_function,role_code,company_uid,company_name,company_id,code_row
 9905645000004,Messstellenbetreiber,MSB,662634,Vereinigte Wertach-Elektrizitätswerke GmbH,2748,6214
 9905647000002,Messstellenbetreiber,MSB,661952,Stadtwerke Bliestal GmbH,2062,3987
 9905648000001,Lieferant,LF,660785,Energy2market GmbH,887,1411
-9905649000000,Bilanzkreisverantwortlicher,BKV,660872,EVI Energieversorgung Hildesheim GmbH & Co. KG,974,1594
+9905649000000,Bilanzkreisverantwortlicher,BKV,660872,EVI Energieversorgung Hildesheim AG & Co. KG,974,1594
 9905651000006,Bilanzkreisverantwortlicher,BKV,661081,Gemeindewerke Schönkirchen GmbH,1184,2144
 9905657000000,Bilanzkreisverantwortlicher,BKV,662355,Stadtwerke Wernigerode GmbH,2467,5523
 9905659000008,Lieferant,LF,662740,WSW Wuppertaler Stadtwerke GmbH,2855,6429
@@ -5422,8 +5422,8 @@ bdew_code,market_function,role_code,company_uid,company_name,company_id,code_row
 9980012000001,Einsatzverantwortlicher,EIV,665553,Thomas Dörr,57325,61432
 9980013000000,Einsatzverantwortlicher,EIV,665554,EMA GmbH & Co. KG Sonnenberg,57326,61433
 9980015000008,Betreiber einer technischen Ressource,BTR,669677,Netze Calw GmbH,61458,61435
-9980016000007,Einsatzverantwortlicher,EIV,660872,EVI Energieversorgung Hildesheim GmbH & Co. KG,974,61436
-9980017000006,Betreiber einer technischen Ressource,BTR,660872,EVI Energieversorgung Hildesheim GmbH & Co. KG,974,61437
+9980016000007,Einsatzverantwortlicher,EIV,660872,EVI Energieversorgung Hildesheim AG & Co. KG,974,61436
+9980017000006,Betreiber einer technischen Ressource,BTR,660872,EVI Energieversorgung Hildesheim AG & Co. KG,974,61437
 9980019000004,Einsatzverantwortlicher,EIV,665557,Andre Heise,57329,61439
 9980024000007,Betreiber einer technischen Ressource,BTR,662206,Stadtwerke Norderney GmbH,2318,61444
 9980025000006,Einsatzverantwortlicher,EIV,662206,Stadtwerke Norderney GmbH,2318,61445
@@ -9145,5 +9145,8 @@ bdew_code,market_function,role_code,company_uid,company_name,company_id,code_row
 9985931000009,Bilanzkreisverantwortlicher,BKV,670625,Nofar Energy Markets SP z. o.o.,64420,68571
 9985932000008,Einsatzverantwortlicher,EIV,662482,SWR Energie GmbH & Co. KG,2594,68572
 9985933000007,Betreiber einer technischen Ressource,BTR,662482,SWR Energie GmbH & Co. KG,2594,68573
+9985934000006,Betreiber einer technischen Ressource,BTR,670627,OMB Office Management Brämer,64422,68574
+9985935000005,Energieserviceanbieter des Anschlussnutzers,ESA,670642,Solar Invoice UG (haftungsbeschränkt),64437,68575
+9985936000004,Messstellenbetreiber,MSB,669234,QuartierKraft GmbH,61015,68576
 9987098000005,Lieferant,LF,663221,Knauber Erdgas GmbH,3354,7408
 9987099000004,Lieferant,LF,663222,Stadtwerke Rodgau Energie GmbH,3355,7409

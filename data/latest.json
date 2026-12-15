@@ -2,23 +2,23 @@
   "meta": {
     "dataset": {
       "name": "MPID Radar",
-      "version": "2026-12-14",
-      "published_at": "2026-12-14T15:38:02+00:00",
-      "content_hash": "767feba25a4ca5994b13e143767b9eca572df83eb0ada6205d803508eeefc361"
+      "version": "2026-12-15",
+      "published_at": "2026-12-15T20:19:49+00:00",
+      "content_hash": "8a9e9f973860c208f81e3ca0a947baa578750fe0f069b7a5ab0c1589200ed238"
     },
     "source": {
       "name": "BDEW code directory",
       "url": "https://bdew-codes.de/Codenumbers/BDEWCodes/CodeOverview",
-      "observed_at": "2026-12-14T15:35:05.101403+00:00",
+      "observed_at": "2026-12-15T20:16:50.256341+00:00",
       "filter": ""
     },
     "records": {
-      "companies": 4387,
-      "market_partners": 9148,
+      "companies": 4389,
+      "market_partners": 9151,
       "errors": 0
     },
     "processing": {
-      "cleaned_at": "2026-12-14T15:35:05.101403+00:00",
+      "cleaned_at": "2026-12-15T20:16:50.256341+00:00",
       "dropped_fields": [
         "contact_name"
       ],
@@ -4014,7 +4014,7 @@
     {
       "company_id": 974,
       "company_uid": 660872,
-      "company_name": "EVI Energieversorgung Hildesheim GmbH & Co. KG"
+      "company_name": "EVI Energieversorgung Hildesheim AG & Co. KG"
     },
     {
       "company_id": 977,
@@ -11952,6 +11952,11 @@
       "company_name": "OKE GmbH"
     },
     {
+      "company_id": 64422,
+      "company_uid": 670627,
+      "company_name": "OMB Office Management Brämer"
+    },
+    {
       "company_id": 1755,
       "company_uid": 661647,
       "company_name": "OMV Gas Marketing & Trading GmbH"
@@ -14955,6 +14960,11 @@
       "company_id": 57773,
       "company_uid": 666001,
       "company_name": "Solar GbR Roland Pfeiffer"
+    },
+    {
+      "company_id": 64437,
+      "company_uid": 670642,
+      "company_name": "Solar Invoice UG (haftungsbeschränkt)"
     },
     {
       "company_id": 59086,
@@ -25742,7 +25752,7 @@
       "code_row_id": 1591,
       "company_id": 974,
       "company_uid": 660872,
-      "company_name": "EVI Energieversorgung Hildesheim GmbH & Co. KG"
+      "company_name": "EVI Energieversorgung Hildesheim AG & Co. KG"
     },
     {
       "bdew_code": "9900300000000",
@@ -34085,7 +34095,7 @@
       "code_row_id": 1592,
       "company_id": 974,
       "company_uid": 660872,
-      "company_name": "EVI Energieversorgung Hildesheim GmbH & Co. KG"
+      "company_name": "EVI Energieversorgung Hildesheim AG & Co. KG"
     },
     {
       "bdew_code": "9903825000000",
@@ -41393,7 +41403,7 @@
       "code_row_id": 1590,
       "company_id": 974,
       "company_uid": 660872,
-      "company_name": "EVI Energieversorgung Hildesheim GmbH & Co. KG"
+      "company_name": "EVI Energieversorgung Hildesheim AG & Co. KG"
     },
     {
       "bdew_code": "9905554000004",
@@ -41924,7 +41934,7 @@
       "code_row_id": 1594,
       "company_id": 974,
       "company_uid": 660872,
-      "company_name": "EVI Energieversorgung Hildesheim GmbH & Co. KG"
+      "company_name": "EVI Energieversorgung Hildesheim AG & Co. KG"
     },
     {
       "bdew_code": "9905651000006",
@@ -70787,7 +70797,7 @@
       "code_row_id": 61436,
       "company_id": 974,
       "company_uid": 660872,
-      "company_name": "EVI Energieversorgung Hildesheim GmbH & Co. KG"
+      "company_name": "EVI Energieversorgung Hildesheim AG & Co. KG"
     },
     {
       "bdew_code": "9980017000006",
@@ -70796,7 +70806,7 @@
       "code_row_id": 61437,
       "company_id": 974,
       "company_uid": 660872,
-      "company_name": "EVI Energieversorgung Hildesheim GmbH & Co. KG"
+      "company_name": "EVI Energieversorgung Hildesheim AG & Co. KG"
     },
     {
       "bdew_code": "9980019000004",
@@ -104286,6 +104296,33 @@
       "company_id": 2594,
       "company_uid": 662482,
       "company_name": "SWR Energie GmbH & Co. KG"
+    },
+    {
+      "bdew_code": "9985934000006",
+      "market_function": "Betreiber einer technischen Ressource",
+      "role_code": "BTR",
+      "code_row_id": 68574,
+      "company_id": 64422,
+      "company_uid": 670627,
+      "company_name": "OMB Office Management Brämer"
+    },
+    {
+      "bdew_code": "9985935000005",
+      "market_function": "Energieserviceanbieter des Anschlussnutzers",
+      "role_code": "ESA",
+      "code_row_id": 68575,
+      "company_id": 64437,
+      "company_uid": 670642,
+      "company_name": "Solar Invoice UG (haftungsbeschränkt)"
+    },
+    {
+      "bdew_code": "9985936000004",
+      "market_function": "Messstellenbetreiber",
+      "role_code": "MSB",
+      "code_row_id": 68576,
+      "company_id": 61015,
+      "company_uid": 669234,
+      "company_name": "QuartierKraft GmbH"
     },
     {
       "bdew_code": "9987098000005",
