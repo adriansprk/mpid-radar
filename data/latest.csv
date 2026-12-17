@@ -2727,7 +2727,6 @@ bdew_code,market_function,role_code,company_uid,company_name,company_id,code_row
 9906576000006,Messstellenbetreiber,MSB,661929,Stadtwerke Bad Tölz GmbH,2039,3913
 9906578000004,Lieferant,LF,660214,Bayernwerk Natur GmbH,311,188
 9906580000000,Messstellenbetreiber,MSB,661049,Gemeindewerke Holzkirchen GmbH,1152,2048
-9906585000005,Messstellenbetreiber,MSB,661869,SSW-Stadtwerke St. Wendel GmbH & Co. KG,1979,3688
 9906588000002,Messstellenbetreiber,MSB,662189,Stadtwerke Neunburg vorm Wald Strom GmbH,2301,4864
 9906591000007,Messstellenbetreiber,MSB,662110,Stadtwerke Iserlohn GmbH,2222,4567
 9906592000006,Messstellenbetreiber,MSB,661446,Maintal-Werke Gesellschaft mit beschränkter Haftung - Stadtwerke der Stadt Maintal -,1552,2901
@@ -9121,6 +9120,7 @@ bdew_code,market_function,role_code,company_uid,company_name,company_id,code_row
 9985899000000,Bilanzkreisverantwortlicher,BKV,670519,Next Gen Energy ApS,64313,68536
 9985902000004,Netznutzer ohne All-Inklusiv-Vertrag,NN,670370,Kyon-42 Battery Storage GmbH,64163,68539
 9985903000003,Netznutzer ohne All-Inklusiv-Vertrag,NN,670371,Kyon-26 Battery Storage GmbH,64164,68540
+9985904000002,Lieferant,LF,670528,17er Kommunalpartner GmbH,64322,68541
 9985905000001,Energieserviceanbieter des Anschlussnutzers,ESA,665154,LEW Wasserkraft GmbH,56926,68542
 9985906000000,Energieserviceanbieter des Anschlussnutzers,ESA,670533,iqbi B.V.,64327,68543
 9985907000009,Bilanzkreisverantwortlicher,BKV,670538,Flame Power & Gas SA,64332,68545

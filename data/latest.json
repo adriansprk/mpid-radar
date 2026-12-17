@@ -2,23 +2,23 @@
   "meta": {
     "dataset": {
       "name": "MPID Radar",
-      "version": "2026-12-15",
-      "published_at": "2026-12-15T20:19:49+00:00",
-      "content_hash": "8a9e9f973860c208f81e3ca0a947baa578750fe0f069b7a5ab0c1589200ed238"
+      "version": "2026-12-17",
+      "published_at": "2026-12-17T07:18:06+00:00",
+      "content_hash": "ee370bb36bc1dd8066e808ee1309924cb2ca5c99dadc430876c36f60f9579205"
     },
     "source": {
       "name": "BDEW code directory",
       "url": "https://bdew-codes.de/Codenumbers/BDEWCodes/CodeOverview",
-      "observed_at": "2026-12-15T20:16:50.256341+00:00",
+      "observed_at": "2026-12-17T07:12:53.327254+00:00",
       "filter": ""
     },
     "records": {
-      "companies": 4389,
+      "companies": 4390,
       "market_partners": 9151,
       "errors": 0
     },
     "processing": {
-      "cleaned_at": "2026-12-15T20:16:50.256341+00:00",
+      "cleaned_at": "2026-12-17T07:12:53.327254+00:00",
       "dropped_fields": [
         "contact_name"
       ],
@@ -75,6 +75,11 @@
       "company_id": 579,
       "company_uid": 660480,
       "company_name": "-EHA- Energie-Handels-Gesellschaft mbH & Co. KG"
+    },
+    {
+      "company_id": 64322,
+      "company_uid": 670528,
+      "company_name": "17er Kommunalpartner GmbH"
     },
     {
       "company_id": 3521,
@@ -46534,15 +46539,6 @@
       "company_id": 1152,
       "company_uid": 661049,
       "company_name": "Gemeindewerke Holzkirchen GmbH"
-    },
-    {
-      "bdew_code": "9906585000005",
-      "market_function": "Messstellenbetreiber",
-      "role_code": "MSB",
-      "code_row_id": 3688,
-      "company_id": 1979,
-      "company_uid": 661869,
-      "company_name": "SSW-Stadtwerke St. Wendel GmbH & Co. KG"
     },
     {
       "bdew_code": "9906588000002",
@@ -104080,6 +104076,15 @@
       "company_id": 64164,
       "company_uid": 670371,
       "company_name": "Kyon-26 Battery Storage GmbH"
+    },
+    {
+      "bdew_code": "9985904000002",
+      "market_function": "Lieferant",
+      "role_code": "LF",
+      "code_row_id": 68541,
+      "company_id": 64322,
+      "company_uid": 670528,
+      "company_name": "17er Kommunalpartner GmbH"
     },
     {
       "bdew_code": "9985905000001",

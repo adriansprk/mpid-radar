@@ -2,44 +2,8 @@
   "old_meta": {
     "dataset": {
       "name": "MPID Radar",
-      "version": "2026-12-14",
-      "published_at": "2026-12-14T15:38:02+00:00",
-      "content_hash": "767feba25a4ca5994b13e143767b9eca572df83eb0ada6205d803508eeefc361"
-    },
-    "source": {
-      "name": "BDEW code directory",
-      "url": "https://bdew-codes.de/Codenumbers/BDEWCodes/CodeOverview",
-      "observed_at": "2026-12-14T15:35:05.101403+00:00",
-      "filter": ""
-    },
-    "records": {
-      "companies": 4387,
-      "market_partners": 9148,
-      "errors": 0
-    },
-    "processing": {
-      "cleaned_at": "2026-12-14T15:35:05.101403+00:00",
-      "dropped_fields": [
-        "contact_name"
-      ],
-      "normalization": {
-        "companies_normalized": 78,
-        "codes_normalized": 120
-      },
-      "unknown_roles": [],
-      "duplicate_company_names": {
-        "SWE Netz GmbH": [
-          2570,
-          2571
-        ]
-      }
-    }
-  },
-  "new_meta": {
-    "dataset": {
-      "name": "MPID Radar",
       "version": "2026-12-15",
-      "published_at": "2026-12-15T20:16:50.256341+00:00",
+      "published_at": "2026-12-15T20:19:49+00:00",
       "content_hash": "8a9e9f973860c208f81e3ca0a947baa578750fe0f069b7a5ab0c1589200ed238"
     },
     "source": {
@@ -71,122 +35,78 @@
       }
     }
   },
+  "new_meta": {
+    "dataset": {
+      "name": "MPID Radar",
+      "version": "2026-12-17",
+      "published_at": "2026-12-17T07:12:53.327254+00:00",
+      "content_hash": "ee370bb36bc1dd8066e808ee1309924cb2ca5c99dadc430876c36f60f9579205"
+    },
+    "source": {
+      "name": "BDEW code directory",
+      "url": "https://bdew-codes.de/Codenumbers/BDEWCodes/CodeOverview",
+      "observed_at": "2026-12-17T07:12:53.327254+00:00",
+      "filter": ""
+    },
+    "records": {
+      "companies": 4390,
+      "market_partners": 9151,
+      "errors": 0
+    },
+    "processing": {
+      "cleaned_at": "2026-12-17T07:12:53.327254+00:00",
+      "dropped_fields": [
+        "contact_name"
+      ],
+      "normalization": {
+        "companies_normalized": 78,
+        "codes_normalized": 120
+      },
+      "unknown_roles": [],
+      "duplicate_company_names": {
+        "SWE Netz GmbH": [
+          2570,
+          2571
+        ]
+      }
+    }
+  },
   "codes_added": [
     {
-      "bdew_code": "9985934000006",
-      "market_function": "Betreiber einer technischen Ressource",
-      "role_code": "BTR",
-      "code_row_id": 68574,
-      "company_id": 64422,
-      "company_uid": 670627,
-      "company_name": "OMB Office Management Brämer"
-    },
+      "bdew_code": "9985904000002",
+      "market_function": "Lieferant",
+      "role_code": "LF",
+      "code_row_id": 68541,
+      "company_id": 64322,
+      "company_uid": 670528,
+      "company_name": "17er Kommunalpartner GmbH"
+    }
+  ],
+  "codes_removed": [
     {
-      "bdew_code": "9985935000005",
-      "market_function": "Energieserviceanbieter des Anschlussnutzers",
-      "role_code": "ESA",
-      "code_row_id": 68575,
-      "company_id": 64437,
-      "company_uid": 670642,
-      "company_name": "Solar Invoice UG (haftungsbeschränkt)"
-    },
-    {
-      "bdew_code": "9985936000004",
+      "bdew_code": "9906585000005",
       "market_function": "Messstellenbetreiber",
       "role_code": "MSB",
-      "code_row_id": 68576,
-      "company_id": 61015,
-      "company_uid": 669234,
-      "company_name": "QuartierKraft GmbH"
+      "code_row_id": 3688,
+      "company_id": 1979,
+      "company_uid": 661869,
+      "company_name": "SSW-Stadtwerke St. Wendel GmbH & Co. KG"
     }
   ],
-  "codes_removed": [],
-  "codes_changed": [
-    {
-      "code_row_id": 1590,
-      "bdew_code": "9905552000006",
-      "changes": {
-        "company_name": {
-          "old": "EVI Energieversorgung Hildesheim GmbH & Co. KG",
-          "new": "EVI Energieversorgung Hildesheim AG & Co. KG"
-        }
-      }
-    },
-    {
-      "code_row_id": 1591,
-      "bdew_code": "9900299000004",
-      "changes": {
-        "company_name": {
-          "old": "EVI Energieversorgung Hildesheim GmbH & Co. KG",
-          "new": "EVI Energieversorgung Hildesheim AG & Co. KG"
-        }
-      }
-    },
-    {
-      "code_row_id": 1592,
-      "bdew_code": "9903824000001",
-      "changes": {
-        "company_name": {
-          "old": "EVI Energieversorgung Hildesheim GmbH & Co. KG",
-          "new": "EVI Energieversorgung Hildesheim AG & Co. KG"
-        }
-      }
-    },
-    {
-      "code_row_id": 1594,
-      "bdew_code": "9905649000000",
-      "changes": {
-        "company_name": {
-          "old": "EVI Energieversorgung Hildesheim GmbH & Co. KG",
-          "new": "EVI Energieversorgung Hildesheim AG & Co. KG"
-        }
-      }
-    },
-    {
-      "code_row_id": 61436,
-      "bdew_code": "9980016000007",
-      "changes": {
-        "company_name": {
-          "old": "EVI Energieversorgung Hildesheim GmbH & Co. KG",
-          "new": "EVI Energieversorgung Hildesheim AG & Co. KG"
-        }
-      }
-    },
-    {
-      "code_row_id": 61437,
-      "bdew_code": "9980017000006",
-      "changes": {
-        "company_name": {
-          "old": "EVI Energieversorgung Hildesheim GmbH & Co. KG",
-          "new": "EVI Energieversorgung Hildesheim AG & Co. KG"
-        }
-      }
-    }
-  ],
+  "codes_changed": [],
   "companies_added_ids": [
-    64422,
-    64437
+    64322
   ],
   "companies_removed_ids": [],
-  "companies_changed": [
-    {
-      "company_id": 974,
-      "changes": {
-        "company_name": {
-          "old": "EVI Energieversorgung Hildesheim GmbH & Co. KG",
-          "new": "EVI Energieversorgung Hildesheim AG & Co. KG"
-        }
-      }
-    }
-  ],
+  "companies_changed": [],
   "summary": {
-    "codes_added": 3,
-    "codes_removed": 0,
-    "codes_changed": 6,
+    "codes_added": 1,
+    "codes_removed": 1,
+    "codes_changed": 0,
     "codes_recoded": 0,
-    "companies_added": 2,
+    "companies_added": 1,
     "companies_removed": 0,
-    "companies_changed": 1
+    "companies_changed": 0
   },
   "old": "../public/data/latest.json",
   "new": "../data-new/latest.json"
