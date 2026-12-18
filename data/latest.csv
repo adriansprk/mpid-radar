@@ -101,7 +101,6 @@ bdew_code,market_function,role_code,company_uid,company_name,company_id,code_row
 4270000696107,Bilanzkreisverantwortlicher,BKV,664655,Engelhart CTP Renewables GmbH,41532,45520
 4270005301709,Lieferant,LF,670298,Eddy Grid Germany GmbH,64091,68433
 4333272000000,Einsatzverantwortlicher,EIV,667397,Viktor Nußbaumer Bestes für Küche und Gastlichkeit GmbH & Co. KG,59169,64613
-4388040000003,Messstellenbetreiber,MSB,669337,Transgourmet Deutschland GmbH & Co. OHG,61118,66673
 4399901729759,Netzbetreiber,NB,660641,Energie- und Wasserversorgung Bruchsal GmbH,742,1066
 4399901903883,Lieferant,LF,662223,"Stadtwerke Peine, Gesellschaft mit beschränkter Haftung",2335,4998
 4399902034364,Lieferant,LF,660937,E.VITA GmbH,1040,1758
@@ -4507,8 +4506,8 @@ bdew_code,market_function,role_code,company_uid,company_name,company_id,code_row
 9978625000005,Lieferant,LF,664339,KDK Kommunale Dienstleistungsgesellschaft Kaiserslautern mbH,23369,29364
 9978627000003,Lieferant,LF,664341,Weiler Wärme eG,23371,29366
 9978628000002,Messstellenbetreiber,MSB,662399,Stauferwerk GmbH & Co. KG,2511,29367
-9978631000007,Bilanzkreisverantwortlicher,BKV,660108,Mer Germany GmbH,200,29371
-9978632000006,Lieferant,LF,660108,Mer Germany GmbH,200,29372
+9978631000007,Bilanzkreisverantwortlicher,BKV,670663,LichtBlick eMobility Business Solutions GmbH,64458,29371
+9978632000006,Lieferant,LF,670663,LichtBlick eMobility Business Solutions GmbH,64458,29372
 9978634000004,Messstellenbetreiber,MSB,664349,Energie- und Wirtschaftsberatung Herbert Oepen,23379,29376
 9978637000001,Messstellenbetreiber,MSB,664243,Infraserv Netze GmbH,21290,29379
 9978642000004,Lieferant,LF,664354,Stadtwerke Voerde Gesellschaft mit beschränkter Haftung,23384,29384
@@ -4536,7 +4535,7 @@ bdew_code,market_function,role_code,company_uid,company_name,company_id,code_row
 9978685000003,Bilanzkreisverantwortlicher,BKV,662140,Stadtwerke Leine-Solling GmbH,2252,32414
 9978686000002,Messstellenbetreiber,MSB,664409,Rhegio Dienstleistungen GmbH,26417,32415
 9978687000001,Messstellenbetreiber,MSB,662197,Stadtwerke Neustadt a. Rbge. GmbH,2309,32416
-9978688000000,Messstellenbetreiber,MSB,660108,Mer Germany GmbH,200,32417
+9978688000000,Messstellenbetreiber,MSB,670663,LichtBlick eMobility Business Solutions GmbH,64458,32417
 9978690000006,Messstellenbetreiber,MSB,660040,Ahrtal-Werke GmbH,98,33412
 9978692000004,Lieferant,LF,663250,E6,3383,33415
 9978694000002,Lieferant,LF,664421,Walter Fritz Deutsche Gesellschaft für Energieversorgung mbH,27419,33417
@@ -9124,6 +9123,7 @@ bdew_code,market_function,role_code,company_uid,company_name,company_id,code_row
 9985905000001,Energieserviceanbieter des Anschlussnutzers,ESA,665154,LEW Wasserkraft GmbH,56926,68542
 9985906000000,Energieserviceanbieter des Anschlussnutzers,ESA,670533,iqbi B.V.,64327,68543
 9985907000009,Bilanzkreisverantwortlicher,BKV,670538,Flame Power & Gas SA,64332,68545
+9985910000004,Lieferant,LF,669160,BILSTEIN GmbH & Co. KG,60941,68548
 9985911000003,Betreiber einer technischen Ressource,BTR,668772,Rasche & Weßler GmbH,60553,68549
 9985913000001,Energieserviceanbieter des Anschlussnutzers,ESA,670564,SOLVUR,64358,68552
 9985914000000,Energieserviceanbieter des Anschlussnutzers,ESA,670566,SMS - GmbH & Co. KG,64360,68553
@@ -9148,5 +9148,6 @@ bdew_code,market_function,role_code,company_uid,company_name,company_id,code_row
 9985934000006,Betreiber einer technischen Ressource,BTR,670627,OMB Office Management Brämer,64422,68574
 9985935000005,Energieserviceanbieter des Anschlussnutzers,ESA,670642,Solar Invoice UG (haftungsbeschränkt),64437,68575
 9985936000004,Messstellenbetreiber,MSB,669234,QuartierKraft GmbH,61015,68576
+9985938000002,Betreiber einer technischen Ressource,BTR,670611,Brandenburger Dienstleistungen Gesellschaft mit beschränkter Haftung,64406,68578
 9987098000005,Lieferant,LF,663221,Knauber Erdgas GmbH,3354,7408
 9987099000004,Lieferant,LF,663222,Stadtwerke Rodgau Energie GmbH,3355,7409

@@ -2,23 +2,23 @@
   "meta": {
     "dataset": {
       "name": "MPID Radar",
-      "version": "2026-12-17",
-      "published_at": "2026-12-17T07:18:06+00:00",
-      "content_hash": "ee370bb36bc1dd8066e808ee1309924cb2ca5c99dadc430876c36f60f9579205"
+      "version": "2026-12-18",
+      "published_at": "2026-12-18T06:35:50+00:00",
+      "content_hash": "4683a99129fe3599a39cb6e5587ce699e4f08fdef73f92c21546f4b214b60bdd"
     },
     "source": {
       "name": "BDEW code directory",
       "url": "https://bdew-codes.de/Codenumbers/BDEWCodes/CodeOverview",
-      "observed_at": "2026-12-17T07:12:53.327254+00:00",
+      "observed_at": "2026-12-18T06:30:49.699823+00:00",
       "filter": ""
     },
     "records": {
       "companies": 4390,
-      "market_partners": 9151,
+      "market_partners": 9152,
       "errors": 0
     },
     "processing": {
-      "cleaned_at": "2026-12-17T07:12:53.327254+00:00",
+      "cleaned_at": "2026-12-18T06:30:49.699823+00:00",
       "dropped_fields": [
         "contact_name"
       ],
@@ -2005,6 +2005,11 @@
       "company_id": 370,
       "company_uid": 660271,
       "company_name": "Brainchild Capital Investments BV"
+    },
+    {
+      "company_id": 64406,
+      "company_uid": 670611,
+      "company_name": "Brandenburger Dienstleistungen Gesellschaft mit beschränkter Haftung"
     },
     {
       "company_id": 21323,
@@ -10292,6 +10297,11 @@
       "company_name": "LichtBlick SE"
     },
     {
+      "company_id": 64458,
+      "company_uid": 670663,
+      "company_name": "LichtBlick eMobility Business Solutions GmbH"
+    },
+    {
       "company_id": 59381,
       "company_uid": 667609,
       "company_name": "Lichtenheldt GmbH Pharmazeutische Fabrik"
@@ -10930,11 +10940,6 @@
       "company_id": 1576,
       "company_uid": 661470,
       "company_name": "Meißener Stadtwerke GmbH"
-    },
-    {
-      "company_id": 200,
-      "company_uid": 660108,
-      "company_name": "Mer Germany GmbH"
     },
     {
       "company_id": 50626,
@@ -19062,11 +19067,6 @@
       "company_name": "Trafigura Trading (Europe) Sàrl"
     },
     {
-      "company_id": 61118,
-      "company_uid": 669337,
-      "company_name": "Transgourmet Deutschland GmbH & Co. OHG"
-    },
-    {
       "company_id": 2653,
       "company_uid": 662539,
       "company_name": "TransnetBW GmbH"
@@ -22905,15 +22905,6 @@
       "company_id": 59169,
       "company_uid": 667397,
       "company_name": "Viktor Nußbaumer Bestes für Küche und Gastlichkeit GmbH & Co. KG"
-    },
-    {
-      "bdew_code": "4388040000003",
-      "market_function": "Messstellenbetreiber",
-      "role_code": "MSB",
-      "code_row_id": 66673,
-      "company_id": 61118,
-      "company_uid": 669337,
-      "company_name": "Transgourmet Deutschland GmbH & Co. OHG"
     },
     {
       "bdew_code": "4399901729759",
@@ -62565,18 +62556,18 @@
       "market_function": "Bilanzkreisverantwortlicher",
       "role_code": "BKV",
       "code_row_id": 29371,
-      "company_id": 200,
-      "company_uid": 660108,
-      "company_name": "Mer Germany GmbH"
+      "company_id": 64458,
+      "company_uid": 670663,
+      "company_name": "LichtBlick eMobility Business Solutions GmbH"
     },
     {
       "bdew_code": "9978632000006",
       "market_function": "Lieferant",
       "role_code": "LF",
       "code_row_id": 29372,
-      "company_id": 200,
-      "company_uid": 660108,
-      "company_name": "Mer Germany GmbH"
+      "company_id": 64458,
+      "company_uid": 670663,
+      "company_name": "LichtBlick eMobility Business Solutions GmbH"
     },
     {
       "bdew_code": "9978634000004",
@@ -62826,9 +62817,9 @@
       "market_function": "Messstellenbetreiber",
       "role_code": "MSB",
       "code_row_id": 32417,
-      "company_id": 200,
-      "company_uid": 660108,
-      "company_name": "Mer Germany GmbH"
+      "company_id": 64458,
+      "company_uid": 670663,
+      "company_name": "LichtBlick eMobility Business Solutions GmbH"
     },
     {
       "bdew_code": "9978690000006",
@@ -104114,6 +104105,15 @@
       "company_name": "Flame Power & Gas SA"
     },
     {
+      "bdew_code": "9985910000004",
+      "market_function": "Lieferant",
+      "role_code": "LF",
+      "code_row_id": 68548,
+      "company_id": 60941,
+      "company_uid": 669160,
+      "company_name": "BILSTEIN GmbH & Co. KG"
+    },
+    {
       "bdew_code": "9985911000003",
       "market_function": "Betreiber einer technischen Ressource",
       "role_code": "BTR",
@@ -104328,6 +104328,15 @@
       "company_id": 61015,
       "company_uid": 669234,
       "company_name": "QuartierKraft GmbH"
+    },
+    {
+      "bdew_code": "9985938000002",
+      "market_function": "Betreiber einer technischen Ressource",
+      "role_code": "BTR",
+      "code_row_id": 68578,
+      "company_id": 64406,
+      "company_uid": 670611,
+      "company_name": "Brandenburger Dienstleistungen Gesellschaft mit beschränkter Haftung"
     },
     {
       "bdew_code": "9987098000005",
