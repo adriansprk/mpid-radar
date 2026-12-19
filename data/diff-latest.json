@@ -2,44 +2,8 @@
   "old_meta": {
     "dataset": {
       "name": "MPID Radar",
-      "version": "2026-12-17",
-      "published_at": "2026-12-17T07:18:06+00:00",
-      "content_hash": "ee370bb36bc1dd8066e808ee1309924cb2ca5c99dadc430876c36f60f9579205"
-    },
-    "source": {
-      "name": "BDEW code directory",
-      "url": "https://bdew-codes.de/Codenumbers/BDEWCodes/CodeOverview",
-      "observed_at": "2026-12-17T07:12:53.327254+00:00",
-      "filter": ""
-    },
-    "records": {
-      "companies": 4390,
-      "market_partners": 9151,
-      "errors": 0
-    },
-    "processing": {
-      "cleaned_at": "2026-12-17T07:12:53.327254+00:00",
-      "dropped_fields": [
-        "contact_name"
-      ],
-      "normalization": {
-        "companies_normalized": 78,
-        "codes_normalized": 120
-      },
-      "unknown_roles": [],
-      "duplicate_company_names": {
-        "SWE Netz GmbH": [
-          2570,
-          2571
-        ]
-      }
-    }
-  },
-  "new_meta": {
-    "dataset": {
-      "name": "MPID Radar",
       "version": "2026-12-18",
-      "published_at": "2026-12-18T06:30:49.699823+00:00",
+      "published_at": "2026-12-18T06:35:50+00:00",
       "content_hash": "4683a99129fe3599a39cb6e5587ce699e4f08fdef73f92c21546f4b214b60bdd"
     },
     "source": {
@@ -71,97 +35,67 @@
       }
     }
   },
-  "codes_added": [
-    {
-      "bdew_code": "9985910000004",
-      "market_function": "Lieferant",
-      "role_code": "LF",
-      "code_row_id": 68548,
-      "company_id": 60941,
-      "company_uid": 669160,
-      "company_name": "BILSTEIN GmbH & Co. KG"
+  "new_meta": {
+    "dataset": {
+      "name": "MPID Radar",
+      "version": "2026-12-19",
+      "published_at": "2026-12-19T06:08:42.971632+00:00",
+      "content_hash": "64378c38429093c207214e1adf1f1856236f711f8dc979d8c544f7baa7303424"
     },
-    {
-      "bdew_code": "9985938000002",
-      "market_function": "Betreiber einer technischen Ressource",
-      "role_code": "BTR",
-      "code_row_id": 68578,
-      "company_id": 64406,
-      "company_uid": 670611,
-      "company_name": "Brandenburger Dienstleistungen Gesellschaft mit beschränkter Haftung"
+    "source": {
+      "name": "BDEW code directory",
+      "url": "https://bdew-codes.de/Codenumbers/BDEWCodes/CodeOverview",
+      "observed_at": "2026-12-19T06:08:42.971632+00:00",
+      "filter": ""
+    },
+    "records": {
+      "companies": 4389,
+      "market_partners": 9151,
+      "errors": 0
+    },
+    "processing": {
+      "cleaned_at": "2026-12-19T06:08:42.971632+00:00",
+      "dropped_fields": [
+        "contact_name"
+      ],
+      "normalization": {
+        "companies_normalized": 78,
+        "codes_normalized": 120
+      },
+      "unknown_roles": [],
+      "duplicate_company_names": {
+        "SWE Netz GmbH": [
+          2570,
+          2571
+        ]
+      }
     }
-  ],
+  },
+  "codes_added": [],
   "codes_removed": [
     {
-      "bdew_code": "4388040000003",
-      "market_function": "Messstellenbetreiber",
-      "role_code": "MSB",
-      "code_row_id": 66673,
-      "company_id": 61118,
-      "company_uid": 669337,
-      "company_name": "Transgourmet Deutschland GmbH & Co. OHG"
+      "bdew_code": "9985879000004",
+      "market_function": "Netznutzer ohne All-Inklusiv-Vertrag",
+      "role_code": "NN",
+      "code_row_id": 68514,
+      "company_id": 64253,
+      "company_uid": 670460,
+      "company_name": "Silbitz Guss GmbH"
     }
   ],
-  "codes_changed": [
-    {
-      "code_row_id": 29371,
-      "bdew_code": "9978631000007",
-      "changes": {
-        "company_uid": {
-          "old": 660108,
-          "new": 670663
-        },
-        "company_name": {
-          "old": "Mer Germany GmbH",
-          "new": "LichtBlick eMobility Business Solutions GmbH"
-        }
-      }
-    },
-    {
-      "code_row_id": 29372,
-      "bdew_code": "9978632000006",
-      "changes": {
-        "company_uid": {
-          "old": 660108,
-          "new": 670663
-        },
-        "company_name": {
-          "old": "Mer Germany GmbH",
-          "new": "LichtBlick eMobility Business Solutions GmbH"
-        }
-      }
-    },
-    {
-      "code_row_id": 32417,
-      "bdew_code": "9978688000000",
-      "changes": {
-        "company_uid": {
-          "old": 660108,
-          "new": 670663
-        },
-        "company_name": {
-          "old": "Mer Germany GmbH",
-          "new": "LichtBlick eMobility Business Solutions GmbH"
-        }
-      }
-    }
-  ],
-  "companies_added_ids": [
-    64406,
-    64458
-  ],
+  "codes_changed": [],
+  "companies_added_ids": [],
   "companies_removed_ids": [
-    200,
-    61118
+    64253
   ],
   "companies_changed": [],
   "summary": {
-    "codes_added": 2,
+    "codes_added": 0,
     "codes_removed": 1,
-    "codes_changed": 3,
+    "codes_changed": 0,
     "codes_recoded": 0,
-    "companies_added": 2,
-    "companies_removed": 2,
+    "companies_added": 0,
+    "companies_removed": 1,
     "companies_changed": 0
   },
   "old": "../public/data/latest.json",
