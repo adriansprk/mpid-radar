@@ -2,23 +2,23 @@
   "meta": {
     "dataset": {
       "name": "MPID Radar",
-      "version": "2026-12-24",
-      "published_at": "2026-12-24T07:26:04+00:00",
-      "content_hash": "d29bac455a080bf03bd26a5164ae528c5410c4aca0253e7cc8eb6f510b9ed2bc"
+      "version": "2026-12-31",
+      "published_at": "2026-12-31T07:59:46+00:00",
+      "content_hash": "0495aaf112d6ee4457a3c4af831edd440874235bba66cf3f84a1255af5dddf8d"
     },
     "source": {
       "name": "BDEW code directory",
       "url": "https://bdew-codes.de/Codenumbers/BDEWCodes/CodeOverview",
-      "observed_at": "2026-12-24T07:22:25.144135+00:00",
+      "observed_at": "2026-12-31T07:55:27.140748+00:00",
       "filter": ""
     },
     "records": {
-      "companies": 4390,
-      "market_partners": 9155,
+      "companies": 4385,
+      "market_partners": 9143,
       "errors": 0
     },
     "processing": {
-      "cleaned_at": "2026-12-24T07:22:25.144135+00:00",
+      "cleaned_at": "2026-12-31T07:55:27.140748+00:00",
       "dropped_fields": [
         "contact_name"
       ],
@@ -1665,11 +1665,6 @@
       "company_id": 61725,
       "company_uid": 669927,
       "company_name": "BeNiTho I eGbR"
-    },
-    {
-      "company_id": 59918,
-      "company_uid": 668137,
-      "company_name": "BePe Sola GmbH & Co. KG"
     },
     {
       "company_id": 332,
@@ -5275,11 +5270,6 @@
       "company_id": 818,
       "company_uid": 660717,
       "company_name": "Energieversorgung Apolda GmbH"
-    },
-    {
-      "company_id": 819,
-      "company_uid": 660718,
-      "company_name": "Energieversorgung Bad Bentheim GmbH & Co.KG"
     },
     {
       "company_id": 820,
@@ -9490,11 +9480,6 @@
       "company_id": 57439,
       "company_uid": 665667,
       "company_name": "Killian Solar GbR"
-    },
-    {
-      "company_id": 323,
-      "company_uid": 660226,
-      "company_name": "Kinect Energy Germany GmbH"
     },
     {
       "company_id": 63972,
@@ -21012,11 +20997,6 @@
       "company_name": "e:fs TechHub GmbH"
     },
     {
-      "company_id": 61135,
-      "company_uid": 669354,
-      "company_name": "eTASK Immobilien Software GmbH"
-    },
-    {
       "company_id": 58584,
       "company_uid": 666812,
       "company_name": "easyEIV GmbH"
@@ -21715,11 +21695,6 @@
       "company_id": 61080,
       "company_uid": 669299,
       "company_name": "sicos solutions GmbH"
-    },
-    {
-      "company_id": 61616,
-      "company_uid": 669818,
-      "company_name": "smile energy GmbH"
     },
     {
       "company_id": 58165,
@@ -43355,15 +43330,6 @@
       "company_name": "SWS Netze GmbH"
     },
     {
-      "bdew_code": "9905919000003",
-      "market_function": "Bilanzkreisverantwortlicher",
-      "role_code": "BKV",
-      "code_row_id": 206,
-      "company_id": 323,
-      "company_uid": 660226,
-      "company_name": "Kinect Energy Germany GmbH"
-    },
-    {
       "bdew_code": "9905921000009",
       "market_function": "Bilanzkreisverantwortlicher",
       "role_code": "BKV",
@@ -43526,15 +43492,6 @@
       "company_name": "SWISS KRONO TEX GmbH & Co. KG"
     },
     {
-      "bdew_code": "9905944000002",
-      "market_function": "Bilanzkreisverantwortlicher",
-      "role_code": "BKV",
-      "code_row_id": 4402,
-      "company_id": 2174,
-      "company_uid": 662062,
-      "company_name": "Stadtwerke Grevesmühlen GmbH"
-    },
-    {
       "bdew_code": "9905945000001",
       "market_function": "Lieferant",
       "role_code": "LF",
@@ -43569,15 +43526,6 @@
       "company_id": 2675,
       "company_uid": 662561,
       "company_name": "Überlandwerk Rhön, Gesellschaft mit beschränkter Haftung"
-    },
-    {
-      "bdew_code": "9905950000004",
-      "market_function": "Lieferant",
-      "role_code": "LF",
-      "code_row_id": 205,
-      "company_id": 323,
-      "company_uid": 660226,
-      "company_name": "Kinect Energy Germany GmbH"
     },
     {
       "bdew_code": "9905951000003",
@@ -48413,15 +48361,6 @@
       "company_name": "Maintal-Werke Gesellschaft mit beschränkter Haftung - Stadtwerke der Stadt Maintal -"
     },
     {
-      "bdew_code": "9907048000003",
-      "market_function": "Netzbetreiber",
-      "role_code": "NB",
-      "code_row_id": 2095,
-      "company_id": 1169,
-      "company_uid": 661066,
-      "company_name": "Gemeindewerke Münchweiler a.d.Rodalb Anstalt des öffentlichen Rechts"
-    },
-    {
       "bdew_code": "9907051000008",
       "market_function": "Netzbetreiber",
       "role_code": "NB",
@@ -48510,15 +48449,6 @@
       "company_id": 2344,
       "company_uid": 662232,
       "company_name": "Stadtwerke Pritzwalk GmbH"
-    },
-    {
-      "bdew_code": "9907064000003",
-      "market_function": "Netzbetreiber",
-      "role_code": "NB",
-      "code_row_id": 2134,
-      "company_id": 1182,
-      "company_uid": 661079,
-      "company_name": "Gemeindewerke Rückersdorf"
     },
     {
       "bdew_code": "9907066000001",
@@ -49700,15 +49630,6 @@
       "company_name": "50Hertz Transmission GmbH"
     },
     {
-      "bdew_code": "9907497000000",
-      "market_function": "Netzbetreiber",
-      "role_code": "NB",
-      "code_row_id": 575,
-      "company_id": 532,
-      "company_uid": 660433,
-      "company_name": "E-Werk Rohrdorf Josef Haimmerer"
-    },
-    {
       "bdew_code": "9907505000009",
       "market_function": "Netzbetreiber",
       "role_code": "NB",
@@ -50040,15 +49961,6 @@
       "company_id": 1914,
       "company_uid": 661805,
       "company_name": "Salzgitter Flachstahl GmbH"
-    },
-    {
-      "bdew_code": "9907624000005",
-      "market_function": "Netzbetreiber",
-      "role_code": "NB",
-      "code_row_id": 3366,
-      "company_id": 1791,
-      "company_uid": 661683,
-      "company_name": "Philipp Maier jun. Berneck, Inhaber Wilhelm Kempf Erben"
     },
     {
       "bdew_code": "9907631000006",
@@ -50868,15 +50780,6 @@
       "company_id": 59416,
       "company_uid": 667644,
       "company_name": "decarbon1ze GmbH"
-    },
-    {
-      "bdew_code": "9907814000005",
-      "market_function": "Netzbetreiber",
-      "role_code": "NB",
-      "code_row_id": 65182,
-      "company_id": 59634,
-      "company_uid": 667862,
-      "company_name": "GETEC grid solutions GmbH"
     },
     {
       "bdew_code": "9907817000002",
@@ -57654,15 +57557,6 @@
       "company_id": 1312,
       "company_uid": 661209,
       "company_name": "SistigEnergie GmbH"
-    },
-    {
-      "bdew_code": "9911852000000",
-      "market_function": "Lieferant",
-      "role_code": "LF",
-      "code_row_id": 1219,
-      "company_id": 819,
-      "company_uid": 660718,
-      "company_name": "Energieversorgung Bad Bentheim GmbH & Co.KG"
     },
     {
       "bdew_code": "9911853000009",
@@ -91082,15 +90976,6 @@
       "company_name": "Alwin Sals"
     },
     {
-      "bdew_code": "9984043000006",
-      "market_function": "Einsatzverantwortlicher",
-      "role_code": "EIV",
-      "code_row_id": 65525,
-      "company_id": 59918,
-      "company_uid": 668137,
-      "company_name": "BePe Sola GmbH & Co. KG"
-    },
-    {
       "bdew_code": "9984044000005",
       "market_function": "Betreiber einer technischen Ressource",
       "role_code": "BTR",
@@ -98111,15 +97996,6 @@
       "company_name": "Zeros Energy Trading GmbH"
     },
     {
-      "bdew_code": "9985121000009",
-      "market_function": "Energieserviceanbieter des Anschlussnutzers",
-      "role_code": "ESA",
-      "code_row_id": 66686,
-      "company_id": 61135,
-      "company_uid": 669354,
-      "company_name": "eTASK Immobilien Software GmbH"
-    },
-    {
       "bdew_code": "9985122000008",
       "market_function": "Einsatzverantwortlicher",
       "role_code": "EIV",
@@ -100638,15 +100514,6 @@
       "company_id": 61615,
       "company_uid": 669817,
       "company_name": "Celsio GmbH"
-    },
-    {
-      "bdew_code": "9985459000002",
-      "market_function": "Lieferant",
-      "role_code": "LF",
-      "code_row_id": 67057,
-      "company_id": 61616,
-      "company_uid": 669818,
-      "company_name": "smile energy GmbH"
     },
     {
       "bdew_code": "9985460000009",

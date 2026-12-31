@@ -2373,7 +2373,6 @@ bdew_code,market_function,role_code,company_uid,company_name,company_id,code_row
 9905913000009,Bilanzkreisverantwortlicher,BKV,662239,Stadtwerke Ramstein-Miesenbach GmbH,2351,5050
 9905916000006,Bilanzkreisverantwortlicher,BKV,661581,Netzgesellschaft Schwerin mbH (NGS),1687,3165
 9905917000005,Bilanzkreisverantwortlicher,BKV,662484,SWS Netze GmbH,2596,5911
-9905919000003,Bilanzkreisverantwortlicher,BKV,660226,Kinect Energy Germany GmbH,323,206
 9905921000009,Bilanzkreisverantwortlicher,BKV,660853,ESWE Versorgungs AG,955,1555
 9905922000008,Bilanzkreisverantwortlicher,BKV,660755,Energieversorgung Rottenburg am Neckar GmbH,857,1331
 9905924000006,Bilanzkreisverantwortlicher,BKV,660612,ENA Energienetze Apolda GmbH,712,1002
@@ -2392,12 +2391,10 @@ bdew_code,market_function,role_code,company_uid,company_name,company_id,code_row
 9905941000005,Bilanzkreisverantwortlicher,BKV,662360,Stadtwerke Wiesbaden Netz GmbH,2472,5538
 9905942000004,Bilanzkreisverantwortlicher,BKV,662265,Stadtwerke Schkeuditz GmbH,2377,5148
 9905943000003,Netznutzer ohne All-Inklusiv-Vertrag,NN,664902,SWISS KRONO TEX GmbH & Co. KG,55686,2789
-9905944000002,Bilanzkreisverantwortlicher,BKV,662062,Stadtwerke Grevesmühlen GmbH,2174,4402
 9905945000001,Lieferant,LF,660358,Currenta GmbH & Co. OHG,457,430
 9905947000009,Messstellenbetreiber,MSB,662642,Versorgungsbetriebe Kronshagen GmbH,2756,6244
 9905948000008,Bilanzkreisverantwortlicher,BKV,661981,Stadtwerke Coesfeld Gesellschaft mit beschränkter Haftung,2091,4093
 9905949000007,Bilanzkreisverantwortlicher,BKV,662561,"Überlandwerk Rhön, Gesellschaft mit beschränkter Haftung",2675,6098
-9905950000004,Lieferant,LF,660226,Kinect Energy Germany GmbH,323,205
 9905951000003,Bilanzkreisverantwortlicher,BKV,661617,Nordhausen Netz GmbH,1724,3243
 9905952000002,Bilanzkreisverantwortlicher,BKV,662008,Netzgesellschaft Eisenberg mbH,2118,4197
 9905955000009,Bilanzkreisverantwortlicher,BKV,662384,Städtische Betriebswerke Luckenwalde GmbH,2496,5626
@@ -2935,7 +2932,6 @@ bdew_code,market_function,role_code,company_uid,company_name,company_id,code_row
 9907045000006,Netzbetreiber,NB,662155,Stadtwerke Ludwigslust-Grabow GmbH,2267,4725
 9907046000005,Netzbetreiber,NB,661571,Netze Magdeburg GmbH,1677,3128
 9907047000004,Netzbetreiber,NB,661446,Maintal-Werke Gesellschaft mit beschränkter Haftung - Stadtwerke der Stadt Maintal -,1552,2899
-9907048000003,Netzbetreiber,NB,661066,Gemeindewerke Münchweiler a.d.Rodalb Anstalt des öffentlichen Rechts,1169,2095
 9907051000008,Netzbetreiber,NB,661070,Gemeindewerke Niefern-Öschelbronn,1173,2103
 9907052000007,Netzbetreiber,NB,662205,Stadtwerke Niesky GmbH,2317,4913
 9907053000006,Netzbetreiber,NB,661072,Gemeindewerke Nümbrecht GmbH,1175,2111
@@ -2946,7 +2942,6 @@ bdew_code,market_function,role_code,company_uid,company_name,company_id,code_row
 9907058000001,Netzbetreiber,NB,660511,Elektrizitäts-Werk Ottersberg,611,750
 9907061000006,Netzbetreiber,NB,661715,PVU Energienetze GmbH,1823,3413
 9907062000005,Netzbetreiber,NB,662232,Stadtwerke Pritzwalk GmbH,2344,5026
-9907064000003,Netzbetreiber,NB,661079,Gemeindewerke Rückersdorf,1182,2134
 9907066000001,Netzbetreiber,NB,662266,Stadtwerke Schlitz,2378,5155
 9907067000000,Netzbetreiber,NB,660022,Stadtwerke Schwäbisch Hall GmbH,77,5195
 9907069000008,Netzbetreiber,NB,662292,Stadtwerke Staßfurt GmbH,2404,5275
@@ -3078,7 +3073,6 @@ bdew_code,market_function,role_code,company_uid,company_name,company_id,code_row
 9907473000008,Netzbetreiber,NB,661352,TWL Netze GmbH,1457,2711
 9907479000002,Netzbetreiber,NB,660069,Stadtwerke Ludwigsburg-Kornwestheim GmbH,141,4717
 9907492000005,Netzbetreiber,NB,660119,50Hertz Transmission GmbH,213,11
-9907497000000,Netzbetreiber,NB,660433,E-Werk Rohrdorf Josef Haimmerer,532,575
 9907505000009,Netzbetreiber,NB,662554,TWS Netz GmbH,2668,6067
 9907506000008,Netzbetreiber,NB,662668,VW KRAFTWERK Gesellschaft mit beschränkter Haftung,2782,6300
 9907509000005,Netzbetreiber,NB,661955,Stadtwerke Bochum Netz GmbH,2065,3996
@@ -3116,7 +3110,6 @@ bdew_code,market_function,role_code,company_uid,company_name,company_id,code_row
 9907618000003,Netzbetreiber,NB,660424,e-shelter power grid GmbH,523,548
 9907619000002,Netzbetreiber,NB,664537,NETCUR GmbH,33467,425
 9907622000007,Netzbetreiber,NB,661805,Salzgitter Flachstahl GmbH,1914,3586
-9907624000005,Netzbetreiber,NB,661683,"Philipp Maier jun. Berneck, Inhaber Wilhelm Kempf Erben",1791,3366
 9907631000006,Netzbetreiber,NB,663206,Aktien-Gesellschaft der Dillinger Hüttenwerke (Société Anonyme des Forges et Aciéres de Dilling),3329,7386
 9907632000005,Netzbetreiber,NB,661800,Saerbecker Ver- und Entsorgungsnetzgesellschaft mbH,1909,3575
 9907633000004,Netzbetreiber,NB,662114,Stadtwerke Kaltenkirchen GmbH,2226,4586
@@ -3208,7 +3201,6 @@ bdew_code,market_function,role_code,company_uid,company_name,company_id,code_row
 9907809000002,Netzbetreiber,NB,667404,Stadtwerke Witten Mittelspannungsnetz GmbH,59176,64621
 9907810000009,Netzbetreiber,NB,667451,QuartiersNetz Bayern GmbH,59223,64678
 9907813000006,Netzbetreiber,NB,667644,decarbon1ze GmbH,59416,64919
-9907814000005,Netzbetreiber,NB,667862,GETEC grid solutions GmbH,59634,65182
 9907817000002,Netzbetreiber,NB,661904,Stadtwerke Backnang GmbH,2014,65707
 9907818000001,Netzbetreiber,NB,668430,enercity Flughafen Netz GmbH,60211,65831
 9907819000000,Netzbetreiber,NB,668796,TCA Sustainable Energy Solutions GmbH,60577,66168
@@ -3962,7 +3954,6 @@ bdew_code,market_function,role_code,company_uid,company_name,company_id,code_row
 9911848000006,Einsatzverantwortlicher,EIV,662116,Stadtwerke Karlsruhe GmbH,2228,4593
 9911850000002,Netznutzer ohne All-Inklusiv-Vertrag,NN,660212,Bayerischer Rundfunk - Anstalt des öffentlichen Rechts,309,183
 9911851000001,Lieferant,LF,661209,SistigEnergie GmbH,1312,2454
-9911852000000,Lieferant,LF,660718,Energieversorgung Bad Bentheim GmbH & Co.KG,819,1219
 9911853000009,Einsatzverantwortlicher,EIV,661167,Grosskraftwerk Mannheim Aktiengesellschaft,1270,2363
 9911855000007,Einsatzverantwortlicher,EIV,660750,Energieversorgung Offenbach AG,852,1318
 9911857000005,Einsatzverantwortlicher,EIV,660094,VOLKSWAGEN AKTIENGESELLSCHAFT,180,6277
@@ -7676,7 +7667,6 @@ bdew_code,market_function,role_code,company_uid,company_name,company_id,code_row
 9984040000009,Betreiber einer technischen Ressource,BTR,662441,SÜC Energie und H2O GmbH,2553,65522
 9984041000008,Einsatzverantwortlicher,EIV,668135,EL KOBELCO GmbH,59916,65523
 9984042000007,Einsatzverantwortlicher,EIV,668136,Alwin Sals,59917,65524
-9984043000006,Einsatzverantwortlicher,EIV,668137,BePe Sola GmbH & Co. KG,59918,65525
 9984044000005,Betreiber einer technischen Ressource,BTR,668136,Alwin Sals,59917,65526
 9984046000003,Data Provider,DP,668138,FAMIS GmbH,59919,65528
 9984048000001,Einsatzverantwortlicher,EIV,668140,Friedrich Maschinenbau,59921,65530
@@ -8457,7 +8447,6 @@ bdew_code,market_function,role_code,company_uid,company_name,company_id,code_row
 9985118000004,Bilanzkreisverantwortlicher,BKV,669348,LEAG Energy Cubes GmbH,61129,66681
 9985119000003,Lieferant,LF,669348,LEAG Energy Cubes GmbH,61129,66682
 9985120000000,Bilanzkreisverantwortlicher,BKV,669206,Zeros Energy Trading GmbH,60987,66685
-9985121000009,Energieserviceanbieter des Anschlussnutzers,ESA,669354,eTASK Immobilien Software GmbH,61135,66686
 9985122000008,Einsatzverantwortlicher,EIV,669316,ReDirect GmbH,61097,66687
 9985123000007,Betreiber einer technischen Ressource,BTR,669316,ReDirect GmbH,61097,66688
 9985124000006,Energieserviceanbieter des Anschlussnutzers,ESA,669361,Mondas GmbH,61142,66689
@@ -8738,7 +8727,6 @@ bdew_code,market_function,role_code,company_uid,company_name,company_id,code_row
 9985455000006,Bilanzkreisverantwortlicher,BKV,669813,TriaSoft GmbH,61611,67053
 9985457000004,Energieserviceanbieter des Anschlussnutzers,ESA,669816,Elektrosysteme Schmidt GmbH,61614,67055
 9985458000003,Bilanzkreisverantwortlicher,BKV,669817,Celsio GmbH,61615,67056
-9985459000002,Lieferant,LF,669818,smile energy GmbH,61616,67057
 9985460000009,Bilanzkreisverantwortlicher,BKV,669822,Reel Energy GmbH,61620,67058
 9985461000008,Lieferant,LF,669822,Reel Energy GmbH,61620,67059
 9985462000007,Energieserviceanbieter des Anschlussnutzers,ESA,669825,Lhyfe Green Power Traceability France SAS,61623,67060

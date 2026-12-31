@@ -2,44 +2,8 @@
   "old_meta": {
     "dataset": {
       "name": "MPID Radar",
-      "version": "2026-12-19",
-      "published_at": "2026-12-19T06:12:31+00:00",
-      "content_hash": "64378c38429093c207214e1adf1f1856236f711f8dc979d8c544f7baa7303424"
-    },
-    "source": {
-      "name": "BDEW code directory",
-      "url": "https://bdew-codes.de/Codenumbers/BDEWCodes/CodeOverview",
-      "observed_at": "2026-12-19T06:08:42.971632+00:00",
-      "filter": ""
-    },
-    "records": {
-      "companies": 4389,
-      "market_partners": 9151,
-      "errors": 0
-    },
-    "processing": {
-      "cleaned_at": "2026-12-19T06:08:42.971632+00:00",
-      "dropped_fields": [
-        "contact_name"
-      ],
-      "normalization": {
-        "companies_normalized": 78,
-        "codes_normalized": 120
-      },
-      "unknown_roles": [],
-      "duplicate_company_names": {
-        "SWE Netz GmbH": [
-          2570,
-          2571
-        ]
-      }
-    }
-  },
-  "new_meta": {
-    "dataset": {
-      "name": "MPID Radar",
       "version": "2026-12-24",
-      "published_at": "2026-12-24T07:22:25.144135+00:00",
+      "published_at": "2026-12-24T07:26:04+00:00",
       "content_hash": "d29bac455a080bf03bd26a5164ae528c5410c4aca0253e7cc8eb6f510b9ed2bc"
     },
     "source": {
@@ -71,58 +35,170 @@
       }
     }
   },
-  "codes_added": [
+  "new_meta": {
+    "dataset": {
+      "name": "MPID Radar",
+      "version": "2026-12-31",
+      "published_at": "2026-12-31T07:55:27.140748+00:00",
+      "content_hash": "0495aaf112d6ee4457a3c4af831edd440874235bba66cf3f84a1255af5dddf8d"
+    },
+    "source": {
+      "name": "BDEW code directory",
+      "url": "https://bdew-codes.de/Codenumbers/BDEWCodes/CodeOverview",
+      "observed_at": "2026-12-31T07:55:27.140748+00:00",
+      "filter": ""
+    },
+    "records": {
+      "companies": 4385,
+      "market_partners": 9143,
+      "errors": 0
+    },
+    "processing": {
+      "cleaned_at": "2026-12-31T07:55:27.140748+00:00",
+      "dropped_fields": [
+        "contact_name"
+      ],
+      "normalization": {
+        "companies_normalized": 78,
+        "codes_normalized": 120
+      },
+      "unknown_roles": [],
+      "duplicate_company_names": {
+        "SWE Netz GmbH": [
+          2570,
+          2571
+        ]
+      }
+    }
+  },
+  "codes_added": [],
+  "codes_removed": [
     {
-      "bdew_code": "9979851000009",
+      "bdew_code": "9911852000000",
+      "market_function": "Lieferant",
+      "role_code": "LF",
+      "code_row_id": 1219,
+      "company_id": 819,
+      "company_uid": 660718,
+      "company_name": "Energieversorgung Bad Bentheim GmbH & Co.KG"
+    },
+    {
+      "bdew_code": "9905950000004",
+      "market_function": "Lieferant",
+      "role_code": "LF",
+      "code_row_id": 205,
+      "company_id": 323,
+      "company_uid": 660226,
+      "company_name": "Kinect Energy Germany GmbH"
+    },
+    {
+      "bdew_code": "9905919000003",
+      "market_function": "Bilanzkreisverantwortlicher",
+      "role_code": "BKV",
+      "code_row_id": 206,
+      "company_id": 323,
+      "company_uid": 660226,
+      "company_name": "Kinect Energy Germany GmbH"
+    },
+    {
+      "bdew_code": "9907048000003",
+      "market_function": "Netzbetreiber",
+      "role_code": "NB",
+      "code_row_id": 2095,
+      "company_id": 1169,
+      "company_uid": 661066,
+      "company_name": "Gemeindewerke Münchweiler a.d.Rodalb Anstalt des öffentlichen Rechts"
+    },
+    {
+      "bdew_code": "9907064000003",
+      "market_function": "Netzbetreiber",
+      "role_code": "NB",
+      "code_row_id": 2134,
+      "company_id": 1182,
+      "company_uid": 661079,
+      "company_name": "Gemeindewerke Rückersdorf"
+    },
+    {
+      "bdew_code": "9907624000005",
+      "market_function": "Netzbetreiber",
+      "role_code": "NB",
+      "code_row_id": 3366,
+      "company_id": 1791,
+      "company_uid": 661683,
+      "company_name": "Philipp Maier jun. Berneck, Inhaber Wilhelm Kempf Erben"
+    },
+    {
+      "bdew_code": "9905944000002",
+      "market_function": "Bilanzkreisverantwortlicher",
+      "role_code": "BKV",
+      "code_row_id": 4402,
+      "company_id": 2174,
+      "company_uid": 662062,
+      "company_name": "Stadtwerke Grevesmühlen GmbH"
+    },
+    {
+      "bdew_code": "9907497000000",
+      "market_function": "Netzbetreiber",
+      "role_code": "NB",
+      "code_row_id": 575,
+      "company_id": 532,
+      "company_uid": 660433,
+      "company_name": "E-Werk Rohrdorf Josef Haimmerer"
+    },
+    {
+      "bdew_code": "9907814000005",
+      "market_function": "Netzbetreiber",
+      "role_code": "NB",
+      "code_row_id": 65182,
+      "company_id": 59634,
+      "company_uid": 667862,
+      "company_name": "GETEC grid solutions GmbH"
+    },
+    {
+      "bdew_code": "9984043000006",
       "market_function": "Einsatzverantwortlicher",
       "role_code": "EIV",
-      "code_row_id": 61267,
-      "company_id": 69,
-      "company_uid": 660014,
-      "company_name": "Siemens Aktiengesellschaft"
+      "code_row_id": 65525,
+      "company_id": 59918,
+      "company_uid": 668137,
+      "company_name": "BePe Sola GmbH & Co. KG"
     },
     {
-      "bdew_code": "9981230000005",
-      "market_function": "Betreiber einer technischen Ressource",
-      "role_code": "BTR",
-      "code_row_id": 62661,
-      "company_id": 69,
-      "company_uid": 660014,
-      "company_name": "Siemens Aktiengesellschaft"
-    },
-    {
-      "bdew_code": "9984729000007",
+      "bdew_code": "9985121000009",
       "market_function": "Energieserviceanbieter des Anschlussnutzers",
       "role_code": "ESA",
-      "code_row_id": 66250,
-      "company_id": 69,
-      "company_uid": 660014,
-      "company_name": "Siemens Aktiengesellschaft"
+      "code_row_id": 66686,
+      "company_id": 61135,
+      "company_uid": 669354,
+      "company_name": "eTASK Immobilien Software GmbH"
     },
     {
-      "bdew_code": "9984730000004",
-      "market_function": "Netznutzer ohne All-Inklusiv-Vertrag",
-      "role_code": "NN",
-      "code_row_id": 66251,
-      "company_id": 69,
-      "company_uid": 660014,
-      "company_name": "Siemens Aktiengesellschaft"
+      "bdew_code": "9985459000002",
+      "market_function": "Lieferant",
+      "role_code": "LF",
+      "code_row_id": 67057,
+      "company_id": 61616,
+      "company_uid": 669818,
+      "company_name": "smile energy GmbH"
     }
   ],
-  "codes_removed": [],
   "codes_changed": [],
-  "companies_added_ids": [
-    69
+  "companies_added_ids": [],
+  "companies_removed_ids": [
+    323,
+    819,
+    59918,
+    61135,
+    61616
   ],
-  "companies_removed_ids": [],
   "companies_changed": [],
   "summary": {
-    "codes_added": 4,
-    "codes_removed": 0,
+    "codes_added": 0,
+    "codes_removed": 12,
     "codes_changed": 0,
     "codes_recoded": 0,
-    "companies_added": 1,
-    "companies_removed": 0,
+    "companies_added": 0,
+    "companies_removed": 5,
     "companies_changed": 0
   },
   "old": "../public/data/latest.json",
