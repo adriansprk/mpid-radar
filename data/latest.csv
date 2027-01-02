@@ -1004,7 +1004,6 @@ bdew_code,market_function,role_code,company_uid,company_name,company_id,code_row
 9903357000007,Lieferant,LF,662293,Stadtwerke Stein GmbH & Co. KG,2405,5279
 9903358000006,Bilanzkreisverantwortlicher,BKV,661372,Kooperationsgesellschaft fränkischer Elektrizitätswerke mbH,1477,2752
 9903359000005,Lieferant,LF,662068,Stadtwerke Gunzenhausen Gesellschaft mit beschränkter Haftung,2180,4428
-9903360000002,Lieferant,LF,661079,Gemeindewerke Rückersdorf,1182,2137
 9903361000001,Lieferant,LF,662249,Stadtwerke Röthenbach a.d. Pegnitz GmbH,2361,5089
 9903362000000,Lieferant,LF,661721,Raiffeisenbank Altmühl-Jura eG,1829,3425
 9903363000009,Lieferant,LF,661933,Stadtwerke Bad Windsheim,2043,3923
@@ -1194,7 +1193,6 @@ bdew_code,market_function,role_code,company_uid,company_name,company_id,code_row
 9903626000001,Lieferant,LF,662197,Stadtwerke Neustadt a. Rbge. GmbH,2309,4888
 9903627000000,Lieferant,LF,660140,Albstadtwerke GmbH,234,45
 9903628000009,Lieferant,LF,660640,Energie- und Wasserversorgung Bitz GmbH,741,1064
-9903629000008,Lieferant,LF,661088,Gemeindewerke Steißlingen,1191,2170
 9903630000005,Lieferant,LF,660037,Eisenacher Versorgungs-Betriebe GmbH,95,699
 9903631000004,Lieferant,LF,660803,ENNI Energie & Umwelt Niederrhein GmbH,905,1446
 9903632000003,Lieferant,LF,661552,NaturStromHandel GmbH,1658,3077
@@ -1221,7 +1219,6 @@ bdew_code,market_function,role_code,company_uid,company_name,company_id,code_row
 9903657000004,Lieferant,LF,660362,C. Ensinger GmbH & Co. KG,461,439
 9903658000003,Lieferant,LF,662066,Stadtwerke Güstrow GmbH,2178,4418
 9903659000002,Bilanzkreisverantwortlicher,BKV,660679,ENERGIEALLIANZ Austria GmbH,780,1147
-9903660000009,Lieferant,LF,660679,ENERGIEALLIANZ Austria GmbH,780,1146
 9903662000007,Lieferant,LF,662162,Stadtwerke Lutherstadt Wittenberg GmbH,2274,4748
 9903663000006,Bilanzkreisverantwortlicher,BKV,661376,KOS Energie GmbH,1481,2757
 9903665000004,Lieferant,LF,661376,KOS Energie GmbH,1481,2758
@@ -1637,7 +1634,6 @@ bdew_code,market_function,role_code,company_uid,company_name,company_id,code_row
 9904276000003,Lieferant,LF,662004,Stadtwerke Eckernförde Gesellschaft mit beschränkter Haftung,2114,4177
 9904277000002,Bilanzkreisverantwortlicher,BKV,662531,TIWAG-Tiroler Wasserkraft AG,2645,6030
 9904278000001,Bilanzkreisverantwortlicher,BKV,662252,Stadtwerke Rostock Aktiengesellschaft,2364,5101
-9904279000000,Lieferant,LF,661066,Gemeindewerke Münchweiler a.d.Rodalb Anstalt des öffentlichen Rechts,1169,2093
 9904282000005,Lieferant,LF,661897,Stadtwerke Annweiler am Trifels,2007,3796
 9904283000004,Bilanzkreisverantwortlicher,BKV,661539,N-ERGIE Aktiengesellschaft,1645,3058
 9904284000003,Bilanzkreisverantwortlicher,BKV,660062,SWE Energie GmbH,131,5836
@@ -1656,7 +1652,6 @@ bdew_code,market_function,role_code,company_uid,company_name,company_id,code_row
 9904308000004,Lieferant,LF,662187,Stadtwerke Neuffen AG,2299,4854
 9904310000000,Lieferant,LF,660473,EGF EnergieGesellschaft Frankenberg mbH,572,653
 9904311000009,Lieferant,LF,662206,Stadtwerke Norderney GmbH,2318,4918
-9904312000008,Lieferant,LF,660433,E-Werk Rohrdorf Josef Haimmerer,532,576
 9904313000007,Lieferant,LF,662146,Stadtwerke Lindau (B) GmbH & Co. KG,2258,4686
 9904317000003,Lieferant,LF,660397,Donau-Stadtwerke Dillingen-Lauingen,496,498
 9904318000002,Lieferant,LF,661973,Stadtwerke Burg Gesellschaft mit beschränkter Haftung,2083,4068
@@ -1805,7 +1800,6 @@ bdew_code,market_function,role_code,company_uid,company_name,company_id,code_row
 9904662000005,Messstellenbetreiber,MSB,662100,Stadtwerke Homburg GmbH,2212,4537
 9904667000000,Bilanzkreisverantwortlicher,BKV,661766,RhönEnergie Fulda GmbH,1874,3516
 9904668000009,Messstellenbetreiber,MSB,664096,Stadtwerke Jena Netze GmbH,19146,4236
-9904671000004,Messstellenbetreiber,MSB,661837,Vivawest Energiedienstleistungen GmbH,1946,3639
 9904672000003,Lieferant,LF,661018,Gemeindewerke Ammerbuch GmbH,1121,1935
 9904673000002,Messstellenbetreiber,MSB,660566,Elektro-Findeisen,666,935
 9904674000001,Messstellenbetreiber,MSB,662455,Bielefelder Netz GmbH,2567,5827
@@ -2428,7 +2422,6 @@ bdew_code,market_function,role_code,company_uid,company_name,company_id,code_row
 9905990000006,Bilanzkreisverantwortlicher,BKV,660269,BP Gas Marketing Limited,368,281
 9905992000004,Bilanzkreisverantwortlicher,BKV,660430,E-Werk Max Peißker,529,566
 9905994000002,Bilanzkreisverantwortlicher,BKV,660614,Energienetze Berlin GmbH,714,1007
-9905995000001,Bilanzkreisverantwortlicher,BKV,660433,E-Werk Rohrdorf Josef Haimmerer,532,574
 9905997000009,Bilanzkreisverantwortlicher,BKV,660498,Electrade S.P.A.,597,711
 9905998000008,Bilanzkreisverantwortlicher,BKV,660518,Elektrizitätsgenossenschaft Ohlstadt eG,618,780
 9905999000007,Bilanzkreisverantwortlicher,BKV,660521,Elektrizitätsgenossenschaft Vogling & Angrenzer eG,621,793
@@ -2558,7 +2551,6 @@ bdew_code,market_function,role_code,company_uid,company_name,company_id,code_row
 9906229000006,Bilanzkreisverantwortlicher,BKV,668635,GWS Gemeindewerke Sinzheim GmbH & Co. KG,60416,2159
 9906230000003,Bilanzkreisverantwortlicher,BKV,660362,C. Ensinger GmbH & Co. KG,461,438
 9906231000002,Bilanzkreisverantwortlicher,BKV,661058,Gemeindewerke Krauchenwies - Stromversorgung -,1161,2072
-9906233000000,Bilanzkreisverantwortlicher,BKV,661088,Gemeindewerke Steißlingen,1191,2172
 9906237000006,Bilanzkreisverantwortlicher,BKV,662288,Stadtwerke Sondershausen Netz GmbH,2400,5250
 9906242000009,Bilanzkreisverantwortlicher,BKV,660985,Gammertinger Energie- und Wasserversorgung GmbH,1088,1863
 9906244000007,Bilanzkreisverantwortlicher,BKV,661004,"Gebrüder Miller, Elektrizitätsversorgung GmbH & Co. KG",1107,1900
@@ -2602,8 +2594,6 @@ bdew_code,market_function,role_code,company_uid,company_name,company_id,code_row
 9906309000009,Bilanzkreisverantwortlicher,BKV,660532,Elektrizitätswerk Aach GmbH,632,816
 9906310000006,Bilanzkreisverantwortlicher,BKV,662686,Wendelsteinbahn Verteilnetz GmbH,2800,6333
 9906311000005,Messstellenbetreiber,MSB,662492,Syna GmbH,2604,5938
-9906313000003,Bilanzkreisverantwortlicher,BKV,661683,"Philipp Maier jun. Berneck, Inhaber Wilhelm Kempf Erben",1791,3369
-9906315000001,Messstellenbetreiber,MSB,661683,"Philipp Maier jun. Berneck, Inhaber Wilhelm Kempf Erben",1791,3368
 9906316000000,Bilanzkreisverantwortlicher,BKV,662639,VersorgungsBetriebe Elbe GmbH,2753,6227
 9906317000009,Bilanzkreisverantwortlicher,BKV,661278,Infrastrukturbetrieb der Stadt Arneburg,1382,2586
 9906318000008,Messstellenbetreiber,MSB,660393,Dirk Rossmann GmbH,492,489
@@ -2686,7 +2676,6 @@ bdew_code,market_function,role_code,company_uid,company_name,company_id,code_row
 9906493000006,Messstellenbetreiber,MSB,662667,VSE Verteilnetz GmbH,2781,6293
 9906495000004,Messstellenbetreiber,MSB,660020,ÜZ Mainfranken eG,75,6135
 9906497000002,Messstellenbetreiber,MSB,660015,Energieversorgung Sylt GmbH,70,1360
-9906498000001,Lieferant,LF,662594,Urbania GmbH - Gesellschaft für Energievertrieb und -handel,2708,6148
 9906499000000,Messstellenbetreiber,MSB,661036,Gemeindewerke Glattbach,1139,1915
 9906505000001,Messstellenbetreiber,MSB,661131,Getreidemühle Zwiefalten eG,1234,2292
 9906507000009,Lieferant,LF,660739,Energieversorgung Main-Spessart GmbH,841,1293
@@ -2736,7 +2725,6 @@ bdew_code,market_function,role_code,company_uid,company_name,company_id,code_row
 9906606000009,Messstellenbetreiber,MSB,660238,BEW Netze GmbH,337,229
 9906608000007,Messstellenbetreiber,MSB,660170,ASCANETZ GmbH,265,106
 9906610000003,Messstellenbetreiber,MSB,661888,Stadtwerke Ahlen GmbH,1998,3761
-9906613000000,Messstellenbetreiber,MSB,663005,Industriepark Troisdorf GmbH,3122,6889
 9906616000007,Messstellenbetreiber,MSB,662261,Stadtwerke Sangerhausen GmbH,2373,5131
 9906617000006,Messstellenbetreiber,MSB,660865,EVB Netze GmbH,967,1573
 9906619000004,Messstellenbetreiber,MSB,662482,SWR Energie GmbH & Co. KG,2594,5904
@@ -2774,7 +2762,6 @@ bdew_code,market_function,role_code,company_uid,company_name,company_id,code_row
 9906692000005,Messstellenbetreiber,MSB,662321,Stadtwerke Unna GmbH,2433,5379
 9906701000003,Messstellenbetreiber,MSB,660079,Teutoburger Energie Netzwerk eG (TEN eG),164,6006
 9906702000002,Messstellenbetreiber,MSB,661051,Gemeindewerke Hütschenhausen,1154,2053
-9906705000009,Messstellenbetreiber,MSB,661066,Gemeindewerke Münchweiler a.d.Rodalb Anstalt des öffentlichen Rechts,1169,2096
 9906708000006,Messstellenbetreiber,MSB,660894,ewag kamenz Energie und Wasserversorgung Aktiengesellschaft Kamenz,997,1667
 9906709000005,Messstellenbetreiber,MSB,662126,Stadtwerke Kusel GmbH,2238,4625
 9906712000000,Messstellenbetreiber,MSB,662239,Stadtwerke Ramstein-Miesenbach GmbH,2351,5053
@@ -3008,7 +2995,6 @@ bdew_code,market_function,role_code,company_uid,company_name,company_id,code_row
 9907191000009,Netzbetreiber,NB,660716,Energieversorgung Alzenau GmbH,817,1215
 9907192000008,Netzbetreiber,NB,661081,Gemeindewerke Schönkirchen GmbH,1184,2142
 9907194000006,Netzbetreiber,NB,660637,Energie- und Bäderbetrieb -Elektrizitätswerk der Gemeinde Hauenstein-,738,1054
-9907199000001,Netzbetreiber,NB,661088,Gemeindewerke Steißlingen,1191,2171
 9907202000005,Netzbetreiber,NB,660883,EVU Späth e.K.,986,896
 9907203000004,Netzbetreiber,NB,662693,wesernetz Bremen GmbH,2808,6468
 9907204000003,Netzbetreiber,NB,661147,Gemeinsames Kommunalunternehmen oberes Egertal,1250,2327
@@ -3348,10 +3334,8 @@ bdew_code,market_function,role_code,company_uid,company_name,company_id,code_row
 9910303000006,Messstellenbetreiber,MSB,661930,Stadtwerke Bad Vilbel GmbH,2040,3917
 9910307000002,Messstellenbetreiber,MSB,660518,Elektrizitätsgenossenschaft Ohlstadt eG,618,777
 9910310000007,Messstellenbetreiber,MSB,660755,Energieversorgung Rottenburg am Neckar GmbH,857,1333
-9910311000006,Messstellenbetreiber,MSB,661088,Gemeindewerke Steißlingen,1191,2173
 9910315000002,Messstellenbetreiber,MSB,661602,NHF Netzgesellschaft Heilbronn-Franken mbH,1708,3217
 9910319000008,Messstellenbetreiber,MSB,662158,Stadtwerke Lübz GmbH,2270,4732
-9910324000001,Messstellenbetreiber,MSB,661079,Gemeindewerke Rückersdorf,1182,2135
 9910325000000,Messstellenbetreiber,MSB,662014,Stadtwerke Emden GmbH,2124,4216
 9910328000007,Messstellenbetreiber,MSB,662345,Stadtwerke Weilburg GmbH,2457,5489
 9910331000002,Messstellenbetreiber,MSB,662450,SVI-Stromversorgung Ismaning GmbH,2562,5815
@@ -3710,7 +3694,6 @@ bdew_code,market_function,role_code,company_uid,company_name,company_id,code_row
 9911158000001,Lieferant,LF,662729,WISAG Energieversorgungs GmbH & Co. KG,2844,6408
 9911159000000,Lieferant,LF,662058,Stadtwerke Göttingen Aktiengesellschaft,2170,4385
 9911167000000,Lieferant,LF,661826,SE SAUBER ENERGIE GmbH & Co. KG,1935,3617
-9911168000009,Bilanzkreisverantwortlicher,BKV,662594,Urbania GmbH - Gesellschaft für Energievertrieb und -handel,2708,6149
 9911174000001,Lieferant,LF,661741,Leuendorff Strom und Erdgas GmbH,1849,3465
 9911175000000,Bilanzkreisverantwortlicher,BKV,661741,Leuendorff Strom und Erdgas GmbH,1849,3466
 9911177000008,Bilanzkreisverantwortlicher,BKV,662760,ZVO Energie GmbH,2875,6457
@@ -3773,7 +3756,6 @@ bdew_code,market_function,role_code,company_uid,company_name,company_id,code_row
 9911350000007,Lieferant,LF,660620,endanet GmbH,720,1028
 9911353000004,Lieferant,LF,660221,Behrenswerth Energieservice GmbH,318,199
 9911354000003,Bilanzkreisverantwortlicher,BKV,662420,Grünwelt Energie Stromversorgungsgesellschaft mbH,2532,5711
-9911358000009,Lieferant,LF,661261,ImmoTherm GmbH,1365,2544
 9911360000005,Lieferant,LF,660265,BOREAS Strom GmbH,364,277
 9911363000002,Messstellenbetreiber,MSB,660273,Braunschweiger Netz GmbH,372,288
 9911364000001,Lieferant,LF,661074,Gemeindewerke Oberhaching GmbH,1177,2120
@@ -3952,7 +3934,6 @@ bdew_code,market_function,role_code,company_uid,company_name,company_id,code_row
 9911844000000,Einsatzverantwortlicher,EIV,661792,RWE Supply & Trading GmbH,1901,3562
 9911845000009,Übertragungsnetzbetreiber,ÜNB,660119,50Hertz Transmission GmbH,213,13
 9911848000006,Einsatzverantwortlicher,EIV,662116,Stadtwerke Karlsruhe GmbH,2228,4593
-9911850000002,Netznutzer ohne All-Inklusiv-Vertrag,NN,660212,Bayerischer Rundfunk - Anstalt des öffentlichen Rechts,309,183
 9911851000001,Lieferant,LF,661209,SistigEnergie GmbH,1312,2454
 9911853000009,Einsatzverantwortlicher,EIV,661167,Grosskraftwerk Mannheim Aktiengesellschaft,1270,2363
 9911855000007,Einsatzverantwortlicher,EIV,660750,Energieversorgung Offenbach AG,852,1318
@@ -4032,7 +4013,6 @@ bdew_code,market_function,role_code,company_uid,company_name,company_id,code_row
 9912014000002,Lieferant,LF,660733,Energieversorgung Klettgau-Rheintal GmbH & Co. KG,835,1278
 9912016000000,Lieferant,LF,660972,Freiberger Erdgas GmbH,1075,1831
 9912019000007,Einsatzverantwortlicher,EIV,661177,Gunvor Raffinerie Ingolstadt GmbH,1280,2381
-9912021000003,Lieferant,LF,660129,Opel Automobile GmbH,223,32
 9912022000002,Lieferant,LF,660793,Bayernwerk Regio Energie GmbH,895,1426
 9912025000009,Lieferant,LF,660419,Duisburger Versorgungs- und Verkehrsgesellschaft mbH,518,535
 9912026000008,Bilanzkreisverantwortlicher,BKV,662083,"""Stadtwerke Heide GmbH""",2195,4479
@@ -4056,7 +4036,6 @@ bdew_code,market_function,role_code,company_uid,company_name,company_id,code_row
 9912076000008,Bilanzkreisverantwortlicher,BKV,661710,Propan Rheingas GmbH & Co. Kommanditgesellschaft,1818,6506
 9912077000007,Lieferant,LF,662796,Stadtwerke Arnsberg Vertriebs und Energiedienstleistungs GmbH,2911,6507
 9912078000006,Bilanzkreisverantwortlicher,BKV,662777,mivolta GmbH,2892,6508
-9912082000000,Messstellenbetreiber,MSB,660433,E-Werk Rohrdorf Josef Haimmerer,532,6512
 9912083000009,Lieferant,LF,662799,BGM Brandenbaumer Gebäudemanagement GmbH,2914,6513
 9912085000007,Bilanzkreisverantwortlicher,BKV,664475,GETEC Energy Management GmbH,30442,6514
 9912086000006,Lieferant,LF,664475,GETEC Energy Management GmbH,30442,6515
@@ -4112,7 +4091,6 @@ bdew_code,market_function,role_code,company_uid,company_name,company_id,code_row
 9977794000003,Bilanzkreisverantwortlicher,BKV,663343,Gemeindewerke Everswinkel GmbH,3476,7606
 9977795000002,Lieferant,LF,663349,Fernwärme-Energiewerke Bad Dürrenberg GmbH,3482,7607
 9977796000001,Lieferant,LF,663350,Stadtwerke Paderborn GmbH,3483,7608
-9977797000000,Lieferant,LF,663351,Brennstoffhandel Petersohn Inh. Jochen Scholz e.K.,3484,7609
 9977798000009,Bilanzkreisverantwortlicher,BKV,662810,Stadtwerke Oldenburg in Holstein GmbH,2925,7611
 9977800000004,Messstellenbetreiber,MSB,662810,Stadtwerke Oldenburg in Holstein GmbH,2925,7613
 9977804000000,Netznutzer ohne All-Inklusiv-Vertrag,NN,660932,Uniper Kraftwerke GmbH,1035,7617
@@ -4121,7 +4099,6 @@ bdew_code,market_function,role_code,company_uid,company_name,company_id,code_row
 9977811000001,Lieferant,LF,662762,Zweckverband Müllverwertung Schwandorf,2877,7624
 9977814000008,Netznutzer ohne All-Inklusiv-Vertrag,NN,660931,PreussenElektra GmbH,1034,7627
 9977825000005,Lieferant,LF,663368,Hartmann Energie GmbH,3501,7638
-9977830000008,Messstellenbetreiber,MSB,661702,Primus Umspannwerk Hof-Nord GmbH & Co. KG,1810,7643
 9977831000007,Messstellenbetreiber,MSB,663372,OVE GmbH & Co. KG,3505,7644
 9977832000006,Messstellenbetreiber,MSB,663374,Teleseo GmbH,3507,7645
 9977837000001,Messstellenbetreiber,MSB,660943,FairNetz GmbH,1046,7650
@@ -4167,7 +4144,6 @@ bdew_code,market_function,role_code,company_uid,company_name,company_id,code_row
 9977929000000,Messstellenbetreiber,MSB,660959,Flughafen Energie & Wasser GmbH,1062,8731
 9977930000007,Lieferant,LF,660968,Föhrer Windkraft GmbH & Co KG,1071,8732
 9977932000005,Einsatzverantwortlicher,EIV,662591,UPM GmbH,2705,8734
-9977933000004,Netznutzer ohne All-Inklusiv-Vertrag,NN,663454,Westdeutscher Rundfunk Köln - Anstalt des öffentlichen Rechts,4576,8739
 9977934000003,Netznutzer ohne All-Inklusiv-Vertrag,NN,663455,ARGE Rundfunk-Betriebstechnik,4577,8740
 9977936000001,Messstellenbetreiber,MSB,665155,Industrienetzgesellschaft Schkopau mbH,56927,8742
 9977937000000,Lieferant,LF,663412,ES FOR IN SE,3545,8743
@@ -4220,7 +4196,6 @@ bdew_code,market_function,role_code,company_uid,company_name,company_id,code_row
 9978061000007,Bilanzkreisverantwortlicher,BKV,663567,f(x) energy GmbH,8648,12841
 9978062000006,Bilanzkreisverantwortlicher,BKV,663568,Areal M GmbH,8649,12842
 9978067000001,Netznutzer ohne All-Inklusiv-Vertrag,NN,663572,Universitätsklinikum Leipzig AöR,8653,12847
-9978070000006,Einsatzverantwortlicher,EIV,663576,Vattenfall Europe Nuclear Energy GmbH,8657,12851
 9978071000005,Einsatzverantwortlicher,EIV,663496,Vattenfall Wasserkraft GmbH,5615,12852
 9978077000009,Messstellenbetreiber,MSB,663507,Remstalwerk Netzgesellschaft GmbH,6600,12858
 9978080000004,Messstellenbetreiber,MSB,662703,Stadtwerke Warendorf GmbH,2818,12861
@@ -4505,7 +4480,6 @@ bdew_code,market_function,role_code,company_uid,company_name,company_id,code_row
 9978648000008,Messstellenbetreiber,MSB,664362,EM Energiemanagement Steffen Kühner,24389,30388
 9978651000003,Messstellenbetreiber,MSB,662662,Vorarlberger Energienetze GmbH,2776,30392
 9978652000002,Messstellenbetreiber,MSB,660841,Energie Mittelsachsen GmbH,943,30393
-9978653000001,Messstellenbetreiber,MSB,664368,evu zählwerk Abrechnungs- und Servicegesellschaft mbH,24395,30394
 9978654000000,Lieferant,LF,664370,Stadtwerke Overath Energie GmbH,24397,30395
 9978659000005,Messstellenbetreiber,MSB,662285,Stadtwerke Solingen GmbH,2397,31395
 9978661000001,Bilanzkreisverantwortlicher,BKV,662284,Stadtwerke Soest Gesellschaft mit beschränkter Haftung,2396,31398
@@ -4521,7 +4495,6 @@ bdew_code,market_function,role_code,company_uid,company_name,company_id,code_row
 9978676000004,Bilanzkreisverantwortlicher,BKV,662044,Stadtwerke Geldern GmbH,2156,31417
 9978680000008,Messstellenbetreiber,MSB,664397,Stadtwerke Vlotho Stromnetz GmbH,25416,31421
 9978682000006,Messstellenbetreiber,MSB,661950,Stadtwerke Bitterfeld-Wolfen GmbH,2060,31423
-9978683000005,Messstellenbetreiber,MSB,662042,Stadtwerke Garbsen GmbH,2154,32411
 9978684000004,Messstellenbetreiber,MSB,664407,Omexom Renewable Energies Offshore GmbH,26415,32413
 9978685000003,Bilanzkreisverantwortlicher,BKV,662140,Stadtwerke Leine-Solling GmbH,2252,32414
 9978686000002,Messstellenbetreiber,MSB,664409,Rhegio Dienstleistungen GmbH,26417,32415
@@ -4602,7 +4575,6 @@ bdew_code,market_function,role_code,company_uid,company_name,company_id,code_row
 9978807000005,Bilanzkreisverantwortlicher,BKV,662618,Hamburger Energiewerke GmbH,2732,39470
 9978812000008,Netznutzer ohne All-Inklusiv-Vertrag,NN,669532,LINPAC Packaging GmbH,61313,39475
 9978814000006,Messstellenbetreiber,MSB,660405,Dortmunder Energie- und Wasserversorgung GmbH,504,40461
-9978816000004,Messstellenbetreiber,MSB,664560,Christian Kiesel Photovoltaik,34472,40463
 9978817000003,Messstellenbetreiber,MSB,664561,IHT Energieservice GmbH,34473,40464
 9978818000002,Bilanzkreisverantwortlicher,BKV,664335,ECN Energie GmbH,23365,40465
 9978819000001,Netznutzer ohne All-Inklusiv-Vertrag,NN,662671,Wacker Chemie AG,2785,40467
@@ -4665,15 +4637,12 @@ bdew_code,market_function,role_code,company_uid,company_name,company_id,code_row
 9978919000000,Einsatzverantwortlicher,EIV,661982,Stadtwerke Cottbus GmbH,2092,45551
 9978920000007,Bilanzkreisverantwortlicher,BKV,664690,"Slovenský plynárenský priemysel, a.s.",41567,45552
 9978921000006,Lieferant,LF,660896,EWE NETZ GmbH,999,45553
-9978923000004,Bilanzkreisverantwortlicher,BKV,664692,RWE Renewables Europe & Australia GmbH,41569,45555
-9978924000003,Einsatzverantwortlicher,EIV,664692,RWE Renewables Europe & Australia GmbH,41569,45556
 9978925000002,Netznutzer ohne All-Inklusiv-Vertrag,NN,664692,RWE Renewables Europe & Australia GmbH,41569,45557
 9978928000009,Lieferant,LF,664385,Ponte Energy Partners GmbH,25404,46556
 9978929000008,Bilanzkreisverantwortlicher,BKV,661001,ENGIE Global Markets,1104,46557
 9978933000002,Messstellenbetreiber,MSB,664669,Stromkontor Griesheim GmbH,41546,46561
 9978934000001,Lieferant,LF,664696,Stadtwerke Kerpen GmbH & Co. KG,42572,46562
 9978935000000,Lieferant,LF,664697,ENGIE Energy Management Solutions GmbH,42573,46563
-9978936000009,Messstellenbetreiber,MSB,664698,FIDENTIA Wärmemessdienst & Kabelservice GmbH,42574,46565
 9978938000007,Einsatzverantwortlicher,EIV,664005,Iberdrola Renovables Deutschland GmbH,16063,46567
 9978940000003,Lieferant,LF,664701,SWE Erneuerbare Energien GmbH,43576,48567
 9978942000001,Lieferant,LF,661463,N-ERGIE Netz GmbH,1569,49567
@@ -4886,7 +4855,6 @@ bdew_code,market_function,role_code,company_uid,company_name,company_id,code_row
 9979174000009,Lieferant,LF,662259,Stadtwerke Saarbrücken Netz AG,2371,55590
 9979176000007,Messstellenbetreiber,MSB,663383,Stadtwerke Stuttgart GmbH,3516,55592
 9979177000006,Netznutzer ohne All-Inklusiv-Vertrag,NN,664193,Leibniz-Rechenzentrum der Bayerischen Akademie der Wissenschaften,20242,55593
-9979178000005,Lieferant,LF,664784,Amtswerke Eggebek GmbH & Co. KG,50592,55594
 9979179000004,Lieferant,LF,664785,Raubling Papier GmbH,50593,55595
 9979180000001,Messstellenbetreiber,MSB,664786,TWL Metering GmbH,50594,55596
 9979185000006,Netznutzer ohne All-Inklusiv-Vertrag,NN,664792,Viega GmbH & Co. KG,50600,55601
@@ -4998,7 +4966,6 @@ bdew_code,market_function,role_code,company_uid,company_name,company_id,code_row
 9979330000009,Lieferant,LF,662818,FORTAS Energie Gas GmbH,2933,60713
 9979331000008,Bilanzkreisverantwortlicher,BKV,662818,FORTAS Energie Gas GmbH,2933,60714
 9979332000007,Netznutzer ohne All-Inklusiv-Vertrag,NN,664990,cp energie GmbH,56762,60715
-9979333000006,Lieferant,LF,664991,Hospitalverbund Service Soest gGmbH,56763,60716
 9979335000004,Lieferant,LF,664459,KlimaInvest Green Concepts GmbH,29440,60718
 9979337000002,Bilanzkreisverantwortlicher,BKV,664999,ADLER Energie Service GmbH,56771,60720
 9979339000000,Bilanzkreisverantwortlicher,BKV,660774,energis GmbH,876,60722
@@ -5031,7 +4998,6 @@ bdew_code,market_function,role_code,company_uid,company_name,company_id,code_row
 9979380000009,Einsatzverantwortlicher,EIV,665055,RISQ Energy Limited,56827,60767
 9979382000007,Messstellenbetreiber,MSB,661539,N-ERGIE Aktiengesellschaft,1645,60769
 9979383000006,Messstellenbetreiber,MSB,669997,metrify smart metering GmbH,62794,60770
-9979384000005,Lieferant,LF,664903,Stromnetz Weilheim GmbH & Co. KG,55687,60771
 9979388000001,Lieferant,LF,665073,Yippie GmbH,56845,60775
 9979389000000,Lieferant,LF,665075,Ostrom GmbH,56847,60776
 9979390000007,Bilanzkreisverantwortlicher,BKV,665075,Ostrom GmbH,56847,60777
@@ -5086,7 +5052,6 @@ bdew_code,market_function,role_code,company_uid,company_name,company_id,code_row
 9979452000002,Messstellenbetreiber,MSB,665158,BRUNATA-METRONA GmbH,56930,60843
 9979454000000,Energieserviceanbieter des Anschlussnutzers,ESA,662821,Enportal GmbH,2936,60845
 9979455000009,Betreiber einer technischen Ressource,BTR,660300,BYTE MEE Softwareentwicklung GmbH,399,60846
-9979456000008,Energieserviceanbieter des Anschlussnutzers,ESA,665161,VORN Bioenergy GmbH,56933,60848
 9979457000007,Bilanzkreisverantwortlicher,BKV,665163,SCMI Limited,56935,60849
 9979460000002,Messstellenbetreiber,MSB,661734,e-regio GmbH & Co. KG,1842,60852
 9979483000005,Einsatzverantwortlicher,EIV,663664,Interconnector GmbH,9739,60875
@@ -5393,17 +5358,14 @@ bdew_code,market_function,role_code,company_uid,company_name,company_id,code_row
 9979988000005,Einsatzverantwortlicher,EIV,662592,GETEC Wärme & Effizienz GmbH Nord,2706,61407
 9979990000001,Betreiber einer technischen Ressource,BTR,662349,STADTWERKE WEISSENBURG GmbH,2461,61409
 9979991000000,Betreiber einer technischen Ressource,BTR,661724,Rationelle Energie Süd GmbH,1832,61410
-9979993000008,Einsatzverantwortlicher,EIV,665539,Neppel Photovoltaik,57311,61412
 9979995000006,Einsatzverantwortlicher,EIV,665540,Günter Buscha Entsorgung e.K,57312,61414
 9979996000005,Betreiber einer technischen Ressource,BTR,665540,Günter Buscha Entsorgung e.K,57312,61415
 9979998000003,Einsatzverantwortlicher,EIV,665541,Thilo Gollan,57313,61417
-9979999000002,Betreiber einer technischen Ressource,BTR,665539,Neppel Photovoltaik,57311,61418
 9980000000005,Einsatzverantwortlicher,EIV,665542,Funke GbR/Overkamp PV,57314,61419
 9980001000004,Einsatzverantwortlicher,EIV,665544,Wolf u. Disse GbR,57316,61420
 9980003000002,Betreiber einer technischen Ressource,BTR,665542,Funke GbR/Overkamp PV,57314,61423
 9980004000001,Betreiber einer technischen Ressource,BTR,665546,Jürgen Hahn,57318,61424
 9980005000000,Einsatzverantwortlicher,EIV,665547,INRO Industrierohstoffe GmbH,57319,61425
-9980006000009,Einsatzverantwortlicher,EIV,665548,Martin Hügel,57320,61426
 9980007000008,Betreiber einer technischen Ressource,BTR,662488,SWT Stadtwerke Trier Versorgungs-GmbH,2600,61427
 9980008000007,Einsatzverantwortlicher,EIV,665549,Gerkens,57321,61428
 9980009000006,Einsatzverantwortlicher,EIV,665550,IDS Systemumschlag GmbH & Co. KG,57322,61429
@@ -5414,7 +5376,6 @@ bdew_code,market_function,role_code,company_uid,company_name,company_id,code_row
 9980015000008,Betreiber einer technischen Ressource,BTR,669677,Netze Calw GmbH,61458,61435
 9980016000007,Einsatzverantwortlicher,EIV,660872,EVI Energieversorgung Hildesheim AG & Co. KG,974,61436
 9980017000006,Betreiber einer technischen Ressource,BTR,660872,EVI Energieversorgung Hildesheim AG & Co. KG,974,61437
-9980019000004,Einsatzverantwortlicher,EIV,665557,Andre Heise,57329,61439
 9980024000007,Betreiber einer technischen Ressource,BTR,662206,Stadtwerke Norderney GmbH,2318,61444
 9980025000006,Einsatzverantwortlicher,EIV,662206,Stadtwerke Norderney GmbH,2318,61445
 9980030000009,Betreiber einer technischen Ressource,BTR,665565,i_PARK GmbH & Co. KG,57337,61450
@@ -5438,7 +5399,6 @@ bdew_code,market_function,role_code,company_uid,company_name,company_id,code_row
 9980068000005,Betreiber einer technischen Ressource,BTR,665592,INENVO Inh. Bastian Kramer e.K,57364,61489
 9980072000009,Betreiber einer technischen Ressource,BTR,665566,Müller Immobilien GmbH & Co. KG,57338,61493
 9980073000008,Betreiber einer technischen Ressource,BTR,665591,SLG Schaefer Logistik GmbH & Co. KG,57363,61494
-9980079000002,Betreiber einer technischen Ressource,BTR,665557,Andre Heise,57329,61500
 9980082000007,Betreiber einer technischen Ressource,BTR,665471,F.EE GmbH Energietechnik,57243,61503
 9980083000006,Einsatzverantwortlicher,EIV,660942,FairEnergie GmbH,1045,61504
 9980084000005,Betreiber einer technischen Ressource,BTR,660942,FairEnergie GmbH,1045,61505
@@ -5538,7 +5498,6 @@ bdew_code,market_function,role_code,company_uid,company_name,company_id,code_row
 9980243000002,Betreiber einer technischen Ressource,BTR,661950,Stadtwerke Bitterfeld-Wolfen GmbH,2060,61665
 9980244000001,Betreiber einer technischen Ressource,BTR,665647,Gerhard Kreiselmeier,57419,61666
 9980246000009,Einsatzverantwortlicher,EIV,661949,Stadtwerke Bietigheim-Bissingen GmbH,2059,61668
-9980247000008,Einsatzverantwortlicher,EIV,665694,Christian Schramm,57466,61669
 9980248000007,Betreiber einer technischen Ressource,BTR,662157,Stadtwerke Lübeck Energie GmbH,2269,61670
 9980253000000,Einsatzverantwortlicher,EIV,661143,"GGEW, Gruppen-Gas- und Elektrizitätswerk Bergstraße Aktiengesellschaft",1246,61675
 9980254000009,Betreiber einer technischen Ressource,BTR,661143,"GGEW, Gruppen-Gas- und Elektrizitätswerk Bergstraße Aktiengesellschaft",1246,61676
@@ -5579,7 +5538,6 @@ bdew_code,market_function,role_code,company_uid,company_name,company_id,code_row
 9980307000005,Betreiber einer technischen Ressource,BTR,665729,Bürgerwindpark Betriebsführungs GmbH,57501,61729
 9980309000003,Betreiber einer technischen Ressource,BTR,660620,endanet GmbH,720,61731
 9980311000009,Einsatzverantwortlicher,EIV,665732,"Sauer Kunststoffe-GmbH, Regenerierbetrieb",57504,61733
-9980313000007,Einsatzverantwortlicher,EIV,665734,Thorsten Schuler PV,57506,61735
 9980315000005,Betreiber einer technischen Ressource,BTR,661980,Stadtwerke Clausthal-Zellerfeld GmbH,2090,61737
 9980317000003,Einsatzverantwortlicher,EIV,665737,Suntec Energiesysteme GmbH,57509,61739
 9980320000008,Einsatzverantwortlicher,EIV,665740,Thomas Kästner,57512,61742
@@ -5610,7 +5568,6 @@ bdew_code,market_function,role_code,company_uid,company_name,company_id,code_row
 9980368000002,Einsatzverantwortlicher,EIV,665765,Forstservice Würtenberger,57537,61791
 9980370000008,Betreiber einer technischen Ressource,BTR,665765,Forstservice Würtenberger,57537,61793
 9980371000007,Betreiber einer technischen Ressource,BTR,665766,Kattge Immobilien GmbH & Co. KG,57538,61794
-9980372000006,Einsatzverantwortlicher,EIV,665767,hapa AG,57539,61795
 9980373000005,Einsatzverantwortlicher,EIV,665768,GMN Paul Müller Industrie GmbH & Co.KG,57540,61796
 9980374000004,Betreiber einer technischen Ressource,BTR,662171,Stadtwerke Mössingen,2283,61797
 9980375000003,Einsatzverantwortlicher,EIV,665527,Ansgar Hartmann,57299,61798
@@ -5642,8 +5599,6 @@ bdew_code,market_function,role_code,company_uid,company_name,company_id,code_row
 9980414000005,Einsatzverantwortlicher,EIV,665793,Vanderlande Industries GmbH & Co. KG,57565,61837
 9980425000002,Betreiber einer technischen Ressource,BTR,665804,BAUER GmbH,57576,61848
 9980426000001,Einsatzverantwortlicher,EIV,665804,BAUER GmbH,57576,61849
-9980427000000,Einsatzverantwortlicher,EIV,661193,HanseWerk Natur GmbH,1296,61850
-9980428000009,Betreiber einer technischen Ressource,BTR,661193,HanseWerk Natur GmbH,1296,61851
 9980431000004,Einsatzverantwortlicher,EIV,665807,PUR System Brokamp & Enneking GbR,57579,61854
 9980435000000,Einsatzverantwortlicher,EIV,665810,Sarah Fliegen,57582,61858
 9980436000009,Betreiber einer technischen Ressource,BTR,665810,Sarah Fliegen,57582,61859
@@ -5752,7 +5707,6 @@ bdew_code,market_function,role_code,company_uid,company_name,company_id,code_row
 9980599000003,Einsatzverantwortlicher,EIV,670262,Grunder Betriebsverpachtung GmbH & Co KG,64055,62023
 9980601000008,Einsatzverantwortlicher,EIV,662443,Südwestdeutsche Stromhandels GmbH,2555,62025
 9980602000007,Einsatzverantwortlicher,EIV,665904,Hoos Philipp Schützner GbR,57676,62026
-9980607000002,Betreiber einer technischen Ressource,BTR,665910,Biogas Lamspringe GmbH & Co. KG,57682,62031
 9980608000001,Betreiber einer technischen Ressource,BTR,665911,VR Bank Metropolregion Nürnberg eG,57683,62032
 9980609000000,Einsatzverantwortlicher,EIV,665912,Horst Zimmer-Zimpfer,57684,62033
 9980610000007,Einsatzverantwortlicher,EIV,662331,Stadtwerke Völklingen Netz GmbH,2443,62034
@@ -5829,7 +5783,6 @@ bdew_code,market_function,role_code,company_uid,company_name,company_id,code_row
 9980717000009,Einsatzverantwortlicher,EIV,665967,Pallmann Energy GmbH & Co. KG,57739,62142
 9980718000008,Einsatzverantwortlicher,EIV,662031,Stadtwerke Flensburg GmbH,2143,62143
 9980719000007,Betreiber einer technischen Ressource,BTR,662031,Stadtwerke Flensburg GmbH,2143,62144
-9980722000002,Betreiber einer technischen Ressource,BTR,665970,Beeck Immo GmbH & Co. KG,57742,62147
 9980724000000,Betreiber einer technischen Ressource,BTR,665971,Katharina Christ,57743,62149
 9980725000009,Einsatzverantwortlicher,EIV,662432,Stromversorgung Schierling eG,2544,62150
 9980726000008,Betreiber einer technischen Ressource,BTR,662432,Stromversorgung Schierling eG,2544,62151
@@ -5840,7 +5793,6 @@ bdew_code,market_function,role_code,company_uid,company_name,company_id,code_row
 9980731000001,Einsatzverantwortlicher,EIV,665974,Gemeinde Neuried,57746,62156
 9980732000000,Einsatzverantwortlicher,EIV,661893,Stadtwerke Amberg Versorgungs GmbH,2003,62157
 9980733000009,Betreiber einer technischen Ressource,BTR,661893,Stadtwerke Amberg Versorgungs GmbH,2003,62158
-9980736000006,Betreiber einer technischen Ressource,BTR,665968,"IBO Immobilien-Service, An- und Verkauf GmbH",57740,62161
 9980737000005,Betreiber einer technischen Ressource,BTR,665975,Karl Knauer,57747,62162
 9980739000003,Einsatzverantwortlicher,EIV,665977,Wilhelm Rubin Elektritätswerk e.K,57749,62164
 9980741000009,Betreiber einer technischen Ressource,BTR,663571,Energieallianz Bayern GmbH & Co. KG,8652,62166
@@ -5970,15 +5922,12 @@ bdew_code,market_function,role_code,company_uid,company_name,company_id,code_row
 9980938000002,Einsatzverantwortlicher,EIV,660182,AVU Netz GmbH,279,62368
 9980940000008,Einsatzverantwortlicher,EIV,662339,Stadtwerke Walldorf GmbH,2451,62370
 9980942000006,Betreiber einer technischen Ressource,BTR,662339,Stadtwerke Walldorf GmbH,2451,62372
-9980943000005,Einsatzverantwortlicher,EIV,666088,Kreiskliniken Reutlingen GmbH,57860,62373
 9980945000003,Betreiber einer technischen Ressource,BTR,665904,Hoos Philipp Schützner GbR,57676,62375
-9980946000002,Betreiber einer technischen Ressource,BTR,666088,Kreiskliniken Reutlingen GmbH,57860,62376
 9980947000001,Betreiber einer technischen Ressource,BTR,666089,Eugen Martin Stiftung,57861,62377
 9980948000000,Betreiber einer technischen Ressource,BTR,666090,FSM AG,57862,62378
 9980949000009,Einsatzverantwortlicher,EIV,666090,FSM AG,57862,62379
 9980950000006,Einsatzverantwortlicher,EIV,666091,Elektro Leipe,57863,62380
 9980953000003,Einsatzverantwortlicher,EIV,666094,Semita Group GmbH,57866,62383
-9980956000000,Einsatzverantwortlicher,EIV,666098,Franz Hämmer,57870,62386
 9980957000009,Einsatzverantwortlicher,EIV,666099,Karl Uhl GmbH & Co. KG,57871,62387
 9980958000008,Betreiber einer technischen Ressource,BTR,666099,Karl Uhl GmbH & Co. KG,57871,62388
 9980959000007,Betreiber einer technischen Ressource,BTR,666100,Held Technologie GmbH,57872,62389
@@ -6024,7 +5973,6 @@ bdew_code,market_function,role_code,company_uid,company_name,company_id,code_row
 9981030000007,Betreiber einer technischen Ressource,BTR,660087,Elektrizitätswerk Mittelbaden AG & Co. KG,173,62461
 9981031000006,Einsatzverantwortlicher,EIV,660087,Elektrizitätswerk Mittelbaden AG & Co. KG,173,62462
 9981032000005,Einsatzverantwortlicher,EIV,666134,Uzuner Photovoltaik Gbr,57906,62463
-9981036000001,Betreiber einer technischen Ressource,BTR,666136,Pamarco GmbH,57908,62467
 9981037000000,Einsatzverantwortlicher,EIV,666137,Royal-Solar GmbH,57909,62468
 9981038000009,Einsatzverantwortlicher,EIV,666138,Nahwärmegenossenschaft Elzach eG,57910,62469
 9981041000004,Einsatzverantwortlicher,EIV,666140,WIKUS-Sägenfabrik Wilhelm H. Kullmann GmbH & Co. KG,57912,62472
@@ -6185,8 +6133,6 @@ bdew_code,market_function,role_code,company_uid,company_name,company_id,code_row
 9981306000004,Einsatzverantwortlicher,EIV,662244,stadtwerker Versorgungs GmbH,2356,62737
 9981307000003,Einsatzverantwortlicher,EIV,666310,EEW Energy from Waste Hannover GmbH,58082,62738
 9981308000002,Betreiber einer technischen Ressource,BTR,666311,Volz GmbH PUR-Kunststoffe,58083,62739
-9981310000008,Einsatzverantwortlicher,EIV,666312,Jörg Weitz,58084,62741
-9981311000007,Betreiber einer technischen Ressource,BTR,666312,Jörg Weitz,58084,62742
 9981315000003,Betreiber einer technischen Ressource,BTR,662100,Stadtwerke Homburg GmbH,2212,62746
 9981316000002,Betreiber einer technischen Ressource,BTR,666148,Wasserkraftwerk Großweil GmbH,57920,62747
 9981318000000,Betreiber einer technischen Ressource,BTR,666255,Dold Holzwerke GmbH,58027,62749
@@ -6313,7 +6259,6 @@ bdew_code,market_function,role_code,company_uid,company_name,company_id,code_row
 9981531000001,Einsatzverantwortlicher,EIV,660731,Energieversorgung Inselsberg GmbH,833,62964
 9981532000000,Betreiber einer technischen Ressource,BTR,660731,Energieversorgung Inselsberg GmbH,833,62965
 9981534000008,Betreiber einer technischen Ressource,BTR,661776,Rothmoser GmbH & Co. KG,1885,62967
-9981536000006,Einsatzverantwortlicher,EIV,666448,HEKA Herzog GmbH,58220,62969
 9981537000005,Einsatzverantwortlicher,EIV,666449,PohlCon GmbH,58221,62970
 9981538000004,Einsatzverantwortlicher,EIV,666450,Hubertus Kurzen,58222,62971
 9981539000003,Betreiber einer technischen Ressource,BTR,666451,Schuster GmbH Sonderschrauben,58223,62972
@@ -6400,8 +6345,6 @@ bdew_code,market_function,role_code,company_uid,company_name,company_id,code_row
 9981665000000,Betreiber einer technischen Ressource,BTR,662337,Stadtwerke Waldkraiburg GmbH,2449,63102
 9981666000009,Einsatzverantwortlicher,EIV,662337,Stadtwerke Waldkraiburg GmbH,2449,63103
 9981668000007,Einsatzverantwortlicher,EIV,666519,GKS-Gemeinschaftskraftwerk Schweinfurt Gesellschaft mit beschränkter Haftung,58291,63105
-9981669000006,Betreiber einer technischen Ressource,BTR,666520,R-neuerbar e.G.,58292,63106
-9981670000003,Einsatzverantwortlicher,EIV,666520,R-neuerbar e.G.,58292,63107
 9981672000001,Einsatzverantwortlicher,EIV,666522,Beck Facility Management,58294,63109
 9981673000000,Einsatzverantwortlicher,EIV,662297,Stadtwerke Straubing Strom und Gas GmbH,2409,63110
 9981674000009,Betreiber einer technischen Ressource,BTR,662297,Stadtwerke Straubing Strom und Gas GmbH,2409,63111
@@ -6577,10 +6520,8 @@ bdew_code,market_function,role_code,company_uid,company_name,company_id,code_row
 9981988000000,Einsatzverantwortlicher,EIV,666706,GIRA Giersiepen GmbH & Co. KG,58478,63430
 9981989000009,Betreiber einer technischen Ressource,BTR,666706,GIRA Giersiepen GmbH & Co. KG,58478,63431
 9981990000006,Betreiber einer technischen Ressource,BTR,662050,Stadtwerke Gießen AG,2162,63432
-9981992000004,Betreiber einer technischen Ressource,BTR,666708,PCG Photovoltaik GbR,58480,63434
 9981993000003,Einsatzverantwortlicher,EIV,666696,Abwasserbeseitigung Weißenfels AÖR,58468,63435
 9981995000001,Einsatzverantwortlicher,EIV,662130,Stadtwerke Landau a.d.Isar,2242,63437
-9981997000009,Einsatzverantwortlicher,EIV,666711,Universal-Solar AG,58483,63439
 9981998000008,Einsatzverantwortlicher,EIV,666712,"Agrargenossenschaft ""Werratal"" eG Barchfeld",58484,63440
 9981999000007,Einsatzverantwortlicher,EIV,666714,AMW Martin Weimer,58486,63441
 9982003000008,Betreiber einer technischen Ressource,BTR,666641,Weber Kraftwerkstechnik GmbH,58413,63445
@@ -6613,7 +6554,6 @@ bdew_code,market_function,role_code,company_uid,company_name,company_id,code_row
 9982048000005,Betreiber einer technischen Ressource,BTR,666643,Peter Dippel,58415,63491
 9982049000004,Einsatzverantwortlicher,EIV,666741,"Agrarvereinigung ""MiFeMa"" eG Plauerhagen",58513,63492
 9982051000000,Betreiber einer technischen Ressource,BTR,660063,Stadtwerke Düsseldorf AG,132,63494
-9982052000009,Einsatzverantwortlicher,EIV,666708,PCG Photovoltaik GbR,58480,63495
 9982054000007,Betreiber einer technischen Ressource,BTR,662130,Stadtwerke Landau a.d.Isar,2242,63497
 9982055000006,Betreiber einer technischen Ressource,BTR,665582,Göttinger Entsorgungsbetriebe,57354,63498
 9982056000005,Einsatzverantwortlicher,EIV,666743,BBB Biogas Breuna Betriebsgesellschaft mbH & CO. KG,58515,63499
@@ -6628,7 +6568,6 @@ bdew_code,market_function,role_code,company_uid,company_name,company_id,code_row
 9982097000006,Betreiber einer technischen Ressource,BTR,666767,thyssenkrupp rothe erde Germany GmbH,58539,63540
 9982099000004,Betreiber einer technischen Ressource,BTR,666700,Claudia Maahs,58472,63542
 9982100000000,Einsatzverantwortlicher,EIV,666768,Elektro - Conze GmbH,58540,63543
-9982104000006,Lieferant,LF,664873,Stadtwerke Olching Stromnetz GmbH & Co.KG,54659,63547
 9982106000004,Betreiber einer technischen Ressource,BTR,666755,Novoprojekt GmbH & Co. KG,58527,63549
 9982108000002,Einsatzverantwortlicher,EIV,666468,Bijou Brigitte modische Accessoires Aktiengesellschaft,58240,63551
 9982109000001,Betreiber einer technischen Ressource,BTR,660072,swb Vertrieb Bremen GmbH,144,63552
@@ -6660,8 +6599,6 @@ bdew_code,market_function,role_code,company_uid,company_name,company_id,code_row
 9982146000006,Messstellenbetreiber,MSB,666793,klarsolar GmbH,58565,63589
 9982147000005,Einsatzverantwortlicher,EIV,666794,Vinzenz von Paul Hospital gGmbH,58566,63590
 9982154000006,Einsatzverantwortlicher,EIV,666799,Werner Kremer,58571,63597
-9982155000005,Einsatzverantwortlicher,EIV,666800,EJB-Immobilien GbR (Photovoltaik),58572,63598
-9982156000004,Einsatzverantwortlicher,EIV,666801,Grundstücksgesellschaft bR Blickle-Elsner (Photovoltaik),58573,63599
 9982157000003,Betreiber einer technischen Ressource,BTR,666802,RMM Metallbearbeitung GmbH,58574,63600
 9982158000002,Betreiber einer technischen Ressource,BTR,660069,Stadtwerke Ludwigsburg-Kornwestheim GmbH,141,63601
 9982159000001,Betreiber einer technischen Ressource,BTR,666794,Vinzenz von Paul Hospital gGmbH,58566,63602
@@ -6677,7 +6614,6 @@ bdew_code,market_function,role_code,company_uid,company_name,company_id,code_row
 9982171000005,Einsatzverantwortlicher,EIV,666809,KW NaturEnergie GbR,58581,63614
 9982174000002,Einsatzverantwortlicher,EIV,666812,easyEIV GmbH,58584,63617
 9982175000001,Betreiber einer technischen Ressource,BTR,666812,easyEIV GmbH,58584,63618
-9982176000000,Einsatzverantwortlicher,EIV,666813,JKB-Immobilien GbR (Photovoltaik),58585,63619
 9982178000008,Betreiber einer technischen Ressource,BTR,666815,Chemiewerk Bad Köstritz Gesellschaft mit beschränkter Haftung,58587,63621
 9982179000007,Einsatzverantwortlicher,EIV,660853,ESWE Versorgungs AG,955,63622
 9982180000004,Betreiber einer technischen Ressource,BTR,666816,RMS Rhein-Main Solarpark GmbH,58588,63623
@@ -6711,7 +6647,6 @@ bdew_code,market_function,role_code,company_uid,company_name,company_id,code_row
 9982229000006,Einsatzverantwortlicher,EIV,662328,Stadtwerke Villingen-Schwenningen GmbH,2440,63672
 9982230000003,Betreiber einer technischen Ressource,BTR,662328,Stadtwerke Villingen-Schwenningen GmbH,2440,63673
 9982231000002,Energieserviceanbieter des Anschlussnutzers,ESA,666848,Mako365 GmbH,58620,63674
-9982235000008,Einsatzverantwortlicher,EIV,666853,ISPEX Consulting GmbH,58625,63678
 9982236000007,Einsatzverantwortlicher,EIV,666854,Agrargenossenschaft Weißbach e.G.,58626,63679
 9982238000005,Betreiber einer technischen Ressource,BTR,666854,Agrargenossenschaft Weißbach e.G.,58626,63681
 9982240000001,Einsatzverantwortlicher,EIV,666856,BÄKO Franken Oberbayern-Nord eG,58628,63683
@@ -6722,7 +6657,6 @@ bdew_code,market_function,role_code,company_uid,company_name,company_id,code_row
 9982245000006,Einsatzverantwortlicher,EIV,666860,Wilhelm Brandenburg GmbH & Co. oHG,58632,63688
 9982246000005,Betreiber einer technischen Ressource,BTR,666860,Wilhelm Brandenburg GmbH & Co. oHG,58632,63689
 9982247000004,Einsatzverantwortlicher,EIV,666861,Wirth Immobilien GmbH & Co. KG,58633,63690
-9982248000003,Einsatzverantwortlicher,EIV,666862,Agrargenossenschaft Graitschen/Höhe eG,58634,63691
 9982249000002,Betreiber einer technischen Ressource,BTR,666861,Wirth Immobilien GmbH & Co. KG,58633,63692
 9982250000009,Betreiber einer technischen Ressource,BTR,660723,Energieversorgung Dahlenburg-Bleckede AG,825,63693
 9982251000008,Betreiber einer technischen Ressource,BTR,666844,Perpetuum-Ebner GmbH & Co. KG,58616,63694
@@ -6740,7 +6674,6 @@ bdew_code,market_function,role_code,company_uid,company_name,company_id,code_row
 9982274000001,Betreiber einer technischen Ressource,BTR,666874,Oberböhmsdorfer Agrar GmbH,58646,63717
 9982275000000,Betreiber einer technischen Ressource,BTR,666875,AGC Glass Osterweddingen GmbH,58647,63718
 9982276000009,Einsatzverantwortlicher,EIV,666875,AGC Glass Osterweddingen GmbH,58647,63719
-9982277000008,Betreiber einer technischen Ressource,BTR,666862,Agrargenossenschaft Graitschen/Höhe eG,58634,63720
 9982280000003,Einsatzverantwortlicher,EIV,662479,SWN Stadtwerke Northeim GmbH,2591,63723
 9982281000002,Einsatzverantwortlicher,EIV,666880,Bioenergie Berchtesgadener Land GmbH,58652,63724
 9982283000000,Einsatzverantwortlicher,EIV,661023,Gemeindewerke Bovenden GmbH & Co. KG,1126,63726
@@ -6785,7 +6718,6 @@ bdew_code,market_function,role_code,company_uid,company_name,company_id,code_row
 9982354000004,Einsatzverantwortlicher,EIV,662087,Stadtwerke Heidenheim Wärmeservice GmbH,2199,63799
 9982356000002,Betreiber einer technischen Ressource,BTR,662087,Stadtwerke Heidenheim Wärmeservice GmbH,2199,63801
 9982357000001,Betreiber einer technischen Ressource,BTR,662286,Stadtwerke Soltau GmbH & Co. KG,2398,63803
-9982362000004,Einsatzverantwortlicher,EIV,666927,Der Beck GmbH,58699,63808
 9982363000003,Einsatzverantwortlicher,EIV,666720,Prefere Paraform GmbH,58492,63809
 9982365000001,Einsatzverantwortlicher,EIV,666929,Münchner Stadtentwässerung Eigenbetrieb der Landeshauptstadt München,58701,63811
 9982366000000,Betreiber einer technischen Ressource,BTR,666929,Münchner Stadtentwässerung Eigenbetrieb der Landeshauptstadt München,58701,63812
@@ -6794,7 +6726,6 @@ bdew_code,market_function,role_code,company_uid,company_name,company_id,code_row
 9982371000003,Einsatzverantwortlicher,EIV,660236,Stadtwerke Bayreuth Energie und Wasser GmbH,333,63817
 9982372000002,Betreiber einer technischen Ressource,BTR,660236,Stadtwerke Bayreuth Energie und Wasser GmbH,333,63818
 9982375000009,Einsatzverantwortlicher,EIV,666934,Obernholz Alternativenergie Betriebsführungsgesellschaft mbH & Co. KG,58706,63821
-9982378000006,Einsatzverantwortlicher,EIV,666936,DR-concepts,58708,63824
 9982379000005,Betreiber einer technischen Ressource,BTR,661378,Kraftwerk Farchant A. Poettinger & Co. KG,1484,63825
 9982382000000,Lieferant,LF,666530,GETEC Quartier GmbH,58302,63828
 9982384000008,Einsatzverantwortlicher,EIV,666939,CVG Pegasus Computer GmbH,58711,63830
@@ -6810,7 +6741,6 @@ bdew_code,market_function,role_code,company_uid,company_name,company_id,code_row
 9982406000001,Einsatzverantwortlicher,EIV,662491,SWW Wunsiedel GmbH,2603,63852
 9982407000000,Betreiber einer technischen Ressource,BTR,666946,Dirk Clausen,58718,63853
 9982410000005,Einsatzverantwortlicher,EIV,661530,MVV Umwelt Asset GmbH,1636,63856
-9982411000004,Betreiber einer technischen Ressource,BTR,666927,Der Beck GmbH,58699,63857
 9982412000003,Einsatzverantwortlicher,EIV,666954,Licher Privatbrauerei Jhring - Melchior GmbH,58726,63858
 9982413000002,Messstellenbetreiber,MSB,665457,Netzgesellschaft Panketal GmbH,57229,63859
 9982414000001,Lieferant,LF,665457,Netzgesellschaft Panketal GmbH,57229,63860
@@ -6828,8 +6758,6 @@ bdew_code,market_function,role_code,company_uid,company_name,company_id,code_row
 9982437000004,Einsatzverantwortlicher,EIV,666898,Wärmeversorgung Ismaning GmbH & Co. KG,58670,63883
 9982438000003,Einsatzverantwortlicher,EIV,666969,Schemm Paul,58741,63884
 9982439000002,Einsatzverantwortlicher,EIV,661032,Gemeindewerke Gangkofen,1135,63885
-9982440000009,Betreiber einer technischen Ressource,BTR,666970,Agrargenossenschaft Kauern eG,58742,63886
-9982441000008,Einsatzverantwortlicher,EIV,666970,Agrargenossenschaft Kauern eG,58742,63887
 9982444000005,Einsatzverantwortlicher,EIV,666972,Wicht GmbH,58744,63890
 9982446000003,Betreiber einer technischen Ressource,BTR,666752,Schöck Bauteile GmbH,58524,63892
 9982448000001,Einsatzverantwortlicher,EIV,662091,Stadtwerke Herborn Gesellschaft mit beschränkter Haftung,2203,63894
@@ -7239,7 +7167,6 @@ bdew_code,market_function,role_code,company_uid,company_name,company_id,code_row
 9983127000007,Bilanzkreisverantwortlicher,BKV,667373,HGN Power CZ s.r.o.,59145,64581
 9983128000006,Betreiber einer technischen Ressource,BTR,663443,Amrum-Offshore West GmbH,3576,64582
 9983129000005,Betreiber einer technischen Ressource,BTR,665768,GMN Paul Müller Industrie GmbH & Co.KG,57540,64583
-9983134000008,Einsatzverantwortlicher,EIV,667379,AWA Entsorgung GmbH,59151,64588
 9983135000007,Einsatzverantwortlicher,EIV,662037,Stadtwerke Freudenstadt GmbH & Co. KG,2149,64589
 9983136000006,Betreiber einer technischen Ressource,BTR,667015,Graser Solarstrom GbR,58787,64590
 9983137000005,Betreiber einer technischen Ressource,BTR,662037,Stadtwerke Freudenstadt GmbH & Co. KG,2149,64591
@@ -7247,7 +7174,6 @@ bdew_code,market_function,role_code,company_uid,company_name,company_id,code_row
 9983139000003,Betreiber einer technischen Ressource,BTR,661365,Kommunale Energienetze Inn-Salzach GmbH & Co. KG,1470,64593
 9983141000009,Betreiber einer technischen Ressource,BTR,666796,Agrargenossenschaft Straach e.G.,58568,64595
 9983142000008,Einsatzverantwortlicher,EIV,667368,Rose GmbH für Medizintechnik,59140,64596
-9983143000007,Betreiber einer technischen Ressource,BTR,667379,AWA Entsorgung GmbH,59151,64597
 9983144000006,Einsatzverantwortlicher,EIV,667382,Geib & Meyer GbR,59154,64598
 9983150000008,Betreiber einer technischen Ressource,BTR,662150,Stadtwerke Löbau GmbH,2262,64604
 9983151000007,Einsatzverantwortlicher,EIV,667233,Solarpark Weitin GbR,59005,64605
@@ -7414,9 +7340,7 @@ bdew_code,market_function,role_code,company_uid,company_name,company_id,code_row
 9983471000000,Einsatzverantwortlicher,EIV,667657,Agrargenossenschaft eG Rhinluch Dreetz,59429,64939
 9983474000007,Bilanzkreisverantwortlicher,BKV,667644,decarbon1ze GmbH,59416,64942
 9983479000002,Betreiber einer technischen Ressource,BTR,666764,Gerwin Klotz,58536,64948
-9983481000008,Einsatzverantwortlicher,EIV,667668,RhinSolar GbR,59440,64950
 9983482000007,Einsatzverantwortlicher,EIV,667669,Tanner Wärme GmbH & Co. Naturenergie KG,59441,64951
-9983483000006,Betreiber einer technischen Ressource,BTR,667668,RhinSolar GbR,59440,64952
 9983484000005,Einsatzverantwortlicher,EIV,667671,Alexander von Schiller,59443,64953
 9983486000003,Einsatzverantwortlicher,EIV,667659,Avacon Wasser GmbH,59431,64955
 9983487000002,Einsatzverantwortlicher,EIV,667673,Elektroanlagen Borchert GmbH,59445,64956
@@ -7453,7 +7377,6 @@ bdew_code,market_function,role_code,company_uid,company_name,company_id,code_row
 9983590000006,Bilanzkreisverantwortlicher,BKV,667764,ENTENEO ENERGY TRADING SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIANOŚCIĄ,59536,65061
 9983592000004,Bilanzkreisverantwortlicher,BKV,660089,Siegener Versorgungsbetriebe GmbH,175,65063
 9983593000003,Einsatzverantwortlicher,EIV,667766,Endres Peter,59538,65064
-9983595000001,Einsatzverantwortlicher,EIV,667768,Müller Verwaltungs GmbH,59540,65066
 9983598000008,Einsatzverantwortlicher,EIV,667746,Sebastian Edelberg,59518,65069
 9983600000003,Betreiber einer technischen Ressource,BTR,667772,enercity Erneuerbare GmbH,59544,65071
 9983604000009,Einsatzverantwortlicher,EIV,667776,Cetto Kunststoffverarbeitung GmbH,59548,65075
@@ -7511,7 +7434,6 @@ bdew_code,market_function,role_code,company_uid,company_name,company_id,code_row
 9983733000003,Einsatzverantwortlicher,EIV,667878,Walter Feicht,59650,65206
 9983737000009,Einsatzverantwortlicher,EIV,667882,Müllner Photovoltaikanlagen GmbH & Co. KG,59654,65210
 9983740000004,Betreiber einer technischen Ressource,BTR,667882,Müllner Photovoltaikanlagen GmbH & Co. KG,59654,65213
-9983742000002,Betreiber einer technischen Ressource,BTR,665767,hapa AG,57539,65215
 9983744000000,Einsatzverantwortlicher,EIV,667888,Ruppert Häuslmeier,59660,65217
 9983750000002,Einsatzverantwortlicher,EIV,667892,Gerhard Klüpfel,59672,65225
 9983752000000,Einsatzverantwortlicher,EIV,667894,Hobmeier,59674,65227
@@ -7519,11 +7441,9 @@ bdew_code,market_function,role_code,company_uid,company_name,company_id,code_row
 9983762000008,Einsatzverantwortlicher,EIV,667903,Josef Vos,59684,65238
 9983763000007,Betreiber einer technischen Ressource,BTR,667904,Franz Paul Soller,59685,65239
 9983765000005,Betreiber einer technischen Ressource,BTR,664407,Omexom Renewable Energies Offshore GmbH,26415,65241
-9983771000007,Einsatzverantwortlicher,EIV,667912,Daniel und Pascal Hoffmann GbR,59693,65247
 9983776000002,Einsatzverantwortlicher,EIV,667917,"Gebrüder Jensen Maschinenbau, Gesellschaft mit beschränkter Haftung",59698,65252
 9983777000001,Einsatzverantwortlicher,EIV,667904,Franz Paul Soller,59685,65253
 9983778000000,Einsatzverantwortlicher,EIV,667905,POWER-ENG. GmbH,59686,65254
-9983782000004,Einsatzverantwortlicher,EIV,667880,Auto Denk e.K.,59652,65258
 9983790000004,Betreiber einer technischen Ressource,BTR,667736,Heribert Nothas Elektrotechnik,59508,65266
 9983794000000,Einsatzverantwortlicher,EIV,667932,Helios24 Energie GmbH,59713,65270
 9983796000008,Einsatzverantwortlicher,EIV,667934,Edmund Forstner,59715,65272
@@ -7532,7 +7452,6 @@ bdew_code,market_function,role_code,company_uid,company_name,company_id,code_row
 9983800000001,Betreiber einer technischen Ressource,BTR,667936,Nürnberg Gummi Babyartikel GmbH & Co. KG,59717,65276
 9983801000000,Einsatzverantwortlicher,EIV,667938,Christian Stöhr Gmbh & Co. Elektro- und Kunststoffwaren KG,59719,65277
 9983804000007,Einsatzverantwortlicher,EIV,667941,Gemeinde Oberschneiding,59722,65280
-9983805000006,Einsatzverantwortlicher,EIV,667942,FT Wind GBR,59723,65281
 9983806000005,Betreiber einer technischen Ressource,BTR,667943,Andreas Krug,59724,65282
 9983808000003,Betreiber einer technischen Ressource,BTR,667898,Gerhard Engl,59679,65284
 9983809000002,Einsatzverantwortlicher,EIV,667898,Gerhard Engl,59679,65285
@@ -7561,7 +7480,6 @@ bdew_code,market_function,role_code,company_uid,company_name,company_id,code_row
 9983847000006,Lieferant,LF,667973,ecoSWITCH Vertriebs GmbH,59754,65323
 9983851000000,Einsatzverantwortlicher,EIV,662762,Zweckverband Müllverwertung Schwandorf,2877,65328
 9983852000009,Betreiber einer technischen Ressource,BTR,662762,Zweckverband Müllverwertung Schwandorf,2877,65329
-9983853000008,Einsatzverantwortlicher,EIV,667977,Torsten Möller,59758,65330
 9983858000003,Bilanzkreisverantwortlicher,BKV,667973,ecoSWITCH Vertriebs GmbH,59754,65335
 9983859000002,Einsatzverantwortlicher,EIV,665551,Predl GmbH,57323,65336
 9983862000007,Einsatzverantwortlicher,EIV,667984,ELSYGRO Elektrosysteme GmbH,59765,65340
@@ -7580,7 +7498,6 @@ bdew_code,market_function,role_code,company_uid,company_name,company_id,code_row
 9983886000009,Einsatzverantwortlicher,EIV,668002,Eugen Witt,59783,65364
 9983887000008,Einsatzverantwortlicher,EIV,667986,STA-TEX GmbH,59767,65365
 9983888000007,Einsatzverantwortlicher,EIV,668003,acadi sun UG (haftungsbeschränkt) & Co. Beteiligungs KG,59784,65366
-9983890000003,Einsatzverantwortlicher,EIV,668006,Alpenwatt Solar 2010 GmbH & Co. KG,59787,65368
 9983892000001,Einsatzverantwortlicher,EIV,668008,Stefan Nagl Energie u. Solarstromgewinnung,59789,65370
 9983894000009,Einsatzverantwortlicher,EIV,660599,Elektroenergieversorgung Cottbus GmbH,699,65372
 9983901000009,Betreiber einer technischen Ressource,BTR,668009,Landgas Göhren GmbH,59790,65380
@@ -7635,7 +7552,6 @@ bdew_code,market_function,role_code,company_uid,company_name,company_id,code_row
 9983979000007,Einsatzverantwortlicher,EIV,668081,Bioenergie Steensrade GmbH & Co. KG,59862,65461
 9983980000004,Einsatzverantwortlicher,EIV,660300,BYTE MEE Softwareentwicklung GmbH,399,65462
 9983982000002,Einsatzverantwortlicher,EIV,668083,Solar-Wind Wendland GmbH & Co KG,59864,65464
-9983986000008,Bilanzkreisverantwortlicher,BKV,668031,Jether Energy Research Ltd.,59812,65468
 9983987000007,Betreiber einer technischen Ressource,BTR,668087,Markus Krall,59868,65469
 9983988000006,Betreiber einer technischen Ressource,BTR,668088,Knauf Ceiling Solutions GmbH & Co. KG,59869,65470
 9983990000002,Einsatzverantwortlicher,EIV,668088,Knauf Ceiling Solutions GmbH & Co. KG,59869,65472
@@ -7650,7 +7566,6 @@ bdew_code,market_function,role_code,company_uid,company_name,company_id,code_row
 9984006000001,Einsatzverantwortlicher,EIV,668105,Raiffeisen - meine Bank eG,59886,65488
 9984007000000,Einsatzverantwortlicher,EIV,668101,Kreisklinik Wolfratshausen gemeinnützige GmbH,59882,65489
 9984015000000,Betreiber einer technischen Ressource,BTR,668110,Josera Erbacher Service GmbH & Co. KG,59891,65497
-9984018000007,Messstellenbetreiber,MSB,667862,GETEC grid solutions GmbH,59634,65500
 9984019000006,Einsatzverantwortlicher,EIV,668113,Anton Bielmeier,59894,65501
 9984020000003,Einsatzverantwortlicher,EIV,668114,Nexentury GmbH,59895,65502
 9984022000001,Einsatzverantwortlicher,EIV,668117,Schwarz Produktion Stiftung & Co. KG,59898,65504
@@ -7730,7 +7645,6 @@ bdew_code,market_function,role_code,company_uid,company_name,company_id,code_row
 9984157000009,Bilanzkreisverantwortlicher,BKV,668241,Quark Energy Trading Limited,60022,65641
 9984158000008,Betreiber einer technischen Ressource,BTR,668242,Marlies Bernreuther,60023,65642
 9984159000007,Einsatzverantwortlicher,EIV,668243,Barmherzige Brüder Bayern KdöR,60024,65643
-9984164000000,Energieserviceanbieter des Anschlussnutzers,ESA,668949,ZENNER Connect GmbH,60730,65648
 9984166000008,Betreiber einer technischen Ressource,BTR,666564,USE MY ENERGY GmbH,58336,65651
 9984168000006,Einsatzverantwortlicher,EIV,668252,Dering und Schwarz GbR,60033,65654
 9984169000005,Bilanzkreisverantwortlicher,BKV,662828,E.ON Energy Solutions GmbH,2943,65655
@@ -7783,8 +7697,6 @@ bdew_code,market_function,role_code,company_uid,company_name,company_id,code_row
 9984253000002,Einsatzverantwortlicher,EIV,668339,Endurance GmbH,60120,65744
 9984254000001,Einsatzverantwortlicher,EIV,668341,Solarpark zum Kalten Lande Gbr,60122,65745
 9984255000000,Betreiber einer technischen Ressource,BTR,668342,RWE Kaskasi GmbH,60123,65746
-9984256000009,Betreiber einer technischen Ressource,BTR,666801,Grundstücksgesellschaft bR Blickle-Elsner (Photovoltaik),58573,65747
-9984257000008,Betreiber einer technischen Ressource,BTR,666813,JKB-Immobilien GbR (Photovoltaik),58585,65748
 9984261000002,Betreiber einer technischen Ressource,BTR,662184,Stadtwerke Neu-Isenburg GmbH,2296,65752
 9984262000001,Einsatzverantwortlicher,EIV,662184,Stadtwerke Neu-Isenburg GmbH,2296,65753
 9984263000000,Einsatzverantwortlicher,EIV,668226,JTJ Sonneborn Industrie GmbH,60007,65754
@@ -7818,10 +7730,8 @@ bdew_code,market_function,role_code,company_uid,company_name,company_id,code_row
 9984305000009,Energieserviceanbieter des Anschlussnutzers,ESA,666068,Institut für Energietechnik IfE GmbH an der Ostbayerischen Technischen Hochschule Amberg-Weiden,57840,65801
 9984307000007,Einsatzverantwortlicher,EIV,668401,Hansestadt Wismar Der Bürgermeister Entsorgungs- und Verkehrsbetrieb,60182,65803
 9984308000006,Betreiber einer technischen Ressource,BTR,668401,Hansestadt Wismar Der Bürgermeister Entsorgungs- und Verkehrsbetrieb,60182,65804
-9984309000005,Energieserviceanbieter des Anschlussnutzers,ESA,668403,KUGU Home GmbH,60184,65805
 9984314000008,Netznutzer ohne All-Inklusiv-Vertrag,NN,666870,OTTO FUCHS Kommanditgesellschaft,58642,65810
 9984315000007,Netznutzer ohne All-Inklusiv-Vertrag,NN,668409,OTTO FUCHS Surface Technology GmbH & Co. KG,60190,65811
-9984318000004,Einsatzverantwortlicher,EIV,668414,Dr. Gerhard Brunner,60195,65814
 9984320000000,Energieserviceanbieter des Anschlussnutzers,ESA,663338,wattline GmbH,3471,65816
 9984321000009,Energieserviceanbieter des Anschlussnutzers,ESA,660350,co.met GmbH,449,65817
 9984322000008,Netznutzer ohne All-Inklusiv-Vertrag,NN,668417,thyssenkrupp Hohenlimburg GmbH,60198,65818
@@ -7858,7 +7768,6 @@ bdew_code,market_function,role_code,company_uid,company_name,company_id,code_row
 9984360000002,Betreiber einer technischen Ressource,BTR,668460,GHV Solar GbR,60241,65861
 9984361000001,Betreiber einer technischen Ressource,BTR,668461,HENNgineered Heinsdorfergrund GmbH,60242,65862
 9984362000000,Betreiber einer technischen Ressource,BTR,661029,Gemeindewerke Enkenbach-Alsenborn,1132,65863
-9984364000008,Netznutzer ohne All-Inklusiv-Vertrag,NN,668463,C.D. Wälzholz GmbH,60244,65865
 9984365000007,Bilanzkreisverantwortlicher,BKV,661959,Stadtwerke Borken/Westf. GmbH,2069,65866
 9984367000005,Bilanzkreisverantwortlicher,BKV,662043,Stadtwerke Geesthacht GmbH,2155,65868
 9984368000004,Betreiber einer technischen Ressource,BTR,666934,Obernholz Alternativenergie Betriebsführungsgesellschaft mbH & Co. KG,58706,65869
@@ -8053,8 +7962,6 @@ bdew_code,market_function,role_code,company_uid,company_name,company_id,code_row
 9984634000001,Lieferant,LF,664961,Norlys Energy Trading A/S,56733,66147
 9984635000000,Einsatzverantwortlicher,EIV,664961,Norlys Energy Trading A/S,56733,66148
 9984636000009,Betreiber einer technischen Ressource,BTR,664961,Norlys Energy Trading A/S,56733,66149
-9984638000007,Betreiber einer technischen Ressource,BTR,669525,RS Waldbesitz GmbH,61306,66153
-9984640000003,Betreiber einer technischen Ressource,BTR,666800,EJB-Immobilien GbR (Photovoltaik),58572,66155
 9984643000000,Betreiber einer technischen Ressource,BTR,668784,PB Gelatins GmbH,60565,66158
 9984648000005,Energieserviceanbieter des Anschlussnutzers,ESA,668788,WISAG Gebäudetechnik Holding GmbH & Co. KG,60569,66163
 9984649000004,Bilanzkreisverantwortlicher,BKV,668789,ETPA BV,60570,66164
@@ -8077,7 +7984,6 @@ bdew_code,market_function,role_code,company_uid,company_name,company_id,code_row
 9984675000002,Betreiber einer technischen Ressource,BTR,668817,Moritz J. Weig GmbH & Co. KG,60598,66192
 9984676000001,Energieserviceanbieter des Anschlussnutzers,ESA,669953,RABOT Energy DE GmbH,62750,66193
 9984677000000,Bilanzkreisverantwortlicher,BKV,661888,Stadtwerke Ahlen GmbH,1998,66194
-9984678000009,Energieserviceanbieter des Anschlussnutzers,ESA,668823,Pionierkraft GmbH,60604,66195
 9984680000005,Einsatzverantwortlicher,EIV,664471,Volkswagen Group Charging GmbH,29452,66197
 9984681000004,Betreiber einer technischen Ressource,BTR,668824,daum wegener Erste Beteiligungsgesellschaft GbR,60605,66198
 9984682000003,Messstellenbetreiber,MSB,661443,MAINGAU Energie GmbH,1549,66199
@@ -8136,7 +8042,6 @@ bdew_code,market_function,role_code,company_uid,company_name,company_id,code_row
 9984740000002,Messstellenbetreiber,MSB,668802,Qivalo GmbH,60583,66261
 9984741000001,Energieserviceanbieter des Anschlussnutzers,ESA,661122,GETEC metering GmbH,1225,66262
 9984742000000,Betreiber einer technischen Ressource,BTR,664943,APCOA Deutschland GmbH,56715,66263
-9984743000009,Bilanzkreisverantwortlicher,BKV,668883,GESTERNOVA S.A.,60664,66264
 9984744000008,Einsatzverantwortlicher,EIV,668885,Seven Stone Energy GbR,60666,66265
 9984745000007,Bilanzkreisverantwortlicher,BKV,662156,Stadtwerke Lübbecke GmbH,2268,66266
 9984746000006,Lieferant,LF,668888,TRIMET Energie GmbH,60669,66267
@@ -8354,7 +8259,6 @@ bdew_code,market_function,role_code,company_uid,company_name,company_id,code_row
 9985007000008,Lieferant,LF,669193,Mangfalltal Energie GmbH,60974,66560
 9985010000003,Energieserviceanbieter des Anschlussnutzers,ESA,667317,ENERTRAG SE,59089,66563
 9985011000002,Energieserviceanbieter des Anschlussnutzers,ESA,669197,zevvy AG,60978,66564
-9985013000000,Energieserviceanbieter des Anschlussnutzers,ESA,669204,energy2flat Service GmbH & CO. KG,60985,66566
 9985014000009,Messstellenbetreiber,MSB,668794,WeShareEnergy GmbH,60575,66567
 9985015000008,Energieserviceanbieter des Anschlussnutzers,ESA,669211,Orbis Energie- und Umwelttechnik GmbH,60992,66568
 9985016000007,Betreiber einer technischen Ressource,BTR,669213,OEDIV Oetker Daten- und Informationsverarbeitung KG,60994,66569
@@ -8426,7 +8330,6 @@ bdew_code,market_function,role_code,company_uid,company_name,company_id,code_row
 9985096000001,Bilanzkreisverantwortlicher,BKV,669316,ReDirect GmbH,61097,66657
 9985097000000,Energieserviceanbieter des Anschlussnutzers,ESA,669323,engira group Germany GmbH,61104,66658
 9985098000009,Einsatzverantwortlicher,EIV,669000,fairster. Energie gGmbH,60781,66659
-9985099000008,Energieserviceanbieter des Anschlussnutzers,ESA,664784,Amtswerke Eggebek GmbH & Co. KG,50592,66660
 9985100000004,Betreiber einer technischen Ressource,BTR,669000,fairster. Energie gGmbH,60781,66661
 9985101000003,Bilanzkreisverantwortlicher,BKV,661970,Stadtwerke Buchholz in der Nordheide GmbH,2080,66662
 9985102000002,Netznutzer ohne All-Inklusiv-Vertrag,NN,669329,Sachsen Guss GmbH,61110,66663
@@ -8450,7 +8353,6 @@ bdew_code,market_function,role_code,company_uid,company_name,company_id,code_row
 9985122000008,Einsatzverantwortlicher,EIV,669316,ReDirect GmbH,61097,66687
 9985123000007,Betreiber einer technischen Ressource,BTR,669316,ReDirect GmbH,61097,66688
 9985124000006,Energieserviceanbieter des Anschlussnutzers,ESA,669361,Mondas GmbH,61142,66689
-9985125000005,Einsatzverantwortlicher,EIV,669362,Social.Urban.Nature gGmbH,61143,66690
 9985126000004,Betreiber einer technischen Ressource,BTR,669363,KCS Energy GmbH & Co. KG,61144,66691
 9985127000003,Messstellenbetreiber,MSB,662924,Energie-Direkt GmbH,3040,66692
 9985128000002,Bilanzkreisverantwortlicher,BKV,669364,AxD Power Trading AB,61145,66693
@@ -8558,7 +8460,6 @@ bdew_code,market_function,role_code,company_uid,company_name,company_id,code_row
 9985255000008,Lieferant,LF,669538,AKW Allgäuer Kraftwerke Beteiligungs- und Dienstleistungsgesellschaft mbH & Co. KG,61319,66831
 9985256000007,Netznutzer ohne All-Inklusiv-Vertrag,NN,667624,DR. JOHANNES HEIDENHAIN GmbH,59396,66832
 9985257000006,Bilanzkreisverantwortlicher,BKV,664697,ENGIE Energy Management Solutions GmbH,42573,66833
-9985258000005,Netznutzer ohne All-Inklusiv-Vertrag,NN,669540,Sicherheitsglastechnik Oelsnitz (Vogtl.) GmbH,61321,66834
 9985259000004,Betreiber einer technischen Ressource,BTR,669542,Green Gecco GmbH & Co. KG,61323,66835
 9985260000001,Einsatzverantwortlicher,EIV,669546,Henkel + Gerlach GmbH & Co.,61327,66836
 9985262000009,Energieserviceanbieter des Anschlussnutzers,ESA,669553,Olmatic GmbH,61334,66839
@@ -8580,7 +8481,6 @@ bdew_code,market_function,role_code,company_uid,company_name,company_id,code_row
 9985278000001,Data Provider,DP,669577,Streem Energy,61358,66856
 9985279000000,Energieserviceanbieter des Anschlussnutzers,ESA,669579,Raiffeisen-Warengenossenschaft Niedersachsen Mitte eG,61360,66857
 9985280000007,Energieserviceanbieter des Anschlussnutzers,ESA,669580,juna.ai GmbH,61361,66858
-9985281000006,Messstellenbetreiber,MSB,669586,Energie am See GmbH,61367,66859
 9985282000005,Energieserviceanbieter des Anschlussnutzers,ESA,669588,metergrid GmbH,61369,66860
 9985284000003,Bilanzkreisverantwortlicher,BKV,669591,Impact Energy Trading A/S,61372,66862
 9985285000002,Energieserviceanbieter des Anschlussnutzers,ESA,661468,Meine-Energie GmbH,1574,66863
@@ -8636,7 +8536,6 @@ bdew_code,market_function,role_code,company_uid,company_name,company_id,code_row
 9985343000001,Energieserviceanbieter des Anschlussnutzers,ESA,669660,GSRE Solarproject 1 GmbH & Co. KG,61441,66925
 9985344000000,Messstellenbetreiber,MSB,669222,Rossmann EcoPower GmbH,61003,66927
 9985348000006,Energieserviceanbieter des Anschlussnutzers,ESA,669613,GASCADE Gastransport GmbH,61394,66931
-9985351000001,Betreiber einer technischen Ressource,BTR,669670,Donautal Geflügelspezialitäten Zweigniederlassung der LOHMANN & Co. AKTIENGESELLSCHAFT,61451,66934
 9985352000000,Lieferant,LF,669672,Medizinische Hochschule Hannover (MHH),61453,66935
 9985353000009,Netznutzer ohne All-Inklusiv-Vertrag,NN,669673,GRILLO Chemicals GmbH,61454,66936
 9985354000008,Bilanzkreisverantwortlicher,BKV,669674,BETEL SA,61455,66938
@@ -8653,7 +8552,6 @@ bdew_code,market_function,role_code,company_uid,company_name,company_id,code_row
 9985370000008,Lieferant,LF,669697,Bidirex Energy GmbH,61478,66958
 9985371000007,Bilanzkreisverantwortlicher,BKV,669697,Bidirex Energy GmbH,61478,66959
 9985372000006,Netznutzer ohne All-Inklusiv-Vertrag,NN,669700,Engelsfelde Photovoltaik GbR,61481,66960
-9985375000003,Einsatzverantwortlicher,EIV,669705,Walter Morath GmbH,61489,66964
 9985376000002,Energieserviceanbieter des Anschlussnutzers,ESA,668447,ista SE,60228,66966
 9985377000001,Bilanzkreisverantwortlicher,BKV,669707,STARQstrom GmbH,61491,66967
 9985378000000,Messstellenbetreiber,MSB,669710,METERIX GmbH,61494,66968
@@ -8706,8 +8604,6 @@ bdew_code,market_function,role_code,company_uid,company_name,company_id,code_row
 9985431000004,Energieserviceanbieter des Anschlussnutzers,ESA,669784,procilon GmbH,61582,67027
 9985432000003,Betreiber einer technischen Ressource,BTR,669627,OK Energy Group GmbH,61408,67028
 9985433000002,Einsatzverantwortlicher,EIV,669627,OK Energy Group GmbH,61408,67029
-9985434000001,Betreiber einer technischen Ressource,BTR,669787,Haager GmbH & Co.KG,61585,67030
-9985435000000,Einsatzverantwortlicher,EIV,669787,Haager GmbH & Co.KG,61585,67031
 9985436000009,Lieferant,LF,669788,Vonovia Energie GmbH,61586,67032
 9985438000007,Energieserviceanbieter des Anschlussnutzers,ESA,660274,Braunschweiger Versorgungs-Aktiengesellschaft & Co. KG,373,67034
 9985439000006,Betreiber einer technischen Ressource,BTR,669790,LEMO Maschinenbau GmbH,61588,67035
@@ -8731,7 +8627,6 @@ bdew_code,market_function,role_code,company_uid,company_name,company_id,code_row
 9985461000008,Lieferant,LF,669822,Reel Energy GmbH,61620,67059
 9985462000007,Energieserviceanbieter des Anschlussnutzers,ESA,669825,Lhyfe Green Power Traceability France SAS,61623,67060
 9985463000006,Energieserviceanbieter des Anschlussnutzers,ESA,665328,iTerra GmbH,57100,67061
-9985464000005,Energieserviceanbieter des Anschlussnutzers,ESA,669826,synavision GmbH,61624,67062
 9985465000004,Bilanzkreisverantwortlicher,BKV,669824,B.Braun SE,61622,67063
 9985466000003,Messstellenbetreiber,MSB,669811,Stromnetz Erdinger und Freisinger Land GmbH & Co. KG,61609,67065
 9985467000002,Betreiber einer technischen Ressource,BTR,669829,Svenscar GmbH,61627,67066
@@ -8752,10 +8647,8 @@ bdew_code,market_function,role_code,company_uid,company_name,company_id,code_row
 9985484000001,Messstellenbetreiber,MSB,669618,Industriepark Neckarsulm Energie GmbH,61399,67085
 9985485000000,Energieserviceanbieter des Anschlussnutzers,ESA,669732,creomnia GmbH,61530,67086
 9985486000009,Lieferant,LF,669856,Energie Bottwartal GmbH,61654,67087
-9985487000008,Einsatzverantwortlicher,EIV,669857,Katholische Hospitalvereinigung Thüringen gGmbH,61655,67089
 9985489000006,Bilanzkreisverantwortlicher,BKV,669860,Otark Energy Services GmbH,61658,67091
 9985491000002,Einsatzverantwortlicher,EIV,669875,AGM Energie GmbH & Co. KG,61673,67097
-9985492000001,Energieserviceanbieter des Anschlussnutzers,ESA,669876,Elektro Krekker,61674,67098
 9985493000000,Lieferant,LF,669623,netzplus GmbH & Co. KG,61404,67100
 9985494000009,Betreiber einer technischen Ressource,BTR,669875,AGM Energie GmbH & Co. KG,61673,67102
 9985495000008,Messstellenbetreiber,MSB,669877,Münch SmartGrid GmbH,61675,67103
@@ -8794,11 +8687,8 @@ bdew_code,market_function,role_code,company_uid,company_name,company_id,code_row
 9985534000000,Lieferant,LF,669932,ZukunftsEnergie Nordostbayern GmbH,61730,67144
 9985535000009,Betreiber einer technischen Ressource,BTR,669880,SYNEQT GmbH,61678,67145
 9985536000008,Lieferant,LF,669880,SYNEQT GmbH,61678,67146
-9985537000007,Betreiber einer technischen Ressource,BTR,669933,Walter Solar GmbH,62730,68143
 9985538000006,Lieferant,LF,669531,e-regio Netz GmbH,61312,68144
-9985539000005,Einsatzverantwortlicher,EIV,669933,Walter Solar GmbH,62730,68145
 9985540000002,Energieserviceanbieter des Anschlussnutzers,ESA,661708,PROKON Regenerative Energien eG,1816,68146
-9985541000001,Betreiber einer technischen Ressource,BTR,669935,Andechser Molkerei Scheitz GmbH,62732,68147
 9985542000000,Einsatzverantwortlicher,EIV,662678,EnBW Energy Factory GmbH,2792,68148
 9985543000009,Betreiber einer technischen Ressource,BTR,662678,EnBW Energy Factory GmbH,2792,68149
 9985544000008,Bilanzkreisverantwortlicher,BKV,669936,Hochwald Foods GmbH,62733,68150
@@ -8806,7 +8696,6 @@ bdew_code,market_function,role_code,company_uid,company_name,company_id,code_row
 9985548000004,Energieserviceanbieter des Anschlussnutzers,ESA,669945,Dr.-Ing. Johannes Winter,62742,68155
 9985549000003,Einsatzverantwortlicher,EIV,669946,St. Benno Buch und Zeitschriften Verlagsgesellschaft mbH Leipzig Verlagsgesellschaft mbH Leipzig,62743,68156
 9985550000000,Bilanzkreisverantwortlicher,BKV,669947,Hertzify UG (haftungsbeschränkt),62744,68157
-9985551000009,Bilanzkreisverantwortlicher,BKV,669949,BREAM TRADING SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ,62746,68158
 9985552000008,Energieserviceanbieter des Anschlussnutzers,ESA,660010,MVV Energie AG,64,68159
 9985553000007,Einsatzverantwortlicher,EIV,660753,Stadtwerke Pirna Energie GmbH,855,68160
 9985554000006,Bilanzkreisverantwortlicher,BKV,669958,Ampulse Energy B.V.,62755,68161
@@ -8815,7 +8704,6 @@ bdew_code,market_function,role_code,company_uid,company_name,company_id,code_row
 9985558000002,Einsatzverantwortlicher,EIV,668692,Future Energy Services GmbH,60473,68165
 9985559000001,Betreiber einer technischen Ressource,BTR,668692,Future Energy Services GmbH,60473,68166
 9985560000008,Energieserviceanbieter des Anschlussnutzers,ESA,669963,Mirasoft GmbH & Co. KG,62760,68167
-9985561000007,Netznutzer ohne All-Inklusiv-Vertrag,NN,669965,cap-on GmbH,62762,68168
 9985562000006,Energieserviceanbieter des Anschlussnutzers,ESA,669252,GreenTEC Solutions GmbH,61033,68169
 9985564000004,Einsatzverantwortlicher,EIV,669967,Andresen & Jochimsen GmbH & Co. KG,62764,68171
 9985566000002,Messstellenbetreiber,MSB,669969,Stefanie Weber,62766,68173
@@ -8825,10 +8713,8 @@ bdew_code,market_function,role_code,company_uid,company_name,company_id,code_row
 9985570000006,Bilanzkreisverantwortlicher,BKV,669971,clara energie GmbH,62768,68177
 9985571000005,Lieferant,LF,669971,clara energie GmbH,62768,68178
 9985572000004,Energieserviceanbieter des Anschlussnutzers,ESA,669974,VTC Energy Technologies GmbH,62771,68179
-9985573000003,Betreiber einer technischen Ressource,BTR,669975,Südharzwerke Nordhausen - Entsorgungsgesellschaft mbH,62772,68180
 9985574000002,Energieserviceanbieter des Anschlussnutzers,ESA,669977,MARCLEY GGV 1 GmbH,62774,68181
 9985575000001,Einsatzverantwortlicher,EIV,669822,Reel Energy GmbH,61620,68182
-9985576000000,Einsatzverantwortlicher,EIV,669980,Bürgerenergie Untermain eG,62777,68183
 9985577000009,Lieferant,LF,669981,Buderus Edelstahl GmbH,62778,68184
 9985578000008,Betreiber einer technischen Ressource,BTR,669982,WPD Windpark Management GmbH & Co. KG,62779,68185
 9985579000007,Messstellenbetreiber,MSB,669983,deenge GmbH,62780,68186
@@ -8901,7 +8787,6 @@ bdew_code,market_function,role_code,company_uid,company_name,company_id,code_row
 9985658000001,Betreiber einer technischen Ressource,BTR,670082,RWE Windpark Papenhagen GmbH & Co. KG,62879,68270
 9985659000000,Bilanzkreisverantwortlicher,BKV,670083,Flexa GmbH,62880,68272
 9985660000007,Lieferant,LF,664926,E.ON Energy Markets GmbH,55710,68274
-9985661000006,Data Provider,DP,670089,AVAT Automation GmbH,62886,68275
 9985662000005,Bilanzkreisverantwortlicher,BKV,670092,E HOLDING COMPANY s.r.o.,62889,68276
 9985663000004,Bilanzkreisverantwortlicher,BKV,670093,INTENSE AG,62890,68277
 9985664000003,Lieferant,LF,670095,SGB Energie Direkt GmbH,62892,68278
@@ -8912,7 +8797,6 @@ bdew_code,market_function,role_code,company_uid,company_name,company_id,code_row
 9985670000005,Lieferant,LF,670026,FriesenWerk GmbH,62823,68284
 9985671000004,Lieferant,LF,670100,SHS - Stahl-Holding-Saar GmbH & Co. KGaA,62897,68285
 9985672000003,Lieferant,LF,670103,Curris Facilities & Utilities Management GmbH,62900,68286
-9985673000002,Betreiber einer technischen Ressource,BTR,670104,Griener Stuen SP 2 GmbH & Co. KG,62901,68287
 9985675000000,Energieserviceanbieter des Anschlussnutzers,ESA,670107,NIG GmbH,62904,68289
 9985676000009,Betreiber einer technischen Ressource,BTR,670108,DFS Energy GmbH,62905,68290
 9985677000008,Bilanzkreisverantwortlicher,BKV,670110,Phoenix Contact GmbH & Co. KG,62907,68292
@@ -8970,7 +8854,6 @@ bdew_code,market_function,role_code,company_uid,company_name,company_id,code_row
 9985732000000,Einsatzverantwortlicher,EIV,670035,Second Foundation Trading AG,62832,68351
 9985733000009,Bilanzkreisverantwortlicher,BKV,670208,Nurex ApS,64001,68352
 9985736000006,Bilanzkreisverantwortlicher,BKV,670212,AMP Algo s.r.o.,64005,68355
-9985737000005,Energieserviceanbieter des Anschlussnutzers,ESA,670214,SES-Ingenieure GmbH,64007,68356
 9985738000004,Betreiber einer technischen Ressource,BTR,662663,illwerke vkw AG,2777,68357
 9985740000000,Lieferant,LF,670219,Vogl Günther,64012,68359
 9985741000009,Energieserviceanbieter des Anschlussnutzers,ESA,664874,amperio GmbH,54660,68360

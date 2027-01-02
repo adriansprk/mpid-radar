@@ -2,29 +2,29 @@
   "meta": {
     "dataset": {
       "name": "MPID Radar",
-      "version": "2026-12-31",
-      "published_at": "2026-12-31T07:59:46+00:00",
-      "content_hash": "0495aaf112d6ee4457a3c4af831edd440874235bba66cf3f84a1255af5dddf8d"
+      "version": "2027-01-02",
+      "published_at": "2027-01-02T07:45:59+00:00",
+      "content_hash": "32b7bedf22b68acdbeca867cf648f79429326e864969c3bbb6e0b4a61dd6b403"
     },
     "source": {
       "name": "BDEW code directory",
       "url": "https://bdew-codes.de/Codenumbers/BDEWCodes/CodeOverview",
-      "observed_at": "2026-12-31T07:55:27.140748+00:00",
+      "observed_at": "2027-01-02T07:41:32.445982+00:00",
       "filter": ""
     },
     "records": {
-      "companies": 4385,
-      "market_partners": 9143,
+      "companies": 4303,
+      "market_partners": 9026,
       "errors": 0
     },
     "processing": {
-      "cleaned_at": "2026-12-31T07:55:27.140748+00:00",
+      "cleaned_at": "2027-01-02T07:41:32.445982+00:00",
       "dropped_fields": [
         "contact_name"
       ],
       "normalization": {
-        "companies_normalized": 78,
-        "codes_normalized": 120
+        "companies_normalized": 72,
+        "codes_normalized": 111
       },
       "unknown_roles": [],
       "duplicate_company_names": {
@@ -312,11 +312,6 @@
       "company_name": "ATW Kapital GmbH"
     },
     {
-      "company_id": 62886,
-      "company_uid": 670089,
-      "company_name": "AVAT Automation GmbH"
-    },
-    {
       "company_id": 2963,
       "company_uid": 662848,
       "company_name": "AVIA AG"
@@ -335,11 +330,6 @@
       "company_id": 279,
       "company_uid": 660182,
       "company_name": "AVU Netz GmbH"
-    },
-    {
-      "company_id": 59151,
-      "company_uid": 667379,
-      "company_name": "AWA Entsorgung GmbH"
     },
     {
       "company_id": 60214,
@@ -542,16 +532,6 @@
       "company_name": "Agrargenossenschaft Dorfchemnitz e.G."
     },
     {
-      "company_id": 58634,
-      "company_uid": 666862,
-      "company_name": "Agrargenossenschaft Graitschen/Höhe eG"
-    },
-    {
-      "company_id": 58742,
-      "company_uid": 666970,
-      "company_name": "Agrargenossenschaft Kauern eG"
-    },
-    {
       "company_id": 58568,
       "company_uid": 666796,
       "company_name": "Agrargenossenschaft Straach e.G."
@@ -732,11 +712,6 @@
       "company_name": "Aloysius Krenzer GmbH & Co. KG"
     },
     {
-      "company_id": 59787,
-      "company_uid": 668006,
-      "company_name": "Alpenwatt Solar 2010 GmbH & Co. KG"
-    },
-    {
       "company_id": 60029,
       "company_uid": 668248,
       "company_name": "Alpha Energy ApS"
@@ -832,24 +807,9 @@
       "company_name": "Amrum-Offshore West GmbH"
     },
     {
-      "company_id": 50592,
-      "company_uid": 664784,
-      "company_name": "Amtswerke Eggebek GmbH & Co. KG"
-    },
-    {
-      "company_id": 62732,
-      "company_uid": 669935,
-      "company_name": "Andechser Molkerei Scheitz GmbH"
-    },
-    {
       "company_id": 58987,
       "company_uid": 667215,
       "company_name": "Andernach Bleck GmbH & Co. KG"
-    },
-    {
-      "company_id": 57329,
-      "company_uid": 665557,
-      "company_name": "Andre Heise"
     },
     {
       "company_id": 58677,
@@ -1080,11 +1040,6 @@
       "company_id": 60200,
       "company_uid": 668419,
       "company_name": "Auto - Kühn GmbH"
-    },
-    {
-      "company_id": 59652,
-      "company_uid": 667880,
-      "company_name": "Auto Denk e.K."
     },
     {
       "company_id": 56816,
@@ -1417,11 +1372,6 @@
       "company_name": "BPW Bergische Achsen Kommanditgesellschaft"
     },
     {
-      "company_id": 62746,
-      "company_uid": 669949,
-      "company_name": "BREAM TRADING SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ"
-    },
-    {
       "company_id": 63979,
       "company_uid": 670186,
       "company_name": "BRIZ ENERGIJA D.O.O."
@@ -1632,11 +1582,6 @@
       "company_name": "Bayerische Solar AG"
     },
     {
-      "company_id": 309,
-      "company_uid": 660212,
-      "company_name": "Bayerischer Rundfunk - Anstalt des öffentlichen Rechts"
-    },
-    {
       "company_id": 58043,
       "company_uid": 666271,
       "company_name": "Bayernland eG"
@@ -1685,11 +1630,6 @@
       "company_id": 58607,
       "company_uid": 666835,
       "company_name": "Becker-Biogas-Budberg GmbH & Co. KG"
-    },
-    {
-      "company_id": 57742,
-      "company_uid": 665970,
-      "company_name": "Beeck Immo GmbH & Co. KG"
     },
     {
       "company_id": 318,
@@ -1877,11 +1817,6 @@
       "company_name": "Biogas GbR Lommel"
     },
     {
-      "company_id": 57682,
-      "company_uid": 665910,
-      "company_name": "Biogas Lamspringe GmbH & Co. KG"
-    },
-    {
       "company_id": 57639,
       "company_uid": 665867,
       "company_name": "Biogas Lohne GmbH & Co. KG"
@@ -2062,11 +1997,6 @@
       "company_name": "Brennstoffhandel Maschek, Inh. Annette Schleyer"
     },
     {
-      "company_id": 3484,
-      "company_uid": 663351,
-      "company_name": "Brennstoffhandel Petersohn Inh. Jochen Scholz e.K."
-    },
-    {
       "company_id": 53651,
       "company_uid": 664857,
       "company_name": "Brennstoffhandel Schmidt GmbH"
@@ -2232,11 +2162,6 @@
       "company_name": "BürgerWind Welzheim GmbH & Co. KG."
     },
     {
-      "company_id": 62777,
-      "company_uid": 669980,
-      "company_name": "Bürgerenergie Untermain eG"
-    },
-    {
       "company_id": 59141,
       "company_uid": 667369,
       "company_name": "Bürgersolar Schweinfurt 3 GmbH & Co. KG"
@@ -2290,11 +2215,6 @@
       "company_id": 461,
       "company_uid": 660362,
       "company_name": "C. Ensinger GmbH & Co. KG"
-    },
-    {
-      "company_id": 60244,
-      "company_uid": 668463,
-      "company_name": "C.D. Wälzholz GmbH"
     },
     {
       "company_id": 58945,
@@ -2597,19 +2517,9 @@
       "company_name": "Christian Dicke Energieelektronik"
     },
     {
-      "company_id": 34472,
-      "company_uid": 664560,
-      "company_name": "Christian Kiesel Photovoltaik"
-    },
-    {
       "company_id": 59969,
       "company_uid": 668188,
       "company_name": "Christian König"
-    },
-    {
-      "company_id": 57466,
-      "company_uid": 665694,
-      "company_name": "Christian Schramm"
     },
     {
       "company_id": 57717,
@@ -2917,11 +2827,6 @@
       "company_name": "DOLOMITI ENERGIA TRADING S.P.A."
     },
     {
-      "company_id": 58708,
-      "company_uid": 666936,
-      "company_name": "DR-concepts"
-    },
-    {
       "company_id": 59396,
       "company_uid": 667624,
       "company_name": "DR. JOHANNES HEIDENHAIN GmbH"
@@ -2980,11 +2885,6 @@
       "company_id": 57843,
       "company_uid": 666071,
       "company_name": "Daniel Blattert"
-    },
-    {
-      "company_id": 59693,
-      "company_uid": 667912,
-      "company_name": "Daniel und Pascal Hoffmann GbR"
     },
     {
       "company_id": 60886,
@@ -3055,11 +2955,6 @@
       "company_id": 475,
       "company_uid": 660376,
       "company_name": "Denker & Wulf AG"
-    },
-    {
-      "company_id": 58699,
-      "company_uid": 666927,
-      "company_name": "Der Beck GmbH"
     },
     {
       "company_id": 57480,
@@ -3187,11 +3082,6 @@
       "company_name": "Donau-Stadtwerke Dillingen-Lauingen"
     },
     {
-      "company_id": 61451,
-      "company_uid": 669670,
-      "company_name": "Donautal Geflügelspezialitäten Zweigniederlassung der LOHMANN & Co. AKTIENGESELLSCHAFT"
-    },
-    {
       "company_id": 504,
       "company_uid": 660405,
       "company_name": "Dortmunder Energie- und Wasserversorgung GmbH"
@@ -3215,11 +3105,6 @@
       "company_id": 57523,
       "company_uid": 665751,
       "company_name": "Dr. Arno Zips"
-    },
-    {
-      "company_id": 60195,
-      "company_uid": 668414,
-      "company_name": "Dr. Gerhard Brunner"
     },
     {
       "company_id": 58608,
@@ -3345,11 +3230,6 @@
       "company_id": 531,
       "company_uid": 660432,
       "company_name": "E-Werk Partenstein"
-    },
-    {
-      "company_id": 532,
-      "company_uid": 660433,
-      "company_name": "E-Werk Rohrdorf Josef Haimmerer"
     },
     {
       "company_id": 13830,
@@ -3650,11 +3530,6 @@
       "company_id": 19116,
       "company_uid": 664066,
       "company_name": "EINHUNDERT Energie GmbH"
-    },
-    {
-      "company_id": 58572,
-      "company_uid": 666800,
-      "company_name": "EJB-Immobilien GbR (Photovoltaik)"
     },
     {
       "company_id": 60798,
@@ -4607,11 +4482,6 @@
       "company_name": "Elektro Buchmann GmbH"
     },
     {
-      "company_id": 61674,
-      "company_uid": 669876,
-      "company_name": "Elektro Krekker"
-    },
-    {
       "company_id": 687,
       "company_uid": 660587,
       "company_name": "Elektro Kürner"
@@ -4960,11 +4830,6 @@
       "company_id": 2948,
       "company_uid": 662833,
       "company_name": "Energie Wasser Bern"
-    },
-    {
-      "company_id": 61367,
-      "company_uid": 669586,
-      "company_name": "Energie am See GmbH"
     },
     {
       "company_id": 56899,
@@ -5882,11 +5747,6 @@
       "company_name": "FGH GmbH"
     },
     {
-      "company_id": 42574,
-      "company_uid": 664698,
-      "company_name": "FIDENTIA Wärmemessdienst & Kabelservice GmbH"
-    },
-    {
       "company_id": 61175,
       "company_uid": 669394,
       "company_name": "FIN-Green OHG"
@@ -5935,11 +5795,6 @@
       "company_id": 47580,
       "company_uid": 664746,
       "company_name": "FT Energiepartner GmbH"
-    },
-    {
-      "company_id": 59723,
-      "company_uid": 667942,
-      "company_name": "FT Wind GBR"
     },
     {
       "company_id": 58526,
@@ -6277,11 +6132,6 @@
       "company_name": "Franz Fuchs"
     },
     {
-      "company_id": 57870,
-      "company_uid": 666098,
-      "company_name": "Franz Hämmer"
-    },
-    {
       "company_id": 58663,
       "company_uid": 666891,
       "company_name": "Franz Härtl"
@@ -6597,11 +6447,6 @@
       "company_name": "GEO Investments AG"
     },
     {
-      "company_id": 60664,
-      "company_uid": 668883,
-      "company_name": "GESTERNOVA S.A."
-    },
-    {
       "company_id": 57208,
       "company_uid": 665436,
       "company_name": "GET AG"
@@ -6630,11 +6475,6 @@
       "company_id": 2706,
       "company_uid": 662592,
       "company_name": "GETEC Wärme & Effizienz GmbH Nord"
-    },
-    {
-      "company_id": 59634,
-      "company_uid": 667862,
-      "company_name": "GETEC grid solutions GmbH"
     },
     {
       "company_id": 1225,
@@ -7182,11 +7022,6 @@
       "company_name": "Gemeindewerke Murnau"
     },
     {
-      "company_id": 1169,
-      "company_uid": 661066,
-      "company_name": "Gemeindewerke Münchweiler a.d.Rodalb Anstalt des öffentlichen Rechts"
-    },
-    {
       "company_id": 1172,
       "company_uid": 661069,
       "company_name": "Gemeindewerke Neuendettelsau"
@@ -7237,11 +7072,6 @@
       "company_name": "Gemeindewerke Ruppichteroth GmbH"
     },
     {
-      "company_id": 1182,
-      "company_uid": 661079,
-      "company_name": "Gemeindewerke Rückersdorf"
-    },
-    {
       "company_id": 1185,
       "company_uid": 661082,
       "company_name": "Gemeindewerke Schutterwald (GWS)"
@@ -7265,11 +7095,6 @@
       "company_id": 1190,
       "company_uid": 661087,
       "company_name": "Gemeindewerke Steinhagen GmbH"
-    },
-    {
-      "company_id": 1191,
-      "company_uid": 661088,
-      "company_name": "Gemeindewerke Steißlingen"
     },
     {
       "company_id": 1193,
@@ -7597,11 +7422,6 @@
       "company_name": "Gridgains GmbH"
     },
     {
-      "company_id": 62901,
-      "company_uid": 670104,
-      "company_name": "Griener Stuen SP 2 GmbH & Co. KG"
-    },
-    {
       "company_id": 1270,
       "company_uid": 661167,
       "company_name": "Grosskraftwerk Mannheim Aktiengesellschaft"
@@ -7635,11 +7455,6 @@
       "company_id": 57561,
       "company_uid": 665789,
       "company_name": "Grundstücksgesellschaft Leibnizstraße GmbH & Co. KG"
-    },
-    {
-      "company_id": 58573,
-      "company_uid": 666801,
-      "company_name": "Grundstücksgesellschaft bR Blickle-Elsner (Photovoltaik)"
     },
     {
       "company_id": 59340,
@@ -7812,11 +7627,6 @@
       "company_name": "HEGE Verwaltungs GmbH"
     },
     {
-      "company_id": 58220,
-      "company_uid": 666448,
-      "company_name": "HEKA Herzog GmbH"
-    },
-    {
       "company_id": 60720,
       "company_uid": 668939,
       "company_name": "HEKLA ENERGY Sp. z o.o."
@@ -7950,11 +7760,6 @@
       "company_id": 59829,
       "company_uid": 668048,
       "company_name": "Haaga Folien GmbH"
-    },
-    {
-      "company_id": 61585,
-      "company_uid": 669787,
-      "company_name": "Haager GmbH & Co.KG"
     },
     {
       "company_id": 58356,
@@ -8502,11 +8307,6 @@
       "company_name": "Hospital LogiServe GmbH"
     },
     {
-      "company_id": 56763,
-      "company_uid": 664991,
-      "company_name": "Hospitalverbund Service Soest gGmbH"
-    },
-    {
       "company_id": 58757,
       "company_uid": 666985,
       "company_name": "Hotel KRANZBACH Gesellschaft mit beschränkter Haftung"
@@ -8570,11 +8370,6 @@
       "company_id": 60922,
       "company_uid": 669141,
       "company_name": "IBC GreenElements GmbH"
-    },
-    {
-      "company_id": 57740,
-      "company_uid": 665968,
-      "company_name": "IBO Immobilien-Service, An- und Verkauf GmbH"
     },
     {
       "company_id": 1355,
@@ -8657,11 +8452,6 @@
       "company_name": "IPETRONIK GmbH & Co. KG"
     },
     {
-      "company_id": 58625,
-      "company_uid": 666853,
-      "company_name": "ISPEX Consulting GmbH"
-    },
-    {
       "company_id": 58559,
       "company_uid": 666787,
       "company_name": "ISS Communication Services GmbH"
@@ -8720,11 +8510,6 @@
       "company_id": 58179,
       "company_uid": 666407,
       "company_name": "Immergut GmbH & Co. KG"
-    },
-    {
-      "company_id": 1365,
-      "company_uid": 661261,
-      "company_name": "ImmoTherm GmbH"
     },
     {
       "company_id": 61372,
@@ -8790,11 +8575,6 @@
       "company_id": 61399,
       "company_uid": 669618,
       "company_name": "Industriepark Neckarsulm Energie GmbH"
-    },
-    {
-      "company_id": 3122,
-      "company_uid": 663005,
-      "company_name": "Industriepark Troisdorf GmbH"
     },
     {
       "company_id": 60430,
@@ -8972,11 +8752,6 @@
       "company_name": "JG SERVICE GMBH Verpackungen, Druck, Rollenausrüstung"
     },
     {
-      "company_id": 58585,
-      "company_uid": 666813,
-      "company_name": "JKB-Immobilien GbR (Photovoltaik)"
-    },
-    {
       "company_id": 63947,
       "company_uid": 670154,
       "company_name": "JM Talbach GmbH & Co. KG"
@@ -9040,11 +8815,6 @@
       "company_id": 57896,
       "company_uid": 666124,
       "company_name": "Jesser-Mühle GmbH & Co. KG"
-    },
-    {
-      "company_id": 59812,
-      "company_uid": 668031,
-      "company_name": "Jether Energy Research Ltd."
     },
     {
       "company_id": 58500,
@@ -9170,11 +8940,6 @@
       "company_id": 58816,
       "company_uid": 667044,
       "company_name": "Jörg Throm Stromerzeugung"
-    },
-    {
-      "company_id": 58084,
-      "company_uid": 666312,
-      "company_name": "Jörg Weitz"
     },
     {
       "company_id": 57851,
@@ -9327,11 +9092,6 @@
       "company_name": "KSE Energie GmbH"
     },
     {
-      "company_id": 60184,
-      "company_uid": 668403,
-      "company_name": "KUGU Home GmbH"
-    },
-    {
       "company_id": 60944,
       "company_uid": 669163,
       "company_name": "KVASIR TECHNOLOGIES LTD"
@@ -9420,11 +9180,6 @@
       "company_id": 57743,
       "company_uid": 665971,
       "company_name": "Katharina Christ"
-    },
-    {
-      "company_id": 61655,
-      "company_uid": 669857,
-      "company_name": "Katholische Hospitalvereinigung Thüringen gGmbH"
     },
     {
       "company_id": 58416,
@@ -9790,11 +9545,6 @@
       "company_id": 59882,
       "company_uid": 668101,
       "company_name": "Kreisklinik Wolfratshausen gemeinnützige GmbH"
-    },
-    {
-      "company_id": 57860,
-      "company_uid": 666088,
-      "company_name": "Kreiskliniken Reutlingen GmbH"
     },
     {
       "company_id": 58314,
@@ -10807,11 +10557,6 @@
       "company_name": "Martin Eisenmann"
     },
     {
-      "company_id": 57320,
-      "company_uid": 665548,
-      "company_name": "Martin Hügel"
-    },
-    {
       "company_id": 64370,
       "company_uid": 670575,
       "company_name": "Martin Kostorz"
@@ -11247,11 +10992,6 @@
       "company_name": "Müller Immobilien GmbH & Co. KG"
     },
     {
-      "company_id": 59540,
-      "company_uid": 667768,
-      "company_name": "Müller Verwaltungs GmbH"
-    },
-    {
       "company_id": 59370,
       "company_uid": 667598,
       "company_name": "Müller-Ladenbau GmbH"
@@ -11550,11 +11290,6 @@
       "company_id": 64084,
       "company_uid": 670291,
       "company_name": "Neoen Speicher 6 GmbH & Co. KG"
-    },
-    {
-      "company_id": 57311,
-      "company_uid": 665539,
-      "company_name": "Neppel Photovoltaik"
     },
     {
       "company_id": 1669,
@@ -12162,11 +11897,6 @@
       "company_name": "Onyx Kraftwerk Wilhelmshaven GmbH & Co. KG"
     },
     {
-      "company_id": 223,
-      "company_uid": 660129,
-      "company_name": "Opel Automobile GmbH"
-    },
-    {
       "company_id": 1757,
       "company_uid": 661649,
       "company_name": "Open Grid Europe GmbH"
@@ -12300,11 +12030,6 @@
       "company_id": 59627,
       "company_uid": 667855,
       "company_name": "PBW - Parkraumgesellschaft Baden-Württemberg mbH"
-    },
-    {
-      "company_id": 58480,
-      "company_uid": 666708,
-      "company_name": "PCG Photovoltaik GbR"
     },
     {
       "company_id": 1777,
@@ -12472,11 +12197,6 @@
       "company_name": "PamSun GmbH"
     },
     {
-      "company_id": 57908,
-      "company_uid": 666136,
-      "company_name": "Pamarco GmbH"
-    },
-    {
       "company_id": 54663,
       "company_uid": 664877,
       "company_name": "Papierfabrik Adolf Jass Schwarza GmbH"
@@ -12622,11 +12342,6 @@
       "company_name": "Pfleiderer Deutschland GmbH"
     },
     {
-      "company_id": 1791,
-      "company_uid": 661683,
-      "company_name": "Philipp Maier jun. Berneck, Inhaber Wilhelm Kempf Erben"
-    },
-    {
       "company_id": 58578,
       "company_uid": 666806,
       "company_name": "Philipp May Baustoffe GmbH"
@@ -12655,11 +12370,6 @@
       "company_id": 8668,
       "company_uid": 663587,
       "company_name": "Pierburg GmbH"
-    },
-    {
-      "company_id": 60604,
-      "company_uid": 668823,
-      "company_name": "Pionierkraft GmbH"
     },
     {
       "company_id": 58612,
@@ -12815,11 +12525,6 @@
       "company_id": 20210,
       "company_uid": 664161,
       "company_name": "Primeo Energie AG"
-    },
-    {
-      "company_id": 1810,
-      "company_uid": 661702,
-      "company_name": "Primus Umspannwerk Hof-Nord GmbH & Co. KG"
     },
     {
       "company_id": 1811,
@@ -12982,11 +12687,6 @@
       "company_name": "R-PV GmbH & Co. KG"
     },
     {
-      "company_id": 58292,
-      "company_uid": 666520,
-      "company_name": "R-neuerbar e.G."
-    },
-    {
       "company_id": 58341,
       "company_uid": 666569,
       "company_name": "R. Stahl Schaltgeräte GmbH"
@@ -13095,11 +12795,6 @@
       "company_id": 57192,
       "company_uid": 665420,
       "company_name": "RRE PV Operations GmbH"
-    },
-    {
-      "company_id": 61306,
-      "company_uid": 669525,
-      "company_name": "RS Waldbesitz GmbH"
     },
     {
       "company_id": 1887,
@@ -13562,11 +13257,6 @@
       "company_name": "Rheinische Elektrizitäts- und Gasversorgungsgesellschaft mbH"
     },
     {
-      "company_id": 59440,
-      "company_uid": 667668,
-      "company_name": "RhinSolar GbR"
-    },
-    {
       "company_id": 57962,
       "company_uid": 666190,
       "company_name": "RhönEnergie Effizienz + Service GmbH"
@@ -13905,11 +13595,6 @@
       "company_id": 480,
       "company_uid": 660381,
       "company_name": "SENEC GmbH"
-    },
-    {
-      "company_id": 64007,
-      "company_uid": 670214,
-      "company_name": "SES-Ingenieure GmbH"
     },
     {
       "company_id": 58411,
@@ -14812,11 +14497,6 @@
       "company_name": "Shell Energy Deutschland GmbH"
     },
     {
-      "company_id": 61321,
-      "company_uid": 669540,
-      "company_name": "Sicherheitsglastechnik Oelsnitz (Vogtl.) GmbH"
-    },
-    {
       "company_id": 175,
       "company_uid": 660089,
       "company_name": "Siegener Versorgungsbetriebe GmbH"
@@ -14905,11 +14585,6 @@
       "company_id": 61151,
       "company_uid": 669370,
       "company_name": "Smartii GmbH"
-    },
-    {
-      "company_id": 61143,
-      "company_uid": 669362,
-      "company_name": "Social.Urban.Nature gGmbH"
     },
     {
       "company_id": 59085,
@@ -18527,11 +18202,6 @@
       "company_name": "SüdWest Metering GmbH"
     },
     {
-      "company_id": 62772,
-      "company_uid": 669975,
-      "company_name": "Südharzwerke Nordhausen - Entsorgungsgesellschaft mbH"
-    },
-    {
       "company_id": 2554,
       "company_uid": 662442,
       "company_name": "Südvolt GmbH"
@@ -18947,11 +18617,6 @@
       "company_name": "Thomas Vennekel"
     },
     {
-      "company_id": 57506,
-      "company_uid": 665734,
-      "company_name": "Thorsten Schuler PV"
-    },
-    {
       "company_id": 2642,
       "company_uid": 662528,
       "company_name": "ThyssenKrupp Steel Europe AG"
@@ -19025,11 +18690,6 @@
       "company_id": 64243,
       "company_uid": 670450,
       "company_name": "Torsten Kistowski"
-    },
-    {
-      "company_id": 59758,
-      "company_uid": 667977,
-      "company_name": "Torsten Möller"
     },
     {
       "company_id": 2648,
@@ -19272,11 +18932,6 @@
       "company_name": "Univers Operations GmbH"
     },
     {
-      "company_id": 58483,
-      "company_uid": 666711,
-      "company_name": "Universal-Solar AG"
-    },
-    {
       "company_id": 59058,
       "company_uid": 667286,
       "company_name": "Universität Bayreuth"
@@ -19340,11 +18995,6 @@
       "company_id": 64131,
       "company_uid": 670338,
       "company_name": "UpGrid AG"
-    },
-    {
-      "company_id": 2708,
-      "company_uid": 662594,
-      "company_name": "Urbania GmbH - Gesellschaft für Energievertrieb und -handel"
     },
     {
       "company_id": 57745,
@@ -19472,11 +19122,6 @@
       "company_name": "VOLUE MARKET SERVICES AS"
     },
     {
-      "company_id": 56933,
-      "company_uid": 665161,
-      "company_name": "VORN Bioenergy GmbH"
-    },
-    {
       "company_id": 61565,
       "company_uid": 669767,
       "company_name": "VOSS Energy GmbH"
@@ -19550,11 +19195,6 @@
       "company_id": 58919,
       "company_uid": 667147,
       "company_name": "Vattenfall Europe New Energy GmbH"
-    },
-    {
-      "company_id": 8657,
-      "company_uid": 663576,
-      "company_name": "Vattenfall Europe Nuclear Energy GmbH"
     },
     {
       "company_id": 2728,
@@ -19750,11 +19390,6 @@
       "company_id": 61000,
       "company_uid": 669219,
       "company_name": "Vitus Capital AG"
-    },
-    {
-      "company_id": 1946,
-      "company_uid": 661837,
-      "company_name": "Vivawest Energiedienstleistungen GmbH"
     },
     {
       "company_id": 57202,
@@ -20007,16 +19642,6 @@
       "company_name": "Walter Fritz Deutsche Gesellschaft für Energieversorgung mbH"
     },
     {
-      "company_id": 61489,
-      "company_uid": 669705,
-      "company_name": "Walter Morath GmbH"
-    },
-    {
-      "company_id": 62730,
-      "company_uid": 669933,
-      "company_name": "Walter Solar GmbH"
-    },
-    {
       "company_id": 59182,
       "company_uid": 667410,
       "company_name": "Walther - Nutzfahrzeugbau GmbH"
@@ -20250,11 +19875,6 @@
       "company_id": 58542,
       "company_uid": 666770,
       "company_name": "Westbridge Energy GmbH"
-    },
-    {
-      "company_id": 4576,
-      "company_uid": 663454,
-      "company_name": "Westdeutscher Rundfunk Köln - Anstalt des öffentlichen Rechts"
     },
     {
       "company_id": 1899,
@@ -20597,11 +20217,6 @@
       "company_name": "ZENERGIE GmbH"
     },
     {
-      "company_id": 60730,
-      "company_uid": 668949,
-      "company_name": "ZENNER Connect GmbH"
-    },
-    {
       "company_id": 57179,
       "company_uid": 665407,
       "company_name": "ZG Raiffeisen Technik Immobilien GmbH"
@@ -20855,11 +20470,6 @@
       "company_id": 8732,
       "company_uid": 663651,
       "company_name": "bpure GmbH"
-    },
-    {
-      "company_id": 62762,
-      "company_uid": 669965,
-      "company_name": "cap-on GmbH"
     },
     {
       "company_id": 421,
@@ -21147,11 +20757,6 @@
       "company_name": "energy cubes GmbH"
     },
     {
-      "company_id": 60985,
-      "company_uid": 669204,
-      "company_name": "energy2flat Service GmbH & CO. KG"
-    },
-    {
       "company_id": 19114,
       "company_uid": 664064,
       "company_name": "energy4u GmbH & Co. KG"
@@ -21247,11 +20852,6 @@
       "company_name": "evd energieversorgung dormagen gmbh"
     },
     {
-      "company_id": 24395,
-      "company_uid": 664368,
-      "company_name": "evu zählwerk Abrechnungs- und Servicegesellschaft mbH"
-    },
-    {
       "company_id": 997,
       "company_uid": 660894,
       "company_name": "ewag kamenz Energie und Wasserversorgung Aktiengesellschaft Kamenz"
@@ -21320,11 +20920,6 @@
       "company_id": 61026,
       "company_uid": 669245,
       "company_name": "grüüün GmbH & Co. KG"
-    },
-    {
-      "company_id": 57539,
-      "company_uid": 665767,
-      "company_name": "hapa AG"
     },
     {
       "company_id": 57659,
@@ -21760,11 +21355,6 @@
       "company_id": 2569,
       "company_uid": 662457,
       "company_name": "swb Vertrieb Bremerhaven GmbH & Co. KG"
-    },
-    {
-      "company_id": 61624,
-      "company_uid": 669826,
-      "company_name": "synavision GmbH"
     },
     {
       "company_id": 2615,
@@ -31009,15 +30599,6 @@
       "company_name": "Stadtwerke Gunzenhausen Gesellschaft mit beschränkter Haftung"
     },
     {
-      "bdew_code": "9903360000002",
-      "market_function": "Lieferant",
-      "role_code": "LF",
-      "code_row_id": 2137,
-      "company_id": 1182,
-      "company_uid": 661079,
-      "company_name": "Gemeindewerke Rückersdorf"
-    },
-    {
       "bdew_code": "9903361000001",
       "market_function": "Lieferant",
       "role_code": "LF",
@@ -32719,15 +32300,6 @@
       "company_name": "Energie- und Wasserversorgung Bitz GmbH"
     },
     {
-      "bdew_code": "9903629000008",
-      "market_function": "Lieferant",
-      "role_code": "LF",
-      "code_row_id": 2170,
-      "company_id": 1191,
-      "company_uid": 661088,
-      "company_name": "Gemeindewerke Steißlingen"
-    },
-    {
       "bdew_code": "9903630000005",
       "market_function": "Lieferant",
       "role_code": "LF",
@@ -32957,15 +32529,6 @@
       "market_function": "Bilanzkreisverantwortlicher",
       "role_code": "BKV",
       "code_row_id": 1147,
-      "company_id": 780,
-      "company_uid": 660679,
-      "company_name": "ENERGIEALLIANZ Austria GmbH"
-    },
-    {
-      "bdew_code": "9903660000009",
-      "market_function": "Lieferant",
-      "role_code": "LF",
-      "code_row_id": 1146,
       "company_id": 780,
       "company_uid": 660679,
       "company_name": "ENERGIEALLIANZ Austria GmbH"
@@ -36706,15 +36269,6 @@
       "company_name": "Stadtwerke Rostock Aktiengesellschaft"
     },
     {
-      "bdew_code": "9904279000000",
-      "market_function": "Lieferant",
-      "role_code": "LF",
-      "code_row_id": 2093,
-      "company_id": 1169,
-      "company_uid": 661066,
-      "company_name": "Gemeindewerke Münchweiler a.d.Rodalb Anstalt des öffentlichen Rechts"
-    },
-    {
       "bdew_code": "9904282000005",
       "market_function": "Lieferant",
       "role_code": "LF",
@@ -36875,15 +36429,6 @@
       "company_id": 2318,
       "company_uid": 662206,
       "company_name": "Stadtwerke Norderney GmbH"
-    },
-    {
-      "bdew_code": "9904312000008",
-      "market_function": "Lieferant",
-      "role_code": "LF",
-      "code_row_id": 576,
-      "company_id": 532,
-      "company_uid": 660433,
-      "company_name": "E-Werk Rohrdorf Josef Haimmerer"
     },
     {
       "bdew_code": "9904313000007",
@@ -38216,15 +37761,6 @@
       "company_id": 19146,
       "company_uid": 664096,
       "company_name": "Stadtwerke Jena Netze GmbH"
-    },
-    {
-      "bdew_code": "9904671000004",
-      "market_function": "Messstellenbetreiber",
-      "role_code": "MSB",
-      "code_row_id": 3639,
-      "company_id": 1946,
-      "company_uid": 661837,
-      "company_name": "Vivawest Energiedienstleistungen GmbH"
     },
     {
       "bdew_code": "9904672000003",
@@ -43825,15 +43361,6 @@
       "company_name": "Energienetze Berlin GmbH"
     },
     {
-      "bdew_code": "9905995000001",
-      "market_function": "Bilanzkreisverantwortlicher",
-      "role_code": "BKV",
-      "code_row_id": 574,
-      "company_id": 532,
-      "company_uid": 660433,
-      "company_name": "E-Werk Rohrdorf Josef Haimmerer"
-    },
-    {
       "bdew_code": "9905997000009",
       "market_function": "Bilanzkreisverantwortlicher",
       "role_code": "BKV",
@@ -44995,15 +44522,6 @@
       "company_name": "Gemeindewerke Krauchenwies - Stromversorgung -"
     },
     {
-      "bdew_code": "9906233000000",
-      "market_function": "Bilanzkreisverantwortlicher",
-      "role_code": "BKV",
-      "code_row_id": 2172,
-      "company_id": 1191,
-      "company_uid": 661088,
-      "company_name": "Gemeindewerke Steißlingen"
-    },
-    {
       "bdew_code": "9906237000006",
       "market_function": "Bilanzkreisverantwortlicher",
       "role_code": "BKV",
@@ -45389,24 +44907,6 @@
       "company_id": 2604,
       "company_uid": 662492,
       "company_name": "Syna GmbH"
-    },
-    {
-      "bdew_code": "9906313000003",
-      "market_function": "Bilanzkreisverantwortlicher",
-      "role_code": "BKV",
-      "code_row_id": 3369,
-      "company_id": 1791,
-      "company_uid": 661683,
-      "company_name": "Philipp Maier jun. Berneck, Inhaber Wilhelm Kempf Erben"
-    },
-    {
-      "bdew_code": "9906315000001",
-      "market_function": "Messstellenbetreiber",
-      "role_code": "MSB",
-      "code_row_id": 3368,
-      "company_id": 1791,
-      "company_uid": 661683,
-      "company_name": "Philipp Maier jun. Berneck, Inhaber Wilhelm Kempf Erben"
     },
     {
       "bdew_code": "9906316000000",
@@ -46147,15 +45647,6 @@
       "company_name": "Energieversorgung Sylt GmbH"
     },
     {
-      "bdew_code": "9906498000001",
-      "market_function": "Lieferant",
-      "role_code": "LF",
-      "code_row_id": 6148,
-      "company_id": 2708,
-      "company_uid": 662594,
-      "company_name": "Urbania GmbH - Gesellschaft für Energievertrieb und -handel"
-    },
-    {
       "bdew_code": "9906499000000",
       "market_function": "Messstellenbetreiber",
       "role_code": "MSB",
@@ -46597,15 +46088,6 @@
       "company_name": "Stadtwerke Ahlen GmbH"
     },
     {
-      "bdew_code": "9906613000000",
-      "market_function": "Messstellenbetreiber",
-      "role_code": "MSB",
-      "code_row_id": 6889,
-      "company_id": 3122,
-      "company_uid": 663005,
-      "company_name": "Industriepark Troisdorf GmbH"
-    },
-    {
       "bdew_code": "9906616000007",
       "market_function": "Messstellenbetreiber",
       "role_code": "MSB",
@@ -46937,15 +46419,6 @@
       "company_id": 1154,
       "company_uid": 661051,
       "company_name": "Gemeindewerke Hütschenhausen"
-    },
-    {
-      "bdew_code": "9906705000009",
-      "market_function": "Messstellenbetreiber",
-      "role_code": "MSB",
-      "code_row_id": 2096,
-      "company_id": 1169,
-      "company_uid": 661066,
-      "company_name": "Gemeindewerke Münchweiler a.d.Rodalb Anstalt des öffentlichen Rechts"
     },
     {
       "bdew_code": "9906708000006",
@@ -49043,15 +48516,6 @@
       "company_id": 738,
       "company_uid": 660637,
       "company_name": "Energie- und Bäderbetrieb -Elektrizitätswerk der Gemeinde Hauenstein-"
-    },
-    {
-      "bdew_code": "9907199000001",
-      "market_function": "Netzbetreiber",
-      "role_code": "NB",
-      "code_row_id": 2171,
-      "company_id": 1191,
-      "company_uid": 661088,
-      "company_name": "Gemeindewerke Steißlingen"
     },
     {
       "bdew_code": "9907202000005",
@@ -52105,15 +51569,6 @@
       "company_name": "Energieversorgung Rottenburg am Neckar GmbH"
     },
     {
-      "bdew_code": "9910311000006",
-      "market_function": "Messstellenbetreiber",
-      "role_code": "MSB",
-      "code_row_id": 2173,
-      "company_id": 1191,
-      "company_uid": 661088,
-      "company_name": "Gemeindewerke Steißlingen"
-    },
-    {
       "bdew_code": "9910315000002",
       "market_function": "Messstellenbetreiber",
       "role_code": "MSB",
@@ -52130,15 +51585,6 @@
       "company_id": 2270,
       "company_uid": 662158,
       "company_name": "Stadtwerke Lübz GmbH"
-    },
-    {
-      "bdew_code": "9910324000001",
-      "market_function": "Messstellenbetreiber",
-      "role_code": "MSB",
-      "code_row_id": 2135,
-      "company_id": 1182,
-      "company_uid": 661079,
-      "company_name": "Gemeindewerke Rückersdorf"
     },
     {
       "bdew_code": "9910325000000",
@@ -55363,15 +54809,6 @@
       "company_name": "SE SAUBER ENERGIE GmbH & Co. KG"
     },
     {
-      "bdew_code": "9911168000009",
-      "market_function": "Bilanzkreisverantwortlicher",
-      "role_code": "BKV",
-      "code_row_id": 6149,
-      "company_id": 2708,
-      "company_uid": 662594,
-      "company_name": "Urbania GmbH - Gesellschaft für Energievertrieb und -handel"
-    },
-    {
       "bdew_code": "9911174000001",
       "market_function": "Lieferant",
       "role_code": "LF",
@@ -55928,15 +55365,6 @@
       "company_id": 2532,
       "company_uid": 662420,
       "company_name": "Grünwelt Energie Stromversorgungsgesellschaft mbH"
-    },
-    {
-      "bdew_code": "9911358000009",
-      "market_function": "Lieferant",
-      "role_code": "LF",
-      "code_row_id": 2544,
-      "company_id": 1365,
-      "company_uid": 661261,
-      "company_name": "ImmoTherm GmbH"
     },
     {
       "bdew_code": "9911360000005",
@@ -57541,15 +56969,6 @@
       "company_name": "Stadtwerke Karlsruhe GmbH"
     },
     {
-      "bdew_code": "9911850000002",
-      "market_function": "Netznutzer ohne All-Inklusiv-Vertrag",
-      "role_code": "NN",
-      "code_row_id": 183,
-      "company_id": 309,
-      "company_uid": 660212,
-      "company_name": "Bayerischer Rundfunk - Anstalt des öffentlichen Rechts"
-    },
-    {
       "bdew_code": "9911851000001",
       "market_function": "Lieferant",
       "role_code": "LF",
@@ -58261,15 +57680,6 @@
       "company_name": "Gunvor Raffinerie Ingolstadt GmbH"
     },
     {
-      "bdew_code": "9912021000003",
-      "market_function": "Lieferant",
-      "role_code": "LF",
-      "code_row_id": 32,
-      "company_id": 223,
-      "company_uid": 660129,
-      "company_name": "Opel Automobile GmbH"
-    },
-    {
       "bdew_code": "9912022000002",
       "market_function": "Lieferant",
       "role_code": "LF",
@@ -58475,15 +57885,6 @@
       "company_id": 2892,
       "company_uid": 662777,
       "company_name": "mivolta GmbH"
-    },
-    {
-      "bdew_code": "9912082000000",
-      "market_function": "Messstellenbetreiber",
-      "role_code": "MSB",
-      "code_row_id": 6512,
-      "company_id": 532,
-      "company_uid": 660433,
-      "company_name": "E-Werk Rohrdorf Josef Haimmerer"
     },
     {
       "bdew_code": "9912083000009",
@@ -58981,15 +58382,6 @@
       "company_name": "Stadtwerke Paderborn GmbH"
     },
     {
-      "bdew_code": "9977797000000",
-      "market_function": "Lieferant",
-      "role_code": "LF",
-      "code_row_id": 7609,
-      "company_id": 3484,
-      "company_uid": 663351,
-      "company_name": "Brennstoffhandel Petersohn Inh. Jochen Scholz e.K."
-    },
-    {
       "bdew_code": "9977798000009",
       "market_function": "Bilanzkreisverantwortlicher",
       "role_code": "BKV",
@@ -59060,15 +58452,6 @@
       "company_id": 3501,
       "company_uid": 663368,
       "company_name": "Hartmann Energie GmbH"
-    },
-    {
-      "bdew_code": "9977830000008",
-      "market_function": "Messstellenbetreiber",
-      "role_code": "MSB",
-      "code_row_id": 7643,
-      "company_id": 1810,
-      "company_uid": 661702,
-      "company_name": "Primus Umspannwerk Hof-Nord GmbH & Co. KG"
     },
     {
       "bdew_code": "9977831000007",
@@ -59474,15 +58857,6 @@
       "company_id": 2705,
       "company_uid": 662591,
       "company_name": "UPM GmbH"
-    },
-    {
-      "bdew_code": "9977933000004",
-      "market_function": "Netznutzer ohne All-Inklusiv-Vertrag",
-      "role_code": "NN",
-      "code_row_id": 8739,
-      "company_id": 4576,
-      "company_uid": 663454,
-      "company_name": "Westdeutscher Rundfunk Köln - Anstalt des öffentlichen Rechts"
     },
     {
       "bdew_code": "9977934000003",
@@ -59951,15 +59325,6 @@
       "company_id": 8653,
       "company_uid": 663572,
       "company_name": "Universitätsklinikum Leipzig AöR"
-    },
-    {
-      "bdew_code": "9978070000006",
-      "market_function": "Einsatzverantwortlicher",
-      "role_code": "EIV",
-      "code_row_id": 12851,
-      "company_id": 8657,
-      "company_uid": 663576,
-      "company_name": "Vattenfall Europe Nuclear Energy GmbH"
     },
     {
       "bdew_code": "9978071000005",
@@ -62518,15 +61883,6 @@
       "company_name": "Energie Mittelsachsen GmbH"
     },
     {
-      "bdew_code": "9978653000001",
-      "market_function": "Messstellenbetreiber",
-      "role_code": "MSB",
-      "code_row_id": 30394,
-      "company_id": 24395,
-      "company_uid": 664368,
-      "company_name": "evu zählwerk Abrechnungs- und Servicegesellschaft mbH"
-    },
-    {
       "bdew_code": "9978654000000",
       "market_function": "Lieferant",
       "role_code": "LF",
@@ -62660,15 +62016,6 @@
       "company_id": 2060,
       "company_uid": 661950,
       "company_name": "Stadtwerke Bitterfeld-Wolfen GmbH"
-    },
-    {
-      "bdew_code": "9978683000005",
-      "market_function": "Messstellenbetreiber",
-      "role_code": "MSB",
-      "code_row_id": 32411,
-      "company_id": 2154,
-      "company_uid": 662042,
-      "company_name": "Stadtwerke Garbsen GmbH"
     },
     {
       "bdew_code": "9978684000004",
@@ -63391,15 +62738,6 @@
       "company_name": "Dortmunder Energie- und Wasserversorgung GmbH"
     },
     {
-      "bdew_code": "9978816000004",
-      "market_function": "Messstellenbetreiber",
-      "role_code": "MSB",
-      "code_row_id": 40463,
-      "company_id": 34472,
-      "company_uid": 664560,
-      "company_name": "Christian Kiesel Photovoltaik"
-    },
-    {
       "bdew_code": "9978817000003",
       "market_function": "Messstellenbetreiber",
       "role_code": "MSB",
@@ -63958,24 +63296,6 @@
       "company_name": "EWE NETZ GmbH"
     },
     {
-      "bdew_code": "9978923000004",
-      "market_function": "Bilanzkreisverantwortlicher",
-      "role_code": "BKV",
-      "code_row_id": 45555,
-      "company_id": 41569,
-      "company_uid": 664692,
-      "company_name": "RWE Renewables Europe & Australia GmbH"
-    },
-    {
-      "bdew_code": "9978924000003",
-      "market_function": "Einsatzverantwortlicher",
-      "role_code": "EIV",
-      "code_row_id": 45556,
-      "company_id": 41569,
-      "company_uid": 664692,
-      "company_name": "RWE Renewables Europe & Australia GmbH"
-    },
-    {
       "bdew_code": "9978925000002",
       "market_function": "Netznutzer ohne All-Inklusiv-Vertrag",
       "role_code": "NN",
@@ -64028,15 +63348,6 @@
       "company_id": 42573,
       "company_uid": 664697,
       "company_name": "ENGIE Energy Management Solutions GmbH"
-    },
-    {
-      "bdew_code": "9978936000009",
-      "market_function": "Messstellenbetreiber",
-      "role_code": "MSB",
-      "code_row_id": 46565,
-      "company_id": 42574,
-      "company_uid": 664698,
-      "company_name": "FIDENTIA Wärmemessdienst & Kabelservice GmbH"
     },
     {
       "bdew_code": "9978938000007",
@@ -65947,15 +65258,6 @@
       "company_name": "Leibniz-Rechenzentrum der Bayerischen Akademie der Wissenschaften"
     },
     {
-      "bdew_code": "9979178000005",
-      "market_function": "Lieferant",
-      "role_code": "LF",
-      "code_row_id": 55594,
-      "company_id": 50592,
-      "company_uid": 664784,
-      "company_name": "Amtswerke Eggebek GmbH & Co. KG"
-    },
-    {
       "bdew_code": "9979179000004",
       "market_function": "Lieferant",
       "role_code": "LF",
@@ -66955,15 +66257,6 @@
       "company_name": "cp energie GmbH"
     },
     {
-      "bdew_code": "9979333000006",
-      "market_function": "Lieferant",
-      "role_code": "LF",
-      "code_row_id": 60716,
-      "company_id": 56763,
-      "company_uid": 664991,
-      "company_name": "Hospitalverbund Service Soest gGmbH"
-    },
-    {
       "bdew_code": "9979335000004",
       "market_function": "Lieferant",
       "role_code": "LF",
@@ -67250,15 +66543,6 @@
       "company_id": 62794,
       "company_uid": 669997,
       "company_name": "metrify smart metering GmbH"
-    },
-    {
-      "bdew_code": "9979384000005",
-      "market_function": "Lieferant",
-      "role_code": "LF",
-      "code_row_id": 60771,
-      "company_id": 55687,
-      "company_uid": 664903,
-      "company_name": "Stromnetz Weilheim GmbH & Co. KG"
     },
     {
       "bdew_code": "9979388000001",
@@ -67745,15 +67029,6 @@
       "company_id": 399,
       "company_uid": 660300,
       "company_name": "BYTE MEE Softwareentwicklung GmbH"
-    },
-    {
-      "bdew_code": "9979456000008",
-      "market_function": "Energieserviceanbieter des Anschlussnutzers",
-      "role_code": "ESA",
-      "code_row_id": 60848,
-      "company_id": 56933,
-      "company_uid": 665161,
-      "company_name": "VORN Bioenergy GmbH"
     },
     {
       "bdew_code": "9979457000007",
@@ -70510,15 +69785,6 @@
       "company_name": "Rationelle Energie Süd GmbH"
     },
     {
-      "bdew_code": "9979993000008",
-      "market_function": "Einsatzverantwortlicher",
-      "role_code": "EIV",
-      "code_row_id": 61412,
-      "company_id": 57311,
-      "company_uid": 665539,
-      "company_name": "Neppel Photovoltaik"
-    },
-    {
       "bdew_code": "9979995000006",
       "market_function": "Einsatzverantwortlicher",
       "role_code": "EIV",
@@ -70544,15 +69810,6 @@
       "company_id": 57313,
       "company_uid": 665541,
       "company_name": "Thilo Gollan"
-    },
-    {
-      "bdew_code": "9979999000002",
-      "market_function": "Betreiber einer technischen Ressource",
-      "role_code": "BTR",
-      "code_row_id": 61418,
-      "company_id": 57311,
-      "company_uid": 665539,
-      "company_name": "Neppel Photovoltaik"
     },
     {
       "bdew_code": "9980000000005",
@@ -70598,15 +69855,6 @@
       "company_id": 57319,
       "company_uid": 665547,
       "company_name": "INRO Industrierohstoffe GmbH"
-    },
-    {
-      "bdew_code": "9980006000009",
-      "market_function": "Einsatzverantwortlicher",
-      "role_code": "EIV",
-      "code_row_id": 61426,
-      "company_id": 57320,
-      "company_uid": 665548,
-      "company_name": "Martin Hügel"
     },
     {
       "bdew_code": "9980007000008",
@@ -70697,15 +69945,6 @@
       "company_id": 974,
       "company_uid": 660872,
       "company_name": "EVI Energieversorgung Hildesheim AG & Co. KG"
-    },
-    {
-      "bdew_code": "9980019000004",
-      "market_function": "Einsatzverantwortlicher",
-      "role_code": "EIV",
-      "code_row_id": 61439,
-      "company_id": 57329,
-      "company_uid": 665557,
-      "company_name": "Andre Heise"
     },
     {
       "bdew_code": "9980024000007",
@@ -70913,15 +70152,6 @@
       "company_id": 57363,
       "company_uid": 665591,
       "company_name": "SLG Schaefer Logistik GmbH & Co. KG"
-    },
-    {
-      "bdew_code": "9980079000002",
-      "market_function": "Betreiber einer technischen Ressource",
-      "role_code": "BTR",
-      "code_row_id": 61500,
-      "company_id": 57329,
-      "company_uid": 665557,
-      "company_name": "Andre Heise"
     },
     {
       "bdew_code": "9980082000007",
@@ -71815,15 +71045,6 @@
       "company_name": "Stadtwerke Bietigheim-Bissingen GmbH"
     },
     {
-      "bdew_code": "9980247000008",
-      "market_function": "Einsatzverantwortlicher",
-      "role_code": "EIV",
-      "code_row_id": 61669,
-      "company_id": 57466,
-      "company_uid": 665694,
-      "company_name": "Christian Schramm"
-    },
-    {
       "bdew_code": "9980248000007",
       "market_function": "Betreiber einer technischen Ressource",
       "role_code": "BTR",
@@ -72184,15 +71405,6 @@
       "company_name": "Sauer Kunststoffe-GmbH, Regenerierbetrieb"
     },
     {
-      "bdew_code": "9980313000007",
-      "market_function": "Einsatzverantwortlicher",
-      "role_code": "EIV",
-      "code_row_id": 61735,
-      "company_id": 57506,
-      "company_uid": 665734,
-      "company_name": "Thorsten Schuler PV"
-    },
-    {
       "bdew_code": "9980315000005",
       "market_function": "Betreiber einer technischen Ressource",
       "role_code": "BTR",
@@ -72461,15 +71673,6 @@
       "company_id": 57538,
       "company_uid": 665766,
       "company_name": "Kattge Immobilien GmbH & Co. KG"
-    },
-    {
-      "bdew_code": "9980372000006",
-      "market_function": "Einsatzverantwortlicher",
-      "role_code": "EIV",
-      "code_row_id": 61795,
-      "company_id": 57539,
-      "company_uid": 665767,
-      "company_name": "hapa AG"
     },
     {
       "bdew_code": "9980373000005",
@@ -72749,24 +71952,6 @@
       "company_id": 57576,
       "company_uid": 665804,
       "company_name": "BAUER GmbH"
-    },
-    {
-      "bdew_code": "9980427000000",
-      "market_function": "Einsatzverantwortlicher",
-      "role_code": "EIV",
-      "code_row_id": 61850,
-      "company_id": 1296,
-      "company_uid": 661193,
-      "company_name": "HanseWerk Natur GmbH"
-    },
-    {
-      "bdew_code": "9980428000009",
-      "market_function": "Betreiber einer technischen Ressource",
-      "role_code": "BTR",
-      "code_row_id": 61851,
-      "company_id": 1296,
-      "company_uid": 661193,
-      "company_name": "HanseWerk Natur GmbH"
     },
     {
       "bdew_code": "9980431000004",
@@ -73741,15 +72926,6 @@
       "company_name": "Hoos Philipp Schützner GbR"
     },
     {
-      "bdew_code": "9980607000002",
-      "market_function": "Betreiber einer technischen Ressource",
-      "role_code": "BTR",
-      "code_row_id": 62031,
-      "company_id": 57682,
-      "company_uid": 665910,
-      "company_name": "Biogas Lamspringe GmbH & Co. KG"
-    },
-    {
       "bdew_code": "9980608000001",
       "market_function": "Betreiber einer technischen Ressource",
       "role_code": "BTR",
@@ -74434,15 +73610,6 @@
       "company_name": "Stadtwerke Flensburg GmbH"
     },
     {
-      "bdew_code": "9980722000002",
-      "market_function": "Betreiber einer technischen Ressource",
-      "role_code": "BTR",
-      "code_row_id": 62147,
-      "company_id": 57742,
-      "company_uid": 665970,
-      "company_name": "Beeck Immo GmbH & Co. KG"
-    },
-    {
       "bdew_code": "9980724000000",
       "market_function": "Betreiber einer technischen Ressource",
       "role_code": "BTR",
@@ -74531,15 +73698,6 @@
       "company_id": 2003,
       "company_uid": 661893,
       "company_name": "Stadtwerke Amberg Versorgungs GmbH"
-    },
-    {
-      "bdew_code": "9980736000006",
-      "market_function": "Betreiber einer technischen Ressource",
-      "role_code": "BTR",
-      "code_row_id": 62161,
-      "company_id": 57740,
-      "company_uid": 665968,
-      "company_name": "IBO Immobilien-Service, An- und Verkauf GmbH"
     },
     {
       "bdew_code": "9980737000005",
@@ -75703,15 +74861,6 @@
       "company_name": "Stadtwerke Walldorf GmbH"
     },
     {
-      "bdew_code": "9980943000005",
-      "market_function": "Einsatzverantwortlicher",
-      "role_code": "EIV",
-      "code_row_id": 62373,
-      "company_id": 57860,
-      "company_uid": 666088,
-      "company_name": "Kreiskliniken Reutlingen GmbH"
-    },
-    {
       "bdew_code": "9980945000003",
       "market_function": "Betreiber einer technischen Ressource",
       "role_code": "BTR",
@@ -75719,15 +74868,6 @@
       "company_id": 57676,
       "company_uid": 665904,
       "company_name": "Hoos Philipp Schützner GbR"
-    },
-    {
-      "bdew_code": "9980946000002",
-      "market_function": "Betreiber einer technischen Ressource",
-      "role_code": "BTR",
-      "code_row_id": 62376,
-      "company_id": 57860,
-      "company_uid": 666088,
-      "company_name": "Kreiskliniken Reutlingen GmbH"
     },
     {
       "bdew_code": "9980947000001",
@@ -75773,15 +74913,6 @@
       "company_id": 57866,
       "company_uid": 666094,
       "company_name": "Semita Group GmbH"
-    },
-    {
-      "bdew_code": "9980956000000",
-      "market_function": "Einsatzverantwortlicher",
-      "role_code": "EIV",
-      "code_row_id": 62386,
-      "company_id": 57870,
-      "company_uid": 666098,
-      "company_name": "Franz Hämmer"
     },
     {
       "bdew_code": "9980957000009",
@@ -76187,15 +75318,6 @@
       "company_id": 57906,
       "company_uid": 666134,
       "company_name": "Uzuner Photovoltaik Gbr"
-    },
-    {
-      "bdew_code": "9981036000001",
-      "market_function": "Betreiber einer technischen Ressource",
-      "role_code": "BTR",
-      "code_row_id": 62467,
-      "company_id": 57908,
-      "company_uid": 666136,
-      "company_name": "Pamarco GmbH"
     },
     {
       "bdew_code": "9981037000000",
@@ -77638,24 +76760,6 @@
       "company_name": "Volz GmbH PUR-Kunststoffe"
     },
     {
-      "bdew_code": "9981310000008",
-      "market_function": "Einsatzverantwortlicher",
-      "role_code": "EIV",
-      "code_row_id": 62741,
-      "company_id": 58084,
-      "company_uid": 666312,
-      "company_name": "Jörg Weitz"
-    },
-    {
-      "bdew_code": "9981311000007",
-      "market_function": "Betreiber einer technischen Ressource",
-      "role_code": "BTR",
-      "code_row_id": 62742,
-      "company_id": 58084,
-      "company_uid": 666312,
-      "company_name": "Jörg Weitz"
-    },
-    {
       "bdew_code": "9981315000003",
       "market_function": "Betreiber einer technischen Ressource",
       "role_code": "BTR",
@@ -78790,15 +77894,6 @@
       "company_name": "Rothmoser GmbH & Co. KG"
     },
     {
-      "bdew_code": "9981536000006",
-      "market_function": "Einsatzverantwortlicher",
-      "role_code": "EIV",
-      "code_row_id": 62969,
-      "company_id": 58220,
-      "company_uid": 666448,
-      "company_name": "HEKA Herzog GmbH"
-    },
-    {
       "bdew_code": "9981537000005",
       "market_function": "Einsatzverantwortlicher",
       "role_code": "EIV",
@@ -79571,24 +78666,6 @@
       "company_id": 58291,
       "company_uid": 666519,
       "company_name": "GKS-Gemeinschaftskraftwerk Schweinfurt Gesellschaft mit beschränkter Haftung"
-    },
-    {
-      "bdew_code": "9981669000006",
-      "market_function": "Betreiber einer technischen Ressource",
-      "role_code": "BTR",
-      "code_row_id": 63106,
-      "company_id": 58292,
-      "company_uid": 666520,
-      "company_name": "R-neuerbar e.G."
-    },
-    {
-      "bdew_code": "9981670000003",
-      "market_function": "Einsatzverantwortlicher",
-      "role_code": "EIV",
-      "code_row_id": 63107,
-      "company_id": 58292,
-      "company_uid": 666520,
-      "company_name": "R-neuerbar e.G."
     },
     {
       "bdew_code": "9981672000001",
@@ -81166,15 +80243,6 @@
       "company_name": "Stadtwerke Gießen AG"
     },
     {
-      "bdew_code": "9981992000004",
-      "market_function": "Betreiber einer technischen Ressource",
-      "role_code": "BTR",
-      "code_row_id": 63434,
-      "company_id": 58480,
-      "company_uid": 666708,
-      "company_name": "PCG Photovoltaik GbR"
-    },
-    {
       "bdew_code": "9981993000003",
       "market_function": "Einsatzverantwortlicher",
       "role_code": "EIV",
@@ -81191,15 +80259,6 @@
       "company_id": 2242,
       "company_uid": 662130,
       "company_name": "Stadtwerke Landau a.d.Isar"
-    },
-    {
-      "bdew_code": "9981997000009",
-      "market_function": "Einsatzverantwortlicher",
-      "role_code": "EIV",
-      "code_row_id": 63439,
-      "company_id": 58483,
-      "company_uid": 666711,
-      "company_name": "Universal-Solar AG"
     },
     {
       "bdew_code": "9981998000008",
@@ -81490,15 +80549,6 @@
       "company_name": "Stadtwerke Düsseldorf AG"
     },
     {
-      "bdew_code": "9982052000009",
-      "market_function": "Einsatzverantwortlicher",
-      "role_code": "EIV",
-      "code_row_id": 63495,
-      "company_id": 58480,
-      "company_uid": 666708,
-      "company_name": "PCG Photovoltaik GbR"
-    },
-    {
       "bdew_code": "9982054000007",
       "market_function": "Betreiber einer technischen Ressource",
       "role_code": "BTR",
@@ -81623,15 +80673,6 @@
       "company_id": 58540,
       "company_uid": 666768,
       "company_name": "Elektro - Conze GmbH"
-    },
-    {
-      "bdew_code": "9982104000006",
-      "market_function": "Lieferant",
-      "role_code": "LF",
-      "code_row_id": 63547,
-      "company_id": 54659,
-      "company_uid": 664873,
-      "company_name": "Stadtwerke Olching Stromnetz GmbH & Co.KG"
     },
     {
       "bdew_code": "9982106000004",
@@ -81913,24 +80954,6 @@
       "company_name": "Werner Kremer"
     },
     {
-      "bdew_code": "9982155000005",
-      "market_function": "Einsatzverantwortlicher",
-      "role_code": "EIV",
-      "code_row_id": 63598,
-      "company_id": 58572,
-      "company_uid": 666800,
-      "company_name": "EJB-Immobilien GbR (Photovoltaik)"
-    },
-    {
-      "bdew_code": "9982156000004",
-      "market_function": "Einsatzverantwortlicher",
-      "role_code": "EIV",
-      "code_row_id": 63599,
-      "company_id": 58573,
-      "company_uid": 666801,
-      "company_name": "Grundstücksgesellschaft bR Blickle-Elsner (Photovoltaik)"
-    },
-    {
       "bdew_code": "9982157000003",
       "market_function": "Betreiber einer technischen Ressource",
       "role_code": "BTR",
@@ -82064,15 +81087,6 @@
       "company_id": 58584,
       "company_uid": 666812,
       "company_name": "easyEIV GmbH"
-    },
-    {
-      "bdew_code": "9982176000000",
-      "market_function": "Einsatzverantwortlicher",
-      "role_code": "EIV",
-      "code_row_id": 63619,
-      "company_id": 58585,
-      "company_uid": 666813,
-      "company_name": "JKB-Immobilien GbR (Photovoltaik)"
     },
     {
       "bdew_code": "9982178000008",
@@ -82372,15 +81386,6 @@
       "company_name": "Mako365 GmbH"
     },
     {
-      "bdew_code": "9982235000008",
-      "market_function": "Einsatzverantwortlicher",
-      "role_code": "EIV",
-      "code_row_id": 63678,
-      "company_id": 58625,
-      "company_uid": 666853,
-      "company_name": "ISPEX Consulting GmbH"
-    },
-    {
       "bdew_code": "9982236000007",
       "market_function": "Einsatzverantwortlicher",
       "role_code": "EIV",
@@ -82469,15 +81474,6 @@
       "company_id": 58633,
       "company_uid": 666861,
       "company_name": "Wirth Immobilien GmbH & Co. KG"
-    },
-    {
-      "bdew_code": "9982248000003",
-      "market_function": "Einsatzverantwortlicher",
-      "role_code": "EIV",
-      "code_row_id": 63691,
-      "company_id": 58634,
-      "company_uid": 666862,
-      "company_name": "Agrargenossenschaft Graitschen/Höhe eG"
     },
     {
       "bdew_code": "9982249000002",
@@ -82631,15 +81627,6 @@
       "company_id": 58647,
       "company_uid": 666875,
       "company_name": "AGC Glass Osterweddingen GmbH"
-    },
-    {
-      "bdew_code": "9982277000008",
-      "market_function": "Betreiber einer technischen Ressource",
-      "role_code": "BTR",
-      "code_row_id": 63720,
-      "company_id": 58634,
-      "company_uid": 666862,
-      "company_name": "Agrargenossenschaft Graitschen/Höhe eG"
     },
     {
       "bdew_code": "9982280000003",
@@ -83038,15 +82025,6 @@
       "company_name": "Stadtwerke Soltau GmbH & Co. KG"
     },
     {
-      "bdew_code": "9982362000004",
-      "market_function": "Einsatzverantwortlicher",
-      "role_code": "EIV",
-      "code_row_id": 63808,
-      "company_id": 58699,
-      "company_uid": 666927,
-      "company_name": "Der Beck GmbH"
-    },
-    {
       "bdew_code": "9982363000003",
       "market_function": "Einsatzverantwortlicher",
       "role_code": "EIV",
@@ -83117,15 +82095,6 @@
       "company_id": 58706,
       "company_uid": 666934,
       "company_name": "Obernholz Alternativenergie Betriebsführungsgesellschaft mbH & Co. KG"
-    },
-    {
-      "bdew_code": "9982378000006",
-      "market_function": "Einsatzverantwortlicher",
-      "role_code": "EIV",
-      "code_row_id": 63824,
-      "company_id": 58708,
-      "company_uid": 666936,
-      "company_name": "DR-concepts"
     },
     {
       "bdew_code": "9982379000005",
@@ -83261,15 +82230,6 @@
       "company_id": 1636,
       "company_uid": 661530,
       "company_name": "MVV Umwelt Asset GmbH"
-    },
-    {
-      "bdew_code": "9982411000004",
-      "market_function": "Betreiber einer technischen Ressource",
-      "role_code": "BTR",
-      "code_row_id": 63857,
-      "company_id": 58699,
-      "company_uid": 666927,
-      "company_name": "Der Beck GmbH"
     },
     {
       "bdew_code": "9982412000003",
@@ -83423,24 +82383,6 @@
       "company_id": 1135,
       "company_uid": 661032,
       "company_name": "Gemeindewerke Gangkofen"
-    },
-    {
-      "bdew_code": "9982440000009",
-      "market_function": "Betreiber einer technischen Ressource",
-      "role_code": "BTR",
-      "code_row_id": 63886,
-      "company_id": 58742,
-      "company_uid": 666970,
-      "company_name": "Agrargenossenschaft Kauern eG"
-    },
-    {
-      "bdew_code": "9982441000008",
-      "market_function": "Einsatzverantwortlicher",
-      "role_code": "EIV",
-      "code_row_id": 63887,
-      "company_id": 58742,
-      "company_uid": 666970,
-      "company_name": "Agrargenossenschaft Kauern eG"
     },
     {
       "bdew_code": "9982444000005",
@@ -87124,15 +86066,6 @@
       "company_name": "GMN Paul Müller Industrie GmbH & Co.KG"
     },
     {
-      "bdew_code": "9983134000008",
-      "market_function": "Einsatzverantwortlicher",
-      "role_code": "EIV",
-      "code_row_id": 64588,
-      "company_id": 59151,
-      "company_uid": 667379,
-      "company_name": "AWA Entsorgung GmbH"
-    },
-    {
       "bdew_code": "9983135000007",
       "market_function": "Einsatzverantwortlicher",
       "role_code": "EIV",
@@ -87194,15 +86127,6 @@
       "company_id": 59140,
       "company_uid": 667368,
       "company_name": "Rose GmbH für Medizintechnik"
-    },
-    {
-      "bdew_code": "9983143000007",
-      "market_function": "Betreiber einer technischen Ressource",
-      "role_code": "BTR",
-      "code_row_id": 64597,
-      "company_id": 59151,
-      "company_uid": 667379,
-      "company_name": "AWA Entsorgung GmbH"
     },
     {
       "bdew_code": "9983144000006",
@@ -88699,15 +87623,6 @@
       "company_name": "Gerwin Klotz"
     },
     {
-      "bdew_code": "9983481000008",
-      "market_function": "Einsatzverantwortlicher",
-      "role_code": "EIV",
-      "code_row_id": 64950,
-      "company_id": 59440,
-      "company_uid": 667668,
-      "company_name": "RhinSolar GbR"
-    },
-    {
       "bdew_code": "9983482000007",
       "market_function": "Einsatzverantwortlicher",
       "role_code": "EIV",
@@ -88715,15 +87630,6 @@
       "company_id": 59441,
       "company_uid": 667669,
       "company_name": "Tanner Wärme GmbH & Co. Naturenergie KG"
-    },
-    {
-      "bdew_code": "9983483000006",
-      "market_function": "Betreiber einer technischen Ressource",
-      "role_code": "BTR",
-      "code_row_id": 64952,
-      "company_id": 59440,
-      "company_uid": 667668,
-      "company_name": "RhinSolar GbR"
     },
     {
       "bdew_code": "9983484000005",
@@ -89048,15 +87954,6 @@
       "company_id": 59538,
       "company_uid": 667766,
       "company_name": "Endres Peter"
-    },
-    {
-      "bdew_code": "9983595000001",
-      "market_function": "Einsatzverantwortlicher",
-      "role_code": "EIV",
-      "code_row_id": 65066,
-      "company_id": 59540,
-      "company_uid": 667768,
-      "company_name": "Müller Verwaltungs GmbH"
     },
     {
       "bdew_code": "9983598000008",
@@ -89572,15 +88469,6 @@
       "company_name": "Müllner Photovoltaikanlagen GmbH & Co. KG"
     },
     {
-      "bdew_code": "9983742000002",
-      "market_function": "Betreiber einer technischen Ressource",
-      "role_code": "BTR",
-      "code_row_id": 65215,
-      "company_id": 57539,
-      "company_uid": 665767,
-      "company_name": "hapa AG"
-    },
-    {
       "bdew_code": "9983744000000",
       "market_function": "Einsatzverantwortlicher",
       "role_code": "EIV",
@@ -89644,15 +88532,6 @@
       "company_name": "Omexom Renewable Energies Offshore GmbH"
     },
     {
-      "bdew_code": "9983771000007",
-      "market_function": "Einsatzverantwortlicher",
-      "role_code": "EIV",
-      "code_row_id": 65247,
-      "company_id": 59693,
-      "company_uid": 667912,
-      "company_name": "Daniel und Pascal Hoffmann GbR"
-    },
-    {
       "bdew_code": "9983776000002",
       "market_function": "Einsatzverantwortlicher",
       "role_code": "EIV",
@@ -89678,15 +88557,6 @@
       "company_id": 59686,
       "company_uid": 667905,
       "company_name": "POWER-ENG. GmbH"
-    },
-    {
-      "bdew_code": "9983782000004",
-      "market_function": "Einsatzverantwortlicher",
-      "role_code": "EIV",
-      "code_row_id": 65258,
-      "company_id": 59652,
-      "company_uid": 667880,
-      "company_name": "Auto Denk e.K."
     },
     {
       "bdew_code": "9983790000004",
@@ -89759,15 +88629,6 @@
       "company_id": 59722,
       "company_uid": 667941,
       "company_name": "Gemeinde Oberschneiding"
-    },
-    {
-      "bdew_code": "9983805000006",
-      "market_function": "Einsatzverantwortlicher",
-      "role_code": "EIV",
-      "code_row_id": 65281,
-      "company_id": 59723,
-      "company_uid": 667942,
-      "company_name": "FT Wind GBR"
     },
     {
       "bdew_code": "9983806000005",
@@ -90022,15 +88883,6 @@
       "company_name": "Zweckverband Müllverwertung Schwandorf"
     },
     {
-      "bdew_code": "9983853000008",
-      "market_function": "Einsatzverantwortlicher",
-      "role_code": "EIV",
-      "code_row_id": 65330,
-      "company_id": 59758,
-      "company_uid": 667977,
-      "company_name": "Torsten Möller"
-    },
-    {
       "bdew_code": "9983858000003",
       "market_function": "Bilanzkreisverantwortlicher",
       "role_code": "BKV",
@@ -90191,15 +89043,6 @@
       "company_id": 59784,
       "company_uid": 668003,
       "company_name": "acadi sun UG (haftungsbeschränkt) & Co. Beteiligungs KG"
-    },
-    {
-      "bdew_code": "9983890000003",
-      "market_function": "Einsatzverantwortlicher",
-      "role_code": "EIV",
-      "code_row_id": 65368,
-      "company_id": 59787,
-      "company_uid": 668006,
-      "company_name": "Alpenwatt Solar 2010 GmbH & Co. KG"
     },
     {
       "bdew_code": "9983892000001",
@@ -90688,15 +89531,6 @@
       "company_name": "Solar-Wind Wendland GmbH & Co KG"
     },
     {
-      "bdew_code": "9983986000008",
-      "market_function": "Bilanzkreisverantwortlicher",
-      "role_code": "BKV",
-      "code_row_id": 65468,
-      "company_id": 59812,
-      "company_uid": 668031,
-      "company_name": "Jether Energy Research Ltd."
-    },
-    {
       "bdew_code": "9983987000007",
       "market_function": "Betreiber einer technischen Ressource",
       "role_code": "BTR",
@@ -90821,15 +89655,6 @@
       "company_id": 59891,
       "company_uid": 668110,
       "company_name": "Josera Erbacher Service GmbH & Co. KG"
-    },
-    {
-      "bdew_code": "9984018000007",
-      "market_function": "Messstellenbetreiber",
-      "role_code": "MSB",
-      "code_row_id": 65500,
-      "company_id": 59634,
-      "company_uid": 667862,
-      "company_name": "GETEC grid solutions GmbH"
     },
     {
       "bdew_code": "9984019000006",
@@ -91543,15 +90368,6 @@
       "company_name": "Barmherzige Brüder Bayern KdöR"
     },
     {
-      "bdew_code": "9984164000000",
-      "market_function": "Energieserviceanbieter des Anschlussnutzers",
-      "role_code": "ESA",
-      "code_row_id": 65648,
-      "company_id": 60730,
-      "company_uid": 668949,
-      "company_name": "ZENNER Connect GmbH"
-    },
-    {
       "bdew_code": "9984166000008",
       "market_function": "Betreiber einer technischen Ressource",
       "role_code": "BTR",
@@ -92020,24 +90836,6 @@
       "company_name": "RWE Kaskasi GmbH"
     },
     {
-      "bdew_code": "9984256000009",
-      "market_function": "Betreiber einer technischen Ressource",
-      "role_code": "BTR",
-      "code_row_id": 65747,
-      "company_id": 58573,
-      "company_uid": 666801,
-      "company_name": "Grundstücksgesellschaft bR Blickle-Elsner (Photovoltaik)"
-    },
-    {
-      "bdew_code": "9984257000008",
-      "market_function": "Betreiber einer technischen Ressource",
-      "role_code": "BTR",
-      "code_row_id": 65748,
-      "company_id": 58585,
-      "company_uid": 666813,
-      "company_name": "JKB-Immobilien GbR (Photovoltaik)"
-    },
-    {
       "bdew_code": "9984261000002",
       "market_function": "Betreiber einer technischen Ressource",
       "role_code": "BTR",
@@ -92335,15 +91133,6 @@
       "company_name": "Hansestadt Wismar Der Bürgermeister Entsorgungs- und Verkehrsbetrieb"
     },
     {
-      "bdew_code": "9984309000005",
-      "market_function": "Energieserviceanbieter des Anschlussnutzers",
-      "role_code": "ESA",
-      "code_row_id": 65805,
-      "company_id": 60184,
-      "company_uid": 668403,
-      "company_name": "KUGU Home GmbH"
-    },
-    {
       "bdew_code": "9984314000008",
       "market_function": "Netznutzer ohne All-Inklusiv-Vertrag",
       "role_code": "NN",
@@ -92360,15 +91149,6 @@
       "company_id": 60190,
       "company_uid": 668409,
       "company_name": "OTTO FUCHS Surface Technology GmbH & Co. KG"
-    },
-    {
-      "bdew_code": "9984318000004",
-      "market_function": "Einsatzverantwortlicher",
-      "role_code": "EIV",
-      "code_row_id": 65814,
-      "company_id": 60195,
-      "company_uid": 668414,
-      "company_name": "Dr. Gerhard Brunner"
     },
     {
       "bdew_code": "9984320000000",
@@ -92693,15 +91473,6 @@
       "company_id": 1132,
       "company_uid": 661029,
       "company_name": "Gemeindewerke Enkenbach-Alsenborn"
-    },
-    {
-      "bdew_code": "9984364000008",
-      "market_function": "Netznutzer ohne All-Inklusiv-Vertrag",
-      "role_code": "NN",
-      "code_row_id": 65865,
-      "company_id": 60244,
-      "company_uid": 668463,
-      "company_name": "C.D. Wälzholz GmbH"
     },
     {
       "bdew_code": "9984365000007",
@@ -94450,24 +93221,6 @@
       "company_name": "Norlys Energy Trading A/S"
     },
     {
-      "bdew_code": "9984638000007",
-      "market_function": "Betreiber einer technischen Ressource",
-      "role_code": "BTR",
-      "code_row_id": 66153,
-      "company_id": 61306,
-      "company_uid": 669525,
-      "company_name": "RS Waldbesitz GmbH"
-    },
-    {
-      "bdew_code": "9984640000003",
-      "market_function": "Betreiber einer technischen Ressource",
-      "role_code": "BTR",
-      "code_row_id": 66155,
-      "company_id": 58572,
-      "company_uid": 666800,
-      "company_name": "EJB-Immobilien GbR (Photovoltaik)"
-    },
-    {
       "bdew_code": "9984643000000",
       "market_function": "Betreiber einer technischen Ressource",
       "role_code": "BTR",
@@ -94664,15 +93417,6 @@
       "company_id": 1998,
       "company_uid": 661888,
       "company_name": "Stadtwerke Ahlen GmbH"
-    },
-    {
-      "bdew_code": "9984678000009",
-      "market_function": "Energieserviceanbieter des Anschlussnutzers",
-      "role_code": "ESA",
-      "code_row_id": 66195,
-      "company_id": 60604,
-      "company_uid": 668823,
-      "company_name": "Pionierkraft GmbH"
     },
     {
       "bdew_code": "9984680000005",
@@ -95195,15 +93939,6 @@
       "company_id": 56715,
       "company_uid": 664943,
       "company_name": "APCOA Deutschland GmbH"
-    },
-    {
-      "bdew_code": "9984743000009",
-      "market_function": "Bilanzkreisverantwortlicher",
-      "role_code": "BKV",
-      "code_row_id": 66264,
-      "company_id": 60664,
-      "company_uid": 668883,
-      "company_name": "GESTERNOVA S.A."
     },
     {
       "bdew_code": "9984744000008",
@@ -97159,15 +95894,6 @@
       "company_name": "zevvy AG"
     },
     {
-      "bdew_code": "9985013000000",
-      "market_function": "Energieserviceanbieter des Anschlussnutzers",
-      "role_code": "ESA",
-      "code_row_id": 66566,
-      "company_id": 60985,
-      "company_uid": 669204,
-      "company_name": "energy2flat Service GmbH & CO. KG"
-    },
-    {
       "bdew_code": "9985014000009",
       "market_function": "Messstellenbetreiber",
       "role_code": "MSB",
@@ -97807,15 +96533,6 @@
       "company_name": "fairster. Energie gGmbH"
     },
     {
-      "bdew_code": "9985099000008",
-      "market_function": "Energieserviceanbieter des Anschlussnutzers",
-      "role_code": "ESA",
-      "code_row_id": 66660,
-      "company_id": 50592,
-      "company_uid": 664784,
-      "company_name": "Amtswerke Eggebek GmbH & Co. KG"
-    },
-    {
       "bdew_code": "9985100000004",
       "market_function": "Betreiber einer technischen Ressource",
       "role_code": "BTR",
@@ -98021,15 +96738,6 @@
       "company_id": 61142,
       "company_uid": 669361,
       "company_name": "Mondas GmbH"
-    },
-    {
-      "bdew_code": "9985125000005",
-      "market_function": "Einsatzverantwortlicher",
-      "role_code": "EIV",
-      "code_row_id": 66690,
-      "company_id": 61143,
-      "company_uid": 669362,
-      "company_name": "Social.Urban.Nature gGmbH"
     },
     {
       "bdew_code": "9985126000004",
@@ -98995,15 +97703,6 @@
       "company_name": "ENGIE Energy Management Solutions GmbH"
     },
     {
-      "bdew_code": "9985258000005",
-      "market_function": "Netznutzer ohne All-Inklusiv-Vertrag",
-      "role_code": "NN",
-      "code_row_id": 66834,
-      "company_id": 61321,
-      "company_uid": 669540,
-      "company_name": "Sicherheitsglastechnik Oelsnitz (Vogtl.) GmbH"
-    },
-    {
       "bdew_code": "9985259000004",
       "market_function": "Betreiber einer technischen Ressource",
       "role_code": "BTR",
@@ -99191,15 +97890,6 @@
       "company_id": 61361,
       "company_uid": 669580,
       "company_name": "juna.ai GmbH"
-    },
-    {
-      "bdew_code": "9985281000006",
-      "market_function": "Messstellenbetreiber",
-      "role_code": "MSB",
-      "code_row_id": 66859,
-      "company_id": 61367,
-      "company_uid": 669586,
-      "company_name": "Energie am See GmbH"
     },
     {
       "bdew_code": "9985282000005",
@@ -99697,15 +98387,6 @@
       "company_name": "GASCADE Gastransport GmbH"
     },
     {
-      "bdew_code": "9985351000001",
-      "market_function": "Betreiber einer technischen Ressource",
-      "role_code": "BTR",
-      "code_row_id": 66934,
-      "company_id": 61451,
-      "company_uid": 669670,
-      "company_name": "Donautal Geflügelspezialitäten Zweigniederlassung der LOHMANN & Co. AKTIENGESELLSCHAFT"
-    },
-    {
       "bdew_code": "9985352000000",
       "market_function": "Lieferant",
       "role_code": "LF",
@@ -99848,15 +98529,6 @@
       "company_id": 61481,
       "company_uid": 669700,
       "company_name": "Engelsfelde Photovoltaik GbR"
-    },
-    {
-      "bdew_code": "9985375000003",
-      "market_function": "Einsatzverantwortlicher",
-      "role_code": "EIV",
-      "code_row_id": 66964,
-      "company_id": 61489,
-      "company_uid": 669705,
-      "company_name": "Walter Morath GmbH"
     },
     {
       "bdew_code": "9985376000002",
@@ -100327,24 +98999,6 @@
       "company_name": "OK Energy Group GmbH"
     },
     {
-      "bdew_code": "9985434000001",
-      "market_function": "Betreiber einer technischen Ressource",
-      "role_code": "BTR",
-      "code_row_id": 67030,
-      "company_id": 61585,
-      "company_uid": 669787,
-      "company_name": "Haager GmbH & Co.KG"
-    },
-    {
-      "bdew_code": "9985435000000",
-      "market_function": "Einsatzverantwortlicher",
-      "role_code": "EIV",
-      "code_row_id": 67031,
-      "company_id": 61585,
-      "company_uid": 669787,
-      "company_name": "Haager GmbH & Co.KG"
-    },
-    {
       "bdew_code": "9985436000009",
       "market_function": "Lieferant",
       "role_code": "LF",
@@ -100552,15 +99206,6 @@
       "company_name": "iTerra GmbH"
     },
     {
-      "bdew_code": "9985464000005",
-      "market_function": "Energieserviceanbieter des Anschlussnutzers",
-      "role_code": "ESA",
-      "code_row_id": 67062,
-      "company_id": 61624,
-      "company_uid": 669826,
-      "company_name": "synavision GmbH"
-    },
-    {
       "bdew_code": "9985465000004",
       "market_function": "Bilanzkreisverantwortlicher",
       "role_code": "BKV",
@@ -100741,15 +99386,6 @@
       "company_name": "Energie Bottwartal GmbH"
     },
     {
-      "bdew_code": "9985487000008",
-      "market_function": "Einsatzverantwortlicher",
-      "role_code": "EIV",
-      "code_row_id": 67089,
-      "company_id": 61655,
-      "company_uid": 669857,
-      "company_name": "Katholische Hospitalvereinigung Thüringen gGmbH"
-    },
-    {
       "bdew_code": "9985489000006",
       "market_function": "Bilanzkreisverantwortlicher",
       "role_code": "BKV",
@@ -100766,15 +99402,6 @@
       "company_id": 61673,
       "company_uid": 669875,
       "company_name": "AGM Energie GmbH & Co. KG"
-    },
-    {
-      "bdew_code": "9985492000001",
-      "market_function": "Energieserviceanbieter des Anschlussnutzers",
-      "role_code": "ESA",
-      "code_row_id": 67098,
-      "company_id": 61674,
-      "company_uid": 669876,
-      "company_name": "Elektro Krekker"
     },
     {
       "bdew_code": "9985493000000",
@@ -101119,15 +99746,6 @@
       "company_name": "SYNEQT GmbH"
     },
     {
-      "bdew_code": "9985537000007",
-      "market_function": "Betreiber einer technischen Ressource",
-      "role_code": "BTR",
-      "code_row_id": 68143,
-      "company_id": 62730,
-      "company_uid": 669933,
-      "company_name": "Walter Solar GmbH"
-    },
-    {
       "bdew_code": "9985538000006",
       "market_function": "Lieferant",
       "role_code": "LF",
@@ -101137,15 +99755,6 @@
       "company_name": "e-regio Netz GmbH"
     },
     {
-      "bdew_code": "9985539000005",
-      "market_function": "Einsatzverantwortlicher",
-      "role_code": "EIV",
-      "code_row_id": 68145,
-      "company_id": 62730,
-      "company_uid": 669933,
-      "company_name": "Walter Solar GmbH"
-    },
-    {
       "bdew_code": "9985540000002",
       "market_function": "Energieserviceanbieter des Anschlussnutzers",
       "role_code": "ESA",
@@ -101153,15 +99762,6 @@
       "company_id": 1816,
       "company_uid": 661708,
       "company_name": "PROKON Regenerative Energien eG"
-    },
-    {
-      "bdew_code": "9985541000001",
-      "market_function": "Betreiber einer technischen Ressource",
-      "role_code": "BTR",
-      "code_row_id": 68147,
-      "company_id": 62732,
-      "company_uid": 669935,
-      "company_name": "Andechser Molkerei Scheitz GmbH"
     },
     {
       "bdew_code": "9985542000000",
@@ -101225,15 +99825,6 @@
       "company_id": 62744,
       "company_uid": 669947,
       "company_name": "Hertzify UG (haftungsbeschränkt)"
-    },
-    {
-      "bdew_code": "9985551000009",
-      "market_function": "Bilanzkreisverantwortlicher",
-      "role_code": "BKV",
-      "code_row_id": 68158,
-      "company_id": 62746,
-      "company_uid": 669949,
-      "company_name": "BREAM TRADING SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ"
     },
     {
       "bdew_code": "9985552000008",
@@ -101306,15 +99897,6 @@
       "company_id": 62760,
       "company_uid": 669963,
       "company_name": "Mirasoft GmbH & Co. KG"
-    },
-    {
-      "bdew_code": "9985561000007",
-      "market_function": "Netznutzer ohne All-Inklusiv-Vertrag",
-      "role_code": "NN",
-      "code_row_id": 68168,
-      "company_id": 62762,
-      "company_uid": 669965,
-      "company_name": "cap-on GmbH"
     },
     {
       "bdew_code": "9985562000006",
@@ -101398,15 +99980,6 @@
       "company_name": "VTC Energy Technologies GmbH"
     },
     {
-      "bdew_code": "9985573000003",
-      "market_function": "Betreiber einer technischen Ressource",
-      "role_code": "BTR",
-      "code_row_id": 68180,
-      "company_id": 62772,
-      "company_uid": 669975,
-      "company_name": "Südharzwerke Nordhausen - Entsorgungsgesellschaft mbH"
-    },
-    {
       "bdew_code": "9985574000002",
       "market_function": "Energieserviceanbieter des Anschlussnutzers",
       "role_code": "ESA",
@@ -101423,15 +99996,6 @@
       "company_id": 61620,
       "company_uid": 669822,
       "company_name": "Reel Energy GmbH"
-    },
-    {
-      "bdew_code": "9985576000000",
-      "market_function": "Einsatzverantwortlicher",
-      "role_code": "EIV",
-      "code_row_id": 68183,
-      "company_id": 62777,
-      "company_uid": 669980,
-      "company_name": "Bürgerenergie Untermain eG"
     },
     {
       "bdew_code": "9985577000009",
@@ -102082,15 +100646,6 @@
       "company_name": "E.ON Energy Markets GmbH"
     },
     {
-      "bdew_code": "9985661000006",
-      "market_function": "Data Provider",
-      "role_code": "DP",
-      "code_row_id": 68275,
-      "company_id": 62886,
-      "company_uid": 670089,
-      "company_name": "AVAT Automation GmbH"
-    },
-    {
       "bdew_code": "9985662000005",
       "market_function": "Bilanzkreisverantwortlicher",
       "role_code": "BKV",
@@ -102179,15 +100734,6 @@
       "company_id": 62900,
       "company_uid": 670103,
       "company_name": "Curris Facilities & Utilities Management GmbH"
-    },
-    {
-      "bdew_code": "9985673000002",
-      "market_function": "Betreiber einer technischen Ressource",
-      "role_code": "BTR",
-      "code_row_id": 68287,
-      "company_id": 62901,
-      "company_uid": 670104,
-      "company_name": "Griener Stuen SP 2 GmbH & Co. KG"
     },
     {
       "bdew_code": "9985675000000",
@@ -102701,15 +101247,6 @@
       "company_id": 64005,
       "company_uid": 670212,
       "company_name": "AMP Algo s.r.o."
-    },
-    {
-      "bdew_code": "9985737000005",
-      "market_function": "Energieserviceanbieter des Anschlussnutzers",
-      "role_code": "ESA",
-      "code_row_id": 68356,
-      "company_id": 64007,
-      "company_uid": 670214,
-      "company_name": "SES-Ingenieure GmbH"
     },
     {
       "bdew_code": "9985738000004",
